@@ -75,6 +75,7 @@ If you skip L1–L3, stop here and complete them first. This is a second paradig
 | `AudioContext` + analyser | Browser host (one graph) | Second context inside UI Wasm |
 | `requestAnimationFrame` | Host scheduler | Adapter starts a competing loop |
 | Mapping ABI | Kernel `cdylib` | UI crate absorbs kernel and loses plugin isolation |
+| View preferences (reduce motion, camera) | Outside the mapped model | Preference writes into audio transport time |
 
 Two vocabularies — do not conflate them:
 

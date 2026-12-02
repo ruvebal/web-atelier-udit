@@ -14,14 +14,15 @@ category: rust
 
 # L1 · Rust at the Browser Boundary
 
-**Master idea:** the browser owns orchestration; Rust owns a small, testable mapping function.
+**Master idea:** the browser owns orchestration; Rust owns a small, testable mapping function whose outputs are **Designed** ranges, not physics claims.
 
 ## Read the repository
 
-- `rust/src/lib.rs:5-50` defines the finite, bounded `smooth`, `aperture`, `core_scale` and `radiance` exports.
-- `src/main.js:195-209` fetches `visualizer_kernel.wasm`, validates its exports and reports a recoverable error.
-- `src/main.js:218-227` smooths the feature channels, maps them through Rust and passes bounded values to the visualizer.
-- `package.json:5-11` defines the reproducible build and test gates.
+- `rust/src/lib.rs` defines the finite, bounded `smooth`, `aperture`, `core_scale`, `radiance` and `assembly_twist` exports — each labelled Designed in the source comments.
+- `src/main.js` fetches `visualizer_kernel.wasm`, validates those exports and reports a recoverable error.
+- The same file smooths Measured feature channels, maps them through Rust and passes bounded values to the visualizer.
+- `package.json` defines the reproducible build and test gates.
+- The instrument UI’s **Declared correspondence** table must match the Rust maps you change.
 
 ## Studio move
 
@@ -48,11 +49,11 @@ pub extern "C" fn step(rms: f32, bass: f32, elapsed_seconds: f32) -> f32 {
 
 ## Worked trace
 
-1. `transport.features()` returns normalized `{ rms, bass, high }` readings.
-2. `kernel.smooth(...)` crosses the WebAssembly boundary for each channel.
-3. Rust clamps and maps the channels to `aperture`, `coreScale` and `radiance`.
-4. JavaScript receives bounded numbers with an explicit contract.
-5. `visualizer.update(...)` changes the owned Three.js scene subtree.
+1. `transport.features()` returns normalized `{ rms, bass, mid, high }` readings (**Measured** / band-normalized).
+2. `kernel.smooth(...)` crosses the WebAssembly boundary for each channel (seconds, not frames).
+3. Rust maps channels to Designed values: `aperture`, `coreScale`, `radiance`, `assemblyTwist`.
+4. JavaScript receives bounded numbers with an explicit contract — no hidden globals in Rust.
+5. `visualizer.update(...)` samples those values; the GPU never owns the audio clock.
 
 ## Deliberately broken variation
 
@@ -67,6 +68,9 @@ Return an unclamped value from one mapping function. Run the silence and bounded
 | export | A function made visible to JavaScript |
 | clamp | Keep a number inside a safe interval |
 | boundary | The point where one system hands data to another |
+| Measured | A number taken from the analyser (or similar sensor) |
+| Designed | A visual range chosen by the author as correspondence |
+| Computed | A derived estimate (for example BPM / beat pulse) |
 
 {% if site.publication.publish_internal_metadata %}
 <!-- curriculum-internal:

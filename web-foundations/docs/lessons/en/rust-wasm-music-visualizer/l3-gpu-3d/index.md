@@ -14,22 +14,23 @@ category: rust
 
 # L3 · Giving Sound a Body
 
-**Master idea:** a visualizer is a spatial interpretation, not a louder meter.
+**Master idea:** a visualizer is a spatial interpretation with **declared correspondence**, not a louder meter and not an acoustic simulation.
 
 ## Read the repository
 
-- `src/main.js:23-26` creates the scene and camera; `82-99` creates the renderer and controls.
-- `src/visualizers/tidal-orrery.js:2-90` creates the owned groups, extruded vanes, rings, lights and materials.
-- `src/visualizers/tidal-orrery.js:94-120` applies the mapped values, low/mid/high colour fields, beat pulse and moon orbit every frame.
+- `src/main.js` creates the scene, camera, renderer and controls.
+- `src/visualizers/tidal-orrery.js` creates the owned groups, extruded vanes, rings, lights and materials — including a **Platonic icosahedron** as Designed sculpture grammar.
+- The same file applies Rust-mapped values (`aperture`, `coreScale`, `radiance`, `assemblyTwist`), band colour fields, beat pulse and moon orbit every frame.
+- `index.html` publishes the Declared correspondence table students must keep honest when they change maps.
 - `src/style.css` defines the responsive stage that contains the canvas.
 
 ## Studio move
 
-Replace the three icosahedra with an original composition. Keep the camera, material and depth relationship understandable. Verify that near geometry occludes far geometry; do not submit a flat overlay labelled “3D.”
+Replace or extend the icosahedral core with an original composition. Keep the camera, material and depth relationship understandable. Keep a correspondence table that names Measured → Designed for each property you drive. Verify that near geometry occludes far geometry; do not submit a flat overlay labelled “3D.”
 
 ## Exit ticket
 
-Provide a mapping table: feature → property → intended listener perception. Include one screenshot at rest and one under audio.
+Provide a mapping table: feature (Measured/Computed) → Rust or host map (Designed) → scene property → intended listener perception. Include one screenshot at rest and one under audio. State whether your solid is Platonic, freeform or hybrid — and that it is grammar, not physics.
 
 **Grounding:** the existing Three.js lesson corpus supplies the scene-graph and GPU vocabulary; the experiment is the executable reference.
 
@@ -61,9 +62,11 @@ Do not reserve audio response for scale. The reference uses low energy for warme
 | --- | --- |
 | scene graph | A tree of objects and their transforms |
 | geometry | The vertices and faces that describe a shape |
+| Platonic solid | A regular polyhedron used here as Designed visual grammar |
 | material | The rules for how a surface looks under light |
 | depth test | The rule that nearer surfaces hide farther surfaces |
-| frame | One rendered image in the animation loop |
+| display frame | One rendered image; not the audio sample clock |
+| declared correspondence | A named link from a Measured feature to a Designed visual effect |
 
 ## Accessibility pause
 
