@@ -9,7 +9,7 @@ permalink: /lessons/en/rust-wasm-music-visualizer/l2-audio-features/
 description: 'Interpret time-domain and frequency-domain audio features before mapping them to visuals.'
 tags: [rust, wasm, web-audio, fft, rms, bpm]
 status: complete
-category: media
+category: rust
 ---
 
 # L2 · Listening Before Drawing

@@ -9,7 +9,7 @@ permalink: /lessons/en/rust-wasm-music-visualizer/l4-clocks-controls/
 description: 'Distinguish audio transport, frame time and authored animation while building reliable controls.'
 tags: [animation, clocks, accessibility, rive, threejs]
 status: complete
-category: animations
+category: rust
 ---
 
 # L4 · Animation Systems and Clocks

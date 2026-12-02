@@ -9,7 +9,7 @@ permalink: /lessons/en/rust-wasm-music-visualizer/l6-proof-exhibition/
 description: 'Turn a successful demo into a tested, accessible and defensible release.'
 tags: [testing, accessibility, performance, defence]
 status: complete
-category: 3d
+category: rust
 ---
 
 # L6 · Proving and Exhibiting the Instrument

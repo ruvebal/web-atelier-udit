@@ -9,7 +9,7 @@ permalink: /lessons/en/rust-wasm-music-visualizer/l5-websocket-control/
 description: 'Separate local audio-clock rendering from bounded remote control messages.'
 tags: [websocket, axum, rust, realtime]
 status: stub
-category: js
+category: rust
 ---
 
 # L5 · Sending Intention Over a Network

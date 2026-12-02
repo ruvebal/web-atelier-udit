@@ -9,7 +9,7 @@ permalink: /lessons/en/rust-wasm-music-visualizer/teacher-guide/
 description: 'A ready-to-teach guide for the three-session Rust/Wasm, Web Audio and GPU 3D visualizer sprint.'
 tags: [rust, wasm, web-audio, threejs, teaching, rubric, ai-literacy]
 status: complete
-category: 3d
+category: rust
 ---
 
 # Teacher Guide · Rust/Wasm Music Visualizer Studio

@@ -9,7 +9,7 @@ permalink: /lessons/en/rust-wasm-music-visualizer/l1-rust-browser-boundary/
 description: 'Trace one normalized audio sample from JavaScript into Rust/Wasm and back to a Three.js scale.'
 tags: [rust, wasm, ownership, interop]
 status: complete
-category: 3d
+category: rust
 ---
 
 # L1 · Rust at the Browser Boundary

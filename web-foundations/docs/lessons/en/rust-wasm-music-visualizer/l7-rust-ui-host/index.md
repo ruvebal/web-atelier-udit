@@ -9,7 +9,7 @@ permalink: /lessons/en/rust-wasm-music-visualizer/l7-rust-ui-host/
 description: 'Add a Leptos CSR control shell as a second Wasm artifact beside the proven kernel ABI and Three.js canvas island.'
 tags: [rust, wasm, leptos, trunk, ownership, ui]
 status: draft
-category: 3d
+category: rust
 ---
 
 <!-- prettier-ignore-start -->

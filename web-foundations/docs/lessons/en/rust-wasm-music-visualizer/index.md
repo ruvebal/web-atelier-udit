@@ -9,7 +9,7 @@ permalink: /lessons/en/rust-wasm-music-visualizer/
 description: 'Studio lessons connecting Rust/Wasm, Web Audio, Three.js and a draft Rust CSR UI host through a separately versioned music-visualizer experiment.'
 tags: [rust, wasm, web-audio, threejs, 3d, gpu, atelier, music-visualizer, leptos]
 status: complete
-category: 3d
+category: rust
 ---
 
 # Rust/Wasm Music Visualizer

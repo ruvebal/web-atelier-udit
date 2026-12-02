@@ -9,7 +9,7 @@ permalink: /lessons/en/rust-wasm-music-visualizer/l3-gpu-3d/
 description: 'Map audio features to a real depth-tested Three.js composition with an intentional spatial metaphor.'
 tags: [threejs, gpu, 3d, depth, geometry]
 status: complete
-category: 3d
+category: rust
 ---
 
 # L3 · Giving Sound a Body

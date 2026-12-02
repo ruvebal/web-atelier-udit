@@ -1468,7 +1468,7 @@
    en: lessons/en/rust-wasm-music-visualizer/index.md
   status:
    en: complete
-  category: 3d
+  category: rust
   tags: [rust, wasm, web-audio, threejs, gpu, atelier]
 - slug: rust-wasm-music-visualizer-teacher-guide
   title:
@@ -1479,7 +1479,7 @@
    en: lessons/en/rust-wasm-music-visualizer/teacher-guide/index.md
   status:
    en: complete
-  category: 3d
+  category: rust
   tags: [rust, wasm, teaching, rubric, ai-literacy]
 - slug: rust-wasm-music-visualizer-l1
   title:
@@ -1490,7 +1490,7 @@
    en: lessons/en/rust-wasm-music-visualizer/l1-rust-browser-boundary/index.md
   status:
    en: complete
-  category: 3d
+  category: rust
   tags: [rust, wasm, interop]
 - slug: rust-wasm-music-visualizer-l2
   title:
@@ -1501,8 +1501,8 @@
    en: lessons/en/rust-wasm-music-visualizer/l2-audio-features/index.md
   status:
    en: complete
-  category: media
-  tags: [web-audio, fft, rms]
+  category: rust
+  tags: [rust, wasm, web-audio, fft, rms]
 - slug: rust-wasm-music-visualizer-l3
   title:
    en: 'L3 · Giving Sound a Body'
@@ -1512,8 +1512,8 @@
    en: lessons/en/rust-wasm-music-visualizer/l3-gpu-3d/index.md
   status:
    en: complete
-  category: 3d
-  tags: [threejs, gpu, depth]
+  category: rust
+  tags: [rust, wasm, threejs, gpu, depth]
 - slug: rust-wasm-music-visualizer-l4
   title:
    en: 'L4 · Animation Systems and Clocks'
@@ -1523,8 +1523,8 @@
    en: lessons/en/rust-wasm-music-visualizer/l4-clocks-controls/index.md
   status:
    en: complete
-  category: animations
-  tags: [animation, clocks, accessibility, rive]
+  category: rust
+  tags: [rust, wasm, animation, clocks, accessibility, rive]
 - slug: rust-wasm-music-visualizer-l5
   title:
    en: 'L5 · Sending Intention Over a Network'
@@ -1534,8 +1534,8 @@
    en: lessons/en/rust-wasm-music-visualizer/l5-websocket-control/index.md
   status:
    en: stub
-  category: js
-  tags: [websocket, axum, realtime]
+  category: rust
+  tags: [rust, wasm, websocket, axum, realtime]
 - slug: rust-wasm-music-visualizer-l6
   title:
    en: 'L6 · Proving and Exhibiting the Instrument'
@@ -1545,8 +1545,8 @@
    en: lessons/en/rust-wasm-music-visualizer/l6-proof-exhibition/index.md
   status:
    en: complete
-  category: 3d
-  tags: [testing, accessibility, performance, defence]
+  category: rust
+  tags: [rust, wasm, testing, accessibility, performance, defence]
 - slug: rust-wasm-music-visualizer-l7
   title:
    en: 'L7 · Rust UI Host · DOM Beside the Canvas'
@@ -1556,5 +1556,5 @@
    en: lessons/en/rust-wasm-music-visualizer/l7-rust-ui-host/index.md
   status:
    en: draft
-  category: 3d
+  category: rust
   tags: [rust, wasm, leptos, trunk, ownership, ui]
