@@ -16,7 +16,7 @@ category: rust
 
 This is the canonical lesson index for the studio. The runnable application is maintained separately in the [Rust/Wasm Music Visualizer experiment repository](https://github.com/ruvebal/rust-wasm-music-visualizer). Start with the [live X1 experiment](https://ruvebal.github.io/rust-wasm-music-visualizer/), then clone the repository when you need to edit code.
 
-Instructor: use the public [Teacher Guide](teacher-guide/) for setup, the professor’s making-of explanation, direct code references, the three-session timetable and the AI-use standard.
+Instructor: use the public [Teacher Guide](teacher-guide/) for **why this architecture is worth teaching** (virtues, Wasm/Web Audio clock pearls), setup, the professor’s making-of explanation, code map, three-session timetable and AI-use standard. The complexity is intentional; the guide names what students gain from it.
 
 | Lesson | Question | Product increment |
 | --- | --- | --- |
@@ -38,13 +38,29 @@ _Solid path: the X1 experiment running now. Dashed path: later plugin and relay 
 
 The ownership rule is the key: the browser decodes audio and draws pixels; Rust transforms normalized features; students replace or extend the mapping and scene. WebSockets, Rive and a formal plugin lifecycle are later layers, not hidden requirements in the X1 baseline.
 
+## Studio instrument practice (bring into every lesson)
+
+These habits come from the author’s research instrument work (Vibrasolids / First Light). They are teaching rules here, not a claim that this demo is that product.
+
+| Habit | In Tidal Orrery |
+| --- | --- |
+| Label every number | **Measured** / **Computed** features vs **Designed** visual ranges — never call a mapping “physics” |
+| Declared correspondence | Every visual change names its source (see the instrument’s correspondence table and `assembly_twist`) |
+| Graphics never own the audio clock | One host `AudioContext`; rAF only draws; see `src/clocks.js` and L4 |
+| Automate on audio time | Gain/mute via `AudioParam.setTargetAtTime(..., context.currentTime, …)` — not JS timers |
+| Analyser @ display rate | Features are Measured for sculpture, not sample-locked AV sync |
+| Pure kernel | Rust maps numbers with explicit state; no DOM, GPU or audio APIs inside Wasm |
+| Platonic form as grammar | The icosahedron is **Designed** sculpture geometry, not a vibrating solid simulation |
+| Reduced motion is a view preference | It freezes spatial motion; it must not invent a second audio clock |
+
 | Layer | Current responsibility | Where to look |
 | --- | --- | --- |
-| Browser transport | Play, pause, seek, loop and local file selection | `src/audio.js:4-165`, `src/main.js:123-156` |
-| Web Audio | Read time-domain and frequency-domain arrays | `src/audio.js:41-55`, `145-149` |
-| Rust/Wasm | Smooth, clamp and map features to bounded values | `rust/src/lib.rs:5-50`, `src/main.js:195-225` |
-| Three.js/GPU | Create meshes, light the scene and render frames | `src/main.js:23-104`, `212-245` |
-| Student seam | Replace the static visualizer module with `createVisualizer()` | `src/main.js:5`, `src/visualizers/tidal-orrery.js:1-130` |
+| Browser transport | Play, pause, seek, loop and local file selection | `src/audio.js`, `src/main.js` |
+| Web Audio clocks | Track / context / presentation / display Δ | `src/clocks.js`, `AudioTransport.clocks()`, L4 |
+| Web Audio measure | Time-domain and frequency-domain arrays @ rAF | `src/audio.js` (`prepare`, `features`) |
+| Rust/Wasm | Smooth, clamp and map Measured features to Designed values | `rust/src/lib.rs` (`smooth`, `aperture`, `core_scale`, `radiance`, `assembly_twist`) |
+| Three.js/GPU | Create meshes, light the scene and render frames | `src/main.js`, `src/visualizers/tidal-orrery.js` |
+| Student seam | Replace the static visualizer module with `createVisualizer()` | `src/main.js`, `src/visualizers/tidal-orrery.js` |
 | Future network | Send bounded presets or parameter intent | L5, after X3 relay release |
 
 ## If Rust is new to you
