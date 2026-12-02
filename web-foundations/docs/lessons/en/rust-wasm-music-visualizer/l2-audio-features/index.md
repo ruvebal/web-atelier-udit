@@ -14,7 +14,7 @@ category: rust
 
 # L2 · Listening Before Drawing
 
-**Master idea:** an analyser measurement is not automatically a musical event.
+**Master idea:** an analyser measurement is **Measured** (or **Computed**, for BPM/pulse) — not automatically a musical event, and not yet a Designed visual.
 
 ## Read the repository
 
@@ -42,6 +42,10 @@ The browser gives us two arrays:
 - the frequency-domain array describes energy in frequency bins.
 
 The lesson’s `rms` value is a compact estimate of signal energy. The low/mid/high values are broad energy summaries, not pitch labels. None of them tells us “the beat” by itself; rhythm needs a time comparison across repeated onsets.
+
+## Analyser timing (design decision)
+
+`features()` runs from the host `requestAnimationFrame` loop. That is intentional: the sculpture needs **Measured** energy at display rate. It is **not** sample-accurate lock to the DAC. Gain changes still use `AudioParam.setTargetAtTime` on `AudioContext.currentTime` so listening stays click-free while the metres update on frames. Full clock vocabulary belongs to [L4](../l4-clocks-controls/); here, remember only: **analyser @ rAF ≠ audio clock**.
 
 ## Worked investigation
 
