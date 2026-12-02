@@ -1547,3 +1547,14 @@
    en: complete
   category: 3d
   tags: [testing, accessibility, performance, defence]
+- slug: rust-wasm-music-visualizer-l7
+  title:
+   en: 'L7 · Rust UI Host · DOM Beside the Canvas'
+  path:
+   en: /lessons/en/rust-wasm-music-visualizer/l7-rust-ui-host/
+  file:
+   en: lessons/en/rust-wasm-music-visualizer/l7-rust-ui-host/index.md
+  status:
+   en: draft
+  category: 3d
+  tags: [rust, wasm, leptos, trunk, ownership, ui]

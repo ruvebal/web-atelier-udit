@@ -1,0 +1,133 @@
+---
+globs: 'web-foundations/docs/lessons/en/rust-wasm-music-visualizer/**'
+alwaysApply: false
+---
+
+# RUST FRONTEND FORGE — master prompt
+
+> One Rust-UI increment in, three artefacts out. Grounded on prior L1–L6 + Profield `fe-rust-frontend-pedagogy` building outputs.
+> Prerequisites: [`fe-unit-forge.mdc`](./fe-unit-forge.mdc) (hour triad, B1/B2/B3) · [`curriculum-forger`](file:///Users/ruvebal/src/.cursor/skills/curriculum-forger/SKILL.md) · [`.cursor/rules/lesson-publishing-integrity.mdc`](../.cursor/rules/lesson-publishing-integrity.mdc) · SOTA report [`DEV_PLAN/RUST-FRONTEND/reports/Rust frontend SOTA 2026.md`](./DEV_PLAN/RUST-FRONTEND/reports/Rust%20frontend%20SOTA%202026.md) · FieldSpec [`~/src/profield/fields/fe-rust-frontend-pedagogy.yaml`](file:///Users/ruvebal/src/profield/fields/fe-rust-frontend-pedagogy.yaml)
+
+This forge is **not** a first Rust language course and **not** a re-teach of the numeric Wasm kernel. It forges the **second-paradigm UI host** that ARCHITECTURE already named and X1 deliberately left unproven.
+
+---
+
+## 0. What this forge owns
+
+| Owns | Does not own |
+| --- | --- |
+| Lesson claim: UI-host ownership (Leptos CSR beside a canvas island) | Replacing L1 clamp/ABI pedagogy |
+| Pin table dated from the SOTA report / re-check | Invented FPS, latency, or efficacy numbers |
+| B1/B2/B3 triad for a Rust-UI studio increment | Official FE 10/30/14 rebalance unless INPUT says so |
+| Explicit `[UNVERIFIED-GAP]` for Rust-UI-after-kernel HE trials | Polished citations that hide BIBLIO-GAP |
+| Links back to L1–L6 + experiment repo | Collapsing UI Wasm + kernel Wasm into one module as the default |
+
+**Dependency direction:** L1–L6 (kernel · audio · GPU · clocks · net sketch · proof) → this forge (Rust DOM UI host). Never reach back to rewrite L1’s master idea.
+
+---
+
+## 1. Frozen SOTA defaults (re-verify before term)
+
+Checked **2026-12-02** in the deep-research report. Re-fetch crates.io before a semester freeze.
+
+| Pin | Default | Non-goal for this forge |
+| --- | --- | --- |
+| UI framework | Leptos **0.8.x** (`csr`) | Leptos 0.9 RC as core outcome |
+| Bundler | Trunk **0.22.x** | `cargo-leptos` SSR/hydration as default |
+| Interop | wasm-bindgen **lockfile-matched** CLI+crate | WASI / cargo-component browser shims |
+| Kernel | Separate X1-style `cdylib` (numeric ABI) | Merging kernel into UI crate |
+| Renderer | Existing Three.js island (Tidal Orrery) | egui as default “frontend” |
+| ADR peers (one slide) | Dioxus 0.7 · Yew 0.23 · Sycamore 0.9 · egui 0.38 | Multi-framework student implementation |
+
+---
+
+## 2. Prerequisite gate (fail closed)
+
+Before forging prose, confirm INPUT students already have:
+
+1. **JS/React component literacy** (FE I territory — link, do not re-teach).
+2. **L1** browser vs Rust boundary + clamp contract.
+3. **L3** (or equivalent) canvas/Three island ownership.
+4. Access to the experiment repo toolchain path (not CodeSandbox-as-Rust-compiler).
+
+If any gate is missing, emit a readiness task instead of a fake beginner Rust UI lesson.
+
+---
+
+## 3. THE MASTER PROMPT
+
+Filled run file: [`forge/FE-RUST-FRONTEND-L7.execute.md`](./forge/FE-RUST-FRONTEND-L7.execute.md).
+
+```markdown
+# FORGE RUST FE — <LESSON-ID>: <TITLE>
+
+## INPUT
+
+- SEQUENCE: rust-wasm-music-visualizer
+- LESSON: <e.g. L7>
+- CONTENIDOS anchor: <official phrase or "frontier — studio extension">
+- HOURS: magistral <h> · lab <h> · ejercicios <h>  # or studio minutes if not on FE tracks.yml yet
+- PREREQS: L1–L6 + React literacy (list exact permalinks)
+- ARTEFACT ROLE: <what this adds to the experiment host>
+- PIN DATE: <YYYY-MM-DD re-check>
+- COHORT: <continuing | new> · n ≈ <number>
+
+## STEP A — GROUND BEFORE WRITING
+
+1. Read `DEV_PLAN/RUST-FRONTEND/reports/Rust frontend SOTA 2026.md` and the three research_notes.
+2. Read prior lessons L1 and L3 (and index) — quote their master ideas; do not contradict.
+3. Read `DEV_PLAN/RUST-WASM-MUSIC-VISUALIZER/{ARCHITECTURE,SOURCES,CURRICULUM}.md`.
+4. Cite HE only with verified anchors (Crichton Ownership Inventory; Almeida RustViz; Liu et al. for AI scaffolding implications). Declare the sequence-edge `[UNVERIFIED-GAP]`.
+5. Platform pins: crates.io / official books with check date — never invent versions.
+6. One TTOD epigraph by ID via ttod-bridge (architecture / boundaries preferred).
+7. Distinguish two “ownership” vocabularies in student prose:
+   - **system/boundary ownership** (browser · kernel · Leptos DOM · canvas)
+   - **permissions timelines** (borrow checker) — only if a lab actually hits it
+
+## STEP B — EMIT THREE ARTEFACTS
+
+### B1 · Conceptual half + speaker outline
+- One-sentence claim; why not obvious after L1.
+- Journey: what L1–L6 already proved; what UI host adds; what stays X2+.
+- Ownership table (Leptos / canvas / AudioContext / rAF / kernel).
+- ADR one-pager: why Leptos CSR default vs named peers.
+- Evidence + declared gap.
+- Code labels: Rust/Trunk blocks are **Template** or **Excerpt** unless a tested Codespaces/Dev Container path is proven — never fake CodeSandbox-ready for `cargo`/`trunk`.
+
+### B2 · Lab (workplace-like on the experiment repo)
+- Issue: add Leptos CSR control shell beside existing Vite/Three host **or** a tagged `start-trunk` sibling that talks to the same kernel ABI.
+- DoD: UI builds; kernel still loads; canvas island not destroyed on Leptos re-render; one host rAF; silence-safe mapping still passes.
+- Deliberately broken variant: competing rAF **or** Leptos replacing the canvas parent.
+- AI ACCEPT/REJECT log required for any generated Leptos boilerplate.
+
+### B3 · Individual exercises (not the product)
+- ≥1 diagnostic: wrong owner of canvas or second AudioContext.
+- ≥1 without AI: draw the two-Wasm memory/glue diagram and name who calls the kernel.
+- ≥1 ADR micro: reject egui or SSR for this player in ≤120 words with one platform reason.
+
+## STEP C — WIRE IT
+
+- Lesson under `web-foundations/docs/lessons/en/rust-wasm-music-visualizer/<slug>/index.md`
+- Register in `_data/lessons.yml`; link from sequence index
+- Frontmatter + TOC fence per publishing rules
+- `{% raw %}` any fence with `{{` / `${{`
+- Update `DEV_PLAN/RUST-FRONTEND/INDEX.md` status
+
+## STEP D — VERIFY
+
+- `npm run build` in web-foundations: no Liquid Warning
+- Publication/citation gates: no Ahmes/node IDs in student HTML
+- Pins dated; gap declared; L1 not rewritten
+- Honest `status: draft` until a runnable Trunk host tag exists in the experiment repo
+```
+
+---
+
+## 4. Non-negotiables
+
+1. **Do not re-teach L1.** Cite it; extend it.
+2. **Two Wasm artifacts** remain the teaching default.
+3. **CSR only** until a later forge explicitly opens SSR.
+4. **No citation without a node or a declared gap.** Platform docs = dated notes, not `(Author Year)`.
+5. **HE does not prove this sequence.** Say so on the student page as an open question, without leaking internal labels.
+6. Iterate the forge (this file + execute) when the human reviewer rejects a claim — prefer fixing the forger over papering the lesson.

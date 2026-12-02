@@ -6,15 +6,15 @@ date: 2026-11-24
 author: 'Rubén Vega Balbás, PhD'
 lang: en
 permalink: /lessons/en/rust-wasm-music-visualizer/
-description: 'Six executable lessons connecting Rust/Wasm, Web Audio and Three.js through a separately versioned music-visualizer experiment.'
-tags: [rust, wasm, web-audio, threejs, 3d, gpu, atelier, music-visualizer]
+description: 'Studio lessons connecting Rust/Wasm, Web Audio, Three.js and a draft Rust CSR UI host through a separately versioned music-visualizer experiment.'
+tags: [rust, wasm, web-audio, threejs, 3d, gpu, atelier, music-visualizer, leptos]
 status: complete
 category: 3d
 ---
 
 # Rust/Wasm Music Visualizer
 
-This is the canonical lesson index for the six-lesson studio. The runnable application is maintained separately in the [Rust/Wasm Music Visualizer experiment repository](https://github.com/ruvebal/rust-wasm-music-visualizer). Start with the [live X1 experiment](https://ruvebal.github.io/rust-wasm-music-visualizer/), then clone the repository when you need to edit code.
+This is the canonical lesson index for the studio. The runnable application is maintained separately in the [Rust/Wasm Music Visualizer experiment repository](https://github.com/ruvebal/rust-wasm-music-visualizer). Start with the [live X1 experiment](https://ruvebal.github.io/rust-wasm-music-visualizer/), then clone the repository when you need to edit code.
 
 Instructor: use the public [Teacher Guide](teacher-guide/) for setup, the professor’s making-of explanation, direct code references, the three-session timetable and the AI-use standard.
 
@@ -26,8 +26,9 @@ Instructor: use the public [Teacher Guide](teacher-guide/) for setup, the profes
 | [L4 · Animation systems and clocks](l4-clocks-controls/) | What is local time? | Pause, seek, loop and controls |
 | [L5 · Sending intention over a network](l5-websocket-control/) | What should cross a network? | A bounded remote preset/control |
 | [L6 · Proving and exhibiting the instrument](l6-proof-exhibition/) | What makes the work defensible? | Tests, benchmark and defence |
+| [L7 · Rust UI host · DOM beside the canvas](l7-rust-ui-host/) | Who owns the controls? | Leptos CSR shell beside the kernel (draft) |
 
-L1–L4 are runnable against the current X1 baseline. L5 becomes runnable when the X3 relay is tagged; L6 is the release and exhibition gate.
+L1–L4 are runnable against the current X1 baseline. L5 becomes runnable when the X3 relay is tagged; L6 is the release and exhibition gate. L7 is a **draft** second-paradigm UI-host lesson — it requires a Trunk/Leptos path tagged in the experiment repo before it leaves `draft`.
 
 ## Read the stack as one instrument
 
