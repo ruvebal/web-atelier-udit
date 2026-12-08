@@ -1,0 +1,291 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "fractal-architect.figcaption-data",
+  "release_id": "6dd1ead1f8a0c512",
+  "created_at": "2026-12-08T15:43:04.301Z",
+  "authorship": {
+    "name": "Ruvebal",
+    "email": "ruvebal@crea-comm.net"
+  },
+  "formulae": [
+    {
+      "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+      "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+      "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+      "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+      "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+      "citation": {
+        "inline": "(Barnsley et al. 1988, 225)",
+        "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+      },
+      "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+    }
+  ],
+  "figures": [
+    {
+      "uuid": "a1330c9e-ea78-5e08-bf5b-7af2810d5964",
+      "title": "IFS component tree 1 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w2 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 1 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "c46aff88f44cc9e69b86db2dcedddb6e6cc0478ed59fd81df4db521bbc76fd0a",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-01-island-2-c46aff88f44c.svg",
+        "png": "udit-cr-ifs-component-tree-01-island-2-c46aff88f44c.png",
+        "svg_sha256": "c46aff88f44cc9e69b86db2dcedddb6e6cc0478ed59fd81df4db521bbc76fd0a",
+        "png_sha256": "3850217ce21420df8152ed5b8560356b46cc8419b12f052703715fa0c1806371"
+      }
+    },
+    {
+      "uuid": "ebaac302-8956-5e68-b975-9df56556208d",
+      "title": "IFS component tree 2 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w3 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 2 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "26e514973c01959f836006f2e524cddcfede737dc2c828ea2d2400fc773fea6a",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-02-island-3-26e514973c01.svg",
+        "png": "udit-cr-ifs-component-tree-02-island-3-26e514973c01.png",
+        "svg_sha256": "26e514973c01959f836006f2e524cddcfede737dc2c828ea2d2400fc773fea6a",
+        "png_sha256": "aeda40cd6ac6076faf6ca2588ba205b311916c8926d598eb98a6121f73d2d234"
+      }
+    },
+    {
+      "uuid": "b542de73-803d-5d0a-852e-4b029e2a706e",
+      "title": "IFS component tree 3 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w1 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 3 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "c1c145f5a8580a764bfecc9bf6797f9f22ab93c385f3e4a47dabe8c3386162e4",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-03-island-1-c1c145f5a858.svg",
+        "png": "udit-cr-ifs-component-tree-03-island-1-c1c145f5a858.png",
+        "svg_sha256": "c1c145f5a8580a764bfecc9bf6797f9f22ab93c385f3e4a47dabe8c3386162e4",
+        "png_sha256": "c826f80b23041e921a80f1c32e7ea95360fc80ae13b06d9a3271c4b274144a25"
+      }
+    },
+    {
+      "uuid": "d53b8d43-464e-5c85-ba7f-fcf8fbd38a90",
+      "title": "IFS component tree 4 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w2∘w3 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 4 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "6cb61f981f584a76317d5777c1988c0fecbf7bbf7eda8baf0d866094aa3f5d11",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-04-island-23-6cb61f981f58.svg",
+        "png": "udit-cr-ifs-component-tree-04-island-23-6cb61f981f58.png",
+        "svg_sha256": "6cb61f981f584a76317d5777c1988c0fecbf7bbf7eda8baf0d866094aa3f5d11",
+        "png_sha256": "2a292a7d32b1c444daf3987022857afe9b7660781f5075a9256cece15b535a1d"
+      }
+    },
+    {
+      "uuid": "95326ff7-ced4-5932-a9a4-62e03f3eb41c",
+      "title": "IFS component tree 5 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w1∘w2 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 5 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "6212d9e23c2fafbf080af6d39ebeb10258e8ec982787bbcf03a924b24cfe6097",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-05-island-12-6212d9e23c2f.svg",
+        "png": "udit-cr-ifs-component-tree-05-island-12-6212d9e23c2f.png",
+        "svg_sha256": "6212d9e23c2fafbf080af6d39ebeb10258e8ec982787bbcf03a924b24cfe6097",
+        "png_sha256": "e63f0adbaffb512724ebf99baa064f98f438e3a6ba7c986139788bfe94ea19b1"
+      }
+    },
+    {
+      "uuid": "e909c8e1-1890-5569-88f0-b0dfb271f853",
+      "title": "IFS component tree 6 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w3∘w1 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 6 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "49936c58f3d1a0b1c45240d373b887a157a78d557fab78c5c79d62f41e818841",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-06-island-31-49936c58f3d1.svg",
+        "png": "udit-cr-ifs-component-tree-06-island-31-49936c58f3d1.png",
+        "svg_sha256": "49936c58f3d1a0b1c45240d373b887a157a78d557fab78c5c79d62f41e818841",
+        "png_sha256": "906b60e75becd65263c530ee2ff022a2512ff7fdb71116fe25be714a1093a821"
+      }
+    },
+    {
+      "uuid": "aa385399-f41c-55af-8c3e-1798f50ae4f7",
+      "title": "IFS component tree 7 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w2∘w1 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 7 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "845442c0b126483f1f4b97ec72d42acb3dc4e1a98f00a9b789f180bb24d0e4be",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-07-island-21-845442c0b126.svg",
+        "png": "udit-cr-ifs-component-tree-07-island-21-845442c0b126.png",
+        "svg_sha256": "845442c0b126483f1f4b97ec72d42acb3dc4e1a98f00a9b789f180bb24d0e4be",
+        "png_sha256": "999f6720b1ef2f7f803871b5dc16249676f05b0cbc6d68003866680f9cb20f2e"
+      }
+    },
+    {
+      "uuid": "8722cdb3-2858-5a46-bb96-f5da5adcc149",
+      "title": "IFS component tree 8 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w1∘w3 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 8 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "2c3269e5eabe2743f6282c79c673fb66d5d47a14202acf85039d8ebfeaa31469",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-08-island-13-2c3269e5eabe.svg",
+        "png": "udit-cr-ifs-component-tree-08-island-13-2c3269e5eabe.png",
+        "svg_sha256": "2c3269e5eabe2743f6282c79c673fb66d5d47a14202acf85039d8ebfeaa31469",
+        "png_sha256": "ae664817f98c72bd76ec74fe15ed8b3bac91391e7a714f83fc8b610499a4a75f"
+      }
+    }
+  ]
+}

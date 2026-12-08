@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Minimal partition backdrop</title>
+  <desc id="desc">A text-free field from the unique Mondrian Art n = 3 optimum (defect 2): three non-congruent rectangles 2×2, 1×3 and 2×1, turned through D4 and recolored within the Web Atelier palette.</desc>
+  <defs>
+    <linearGradient id="cr-mp-4-veil" x1="0" x2="1"><stop offset="0" stop-color="#050816" stop-opacity="0.97"/><stop offset="0.4" stop-color="#050816" stop-opacity="0.9"/><stop offset="0.54" stop-color="#050816" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#050816"/>
+  <g stroke="#f7f2e8" stroke-width="3" opacity="0.16"><line x1="1330.00" y1="0" x2="1330.00" y2="900"/><line x1="0" y1="565.00" x2="1600" y2="565.00"/></g><rect x="870.00" y="105.00" width="460.00" height="460.00" fill="#ff7a59"/><rect x="870.00" y="565.00" width="690.00" height="230.00" fill="#f3c969"/><rect x="1330.00" y="105.00" width="230.00" height="460.00" fill="#54d6be"/><g fill="none" stroke="#f7f2e8" stroke-width="12"><rect x="876.00" y="111.00" width="448.00" height="448.00"/><rect x="876.00" y="571.00" width="678.00" height="218.00"/><rect x="1336.00" y="111.00" width="218.00" height="448.00"/></g>
+  <rect width="1600" height="900" fill="url(#cr-mp-4-veil)"/>
+</svg>

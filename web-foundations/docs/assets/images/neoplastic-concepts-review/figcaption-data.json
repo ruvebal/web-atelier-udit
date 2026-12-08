@@ -1,0 +1,886 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "fractal-architect.figcaption-data",
+  "release_ids": [
+    "fa63edfe8e43eb10",
+    "057d2a5e917773dd",
+    "76e32865b6af0f23"
+  ],
+  "updated_at": "2026-12-08T15:43:05.145Z",
+  "authorship": {
+    "name": "Ruvebal",
+    "email": "ruvebal@crea-comm.net"
+  },
+  "formulae": [
+    {
+      "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+      "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+      "title": "Duijvestijn's simple perfect squared square (order 21)",
+      "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+      "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings.",
+      "citation": {
+        "inline": "(Duijvestijn 1978)",
+        "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+      },
+      "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+    },
+    {
+      "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+      "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+      "title": "Mondrian Art Problem (least area defect)",
+      "display": "d(n) = min (largest area − smallest area)",
+      "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+      "citation": {
+        "inline": "(OEIS Foundation Inc. 2016)",
+        "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+      },
+      "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+    },
+    {
+      "uuid": "9724cd1b-3a93-5d31-89f4-eee9eea6c585",
+      "fractal_hash256": "a6afb76095be08bb92c9beab020df22e3da92b420099bf82448312aa4e4470d3",
+      "title": "Minimal Mondrian partition (n = 3)",
+      "display": "d(3) = 2 · rectangles 2×2, 1×3, 2×1",
+      "basic_explanation": "The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles.",
+      "citation": {
+        "inline": "(OEIS Foundation Inc. 2016)",
+        "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+      },
+      "latex": "d(3) = 2\\quad (2\\times 2,\\ 1\\times 3,\\ 2\\times 1)"
+    }
+  ],
+  "figures": [
+    {
+      "uuid": "06d38e73-7c0f-529f-896f-a416bcdcb77d",
+      "title": "Squared-square field, symmetry 1 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 0; flat neoplastic colour (no recursive opening).",
+      "figcaption": "Squared-square field, symmetry 1 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings. (Duijvestijn 1978).",
+      "fractal_hash256": "345e88e51a7fc2b7123e2dbab08d1349041f55e86fc1590ff29f47bbccf6073c",
+      "created_at": "2026-12-08T15:43:03.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-01-flat-o0-345e88e51a7f.svg",
+        "png": "udit-cr-squared-square-01-flat-o0-345e88e51a7f.png",
+        "svg_sha256": "345e88e51a7fc2b7123e2dbab08d1349041f55e86fc1590ff29f47bbccf6073c",
+        "png_sha256": "503dd7f848a346e16d4407797aafdcfc7904df5221c7c6e35ff67194325ff590"
+      }
+    },
+    {
+      "uuid": "05090987-44cb-559a-9d78-00ddc6a799c8",
+      "title": "Squared-square field, symmetry 2 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 1; white planes of side ≥ 30/112 open into the whole to depth 1.",
+      "figcaption": "Squared-square field, symmetry 2 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings. (Duijvestijn 1978).",
+      "fractal_hash256": "c3773b7cf9a36159b4500493dba615a6e1c2d0eba765039e218c2523003dad76",
+      "created_at": "2026-12-08T15:43:03.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-02-d1-o1-c3773b7cf9a3.svg",
+        "png": "udit-cr-squared-square-02-d1-o1-c3773b7cf9a3.png",
+        "svg_sha256": "c3773b7cf9a36159b4500493dba615a6e1c2d0eba765039e218c2523003dad76",
+        "png_sha256": "5684a368c7a2af42140c6570bd0ff50fa99f8c77302221b9c4b2318d8de16a80"
+      }
+    },
+    {
+      "uuid": "912dbf45-f895-52d6-bd92-d61606ba3f74",
+      "title": "Squared-square field, symmetry 3 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 2; white planes of side ≥ 22/112 open into the whole to depth 1.",
+      "figcaption": "Squared-square field, symmetry 3 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings. (Duijvestijn 1978).",
+      "fractal_hash256": "f2ed5899a44e427ef189fdefb768c64b823a745a61599afa213a223ee198445f",
+      "created_at": "2026-12-08T15:43:03.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-03-d1-o2-f2ed5899a44e.svg",
+        "png": "udit-cr-squared-square-03-d1-o2-f2ed5899a44e.png",
+        "svg_sha256": "f2ed5899a44e427ef189fdefb768c64b823a745a61599afa213a223ee198445f",
+        "png_sha256": "26161bb16e2f0a9a687325a14e25e9290fd49fcfd716c82ce2f4e0fcf099d9da"
+      }
+    },
+    {
+      "uuid": "443e5456-024f-532f-87ff-894e0f46a91a",
+      "title": "Squared-square field, symmetry 4 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 3; white planes of side ≥ 24/112 open into the whole to depth 2.",
+      "figcaption": "Squared-square field, symmetry 4 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings. (Duijvestijn 1978).",
+      "fractal_hash256": "5d1f0c5be83a83664722bcc3bb9265cb0047b61721cb47f797a1466618a95dbe",
+      "created_at": "2026-12-08T15:43:03.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-04-d2-o3-5d1f0c5be83a.svg",
+        "png": "udit-cr-squared-square-04-d2-o3-5d1f0c5be83a.png",
+        "svg_sha256": "5d1f0c5be83a83664722bcc3bb9265cb0047b61721cb47f797a1466618a95dbe",
+        "png_sha256": "e4c406fc520440bd785d3b6acebb9dcebb5454d4b07e65daa045f8378d5f8269"
+      }
+    },
+    {
+      "uuid": "7f7a9692-b6c8-533d-b14e-d7de7aa6bf2a",
+      "title": "Squared-square field, symmetry 5 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 4; white planes of side ≥ 18/112 open into the whole to depth 2.",
+      "figcaption": "Squared-square field, symmetry 5 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings. (Duijvestijn 1978).",
+      "fractal_hash256": "e1126ed205d017d2415004fcdc7214dae2fcda81a84ed78aa6c9cd734ef7b511",
+      "created_at": "2026-12-08T15:43:03.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-05-d2-o4-e1126ed205d0.svg",
+        "png": "udit-cr-squared-square-05-d2-o4-e1126ed205d0.png",
+        "svg_sha256": "e1126ed205d017d2415004fcdc7214dae2fcda81a84ed78aa6c9cd734ef7b511",
+        "png_sha256": "08f1c611b1582a6eb25c7860b19316fa59f770699d3519a6f85cb44aff73590c"
+      }
+    },
+    {
+      "uuid": "74736ff0-9a93-53de-86a7-8048ade059f1",
+      "title": "Squared-square field, symmetry 6 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 5; white planes of side ≥ 26/112 open into the whole to depth 1.",
+      "figcaption": "Squared-square field, symmetry 6 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings. (Duijvestijn 1978).",
+      "fractal_hash256": "8c31e6c3710a55716185e381ef071ce2d1d0a0395a571db4cafdefc4aa1a70db",
+      "created_at": "2026-12-08T15:43:03.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-06-d1-o5-8c31e6c3710a.svg",
+        "png": "udit-cr-squared-square-06-d1-o5-8c31e6c3710a.png",
+        "svg_sha256": "8c31e6c3710a55716185e381ef071ce2d1d0a0395a571db4cafdefc4aa1a70db",
+        "png_sha256": "c65266b50546e9606ac1a90777ecf8152279293779af73cbcdecaf034ebb08dd"
+      }
+    },
+    {
+      "uuid": "69b52a45-d69c-5bb9-ab30-38b356f528e4",
+      "title": "Squared-square field, symmetry 7 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 6; white planes of side ≥ 20/112 open into the whole to depth 2.",
+      "figcaption": "Squared-square field, symmetry 7 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings. (Duijvestijn 1978).",
+      "fractal_hash256": "b8fcdd744404b4340973e32018c7ff043ca69e0c998880a9d7e0425797b48d8d",
+      "created_at": "2026-12-08T15:43:03.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-07-d2-o6-b8fcdd744404.svg",
+        "png": "udit-cr-squared-square-07-d2-o6-b8fcdd744404.png",
+        "svg_sha256": "b8fcdd744404b4340973e32018c7ff043ca69e0c998880a9d7e0425797b48d8d",
+        "png_sha256": "e8bdd9c7a389afac7a4af60f921e677ecc6680141e277bdfeb6533b6eb53dbe4"
+      }
+    },
+    {
+      "uuid": "205c605d-ea8e-5909-8eb2-76c44113aa28",
+      "title": "Squared-square field, symmetry 8 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 7; flat neoplastic colour (no recursive opening).",
+      "figcaption": "Squared-square field, symmetry 8 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings. (Duijvestijn 1978).",
+      "fractal_hash256": "92701b94bc8517f3e8fe9aae13dc5a59add72491c3c3c5aadb72359d2866fa3b",
+      "created_at": "2026-12-08T15:43:03.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². Variants flip D4 orientation and how deep white planes open into the whole again — flat colour fields beside recursive openings.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-08-d0-o7-92701b94bc85.svg",
+        "png": "udit-cr-squared-square-08-d0-o7-92701b94bc85.png",
+        "svg_sha256": "92701b94bc8517f3e8fe9aae13dc5a59add72491c3c3c5aadb72359d2866fa3b",
+        "png_sha256": "3485d71413f88dbdb03c28826c538a0aad967f2620defc2ec598ae579473d324"
+      }
+    },
+    {
+      "uuid": "a5200c87-e54c-57b3-9400-57e6c5032cb8",
+      "title": "Mondrian Art Problem, n = 5",
+      "description": "An optimal split of a 5 × 5 square into 3 non-congruent rectangles (D4 orientation 0); largest minus smallest area = 4.",
+      "figcaption": "Mondrian Art Problem, n = 5. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "e6b7b4976de8fe1df8213efb729faec0bbbe4a281d0e57b51beff178e620f845",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-01-n5-s0-o0-e6b7b4976de8.svg",
+        "png": "udit-cr-mondrian-art-01-n5-s0-o0-e6b7b4976de8.png",
+        "svg_sha256": "e6b7b4976de8fe1df8213efb729faec0bbbe4a281d0e57b51beff178e620f845",
+        "png_sha256": "44e8e1c76583931e310c3d70b3be1cf1fc80b274e8b6db36a45f0461ecee5e08"
+      }
+    },
+    {
+      "uuid": "5bc67a7e-19fe-5173-bf4c-6fc81cb7824d",
+      "title": "Mondrian Art Problem, n = 5",
+      "description": "An optimal split of a 5 × 5 square into 3 non-congruent rectangles (D4 orientation 3); largest minus smallest area = 4.",
+      "figcaption": "Mondrian Art Problem, n = 5. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "717df04b579ade475a226801467bbf6aa3e38bddb448f7d0777a34c30140823d",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-02-n5-s0-o3-717df04b579a.svg",
+        "png": "udit-cr-mondrian-art-02-n5-s0-o3-717df04b579a.png",
+        "svg_sha256": "717df04b579ade475a226801467bbf6aa3e38bddb448f7d0777a34c30140823d",
+        "png_sha256": "ac17c271dd2abb55f899f8f7dc01384fcdabc1a83fe2fc286d3aae836f4e50e9"
+      }
+    },
+    {
+      "uuid": "a20704fb-8bad-568c-9bf4-fc42c52c32a1",
+      "title": "Mondrian Art Problem, n = 5",
+      "description": "An optimal split of a 5 × 5 square into 3 non-congruent rectangles (D4 orientation 6); largest minus smallest area = 4.",
+      "figcaption": "Mondrian Art Problem, n = 5. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "89069a1952cb87ddf621f0e8528b3160c4b192fd66eefe668cf2a70a9aba8b5b",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-03-n5-s0-o6-89069a1952cb.svg",
+        "png": "udit-cr-mondrian-art-03-n5-s0-o6-89069a1952cb.png",
+        "svg_sha256": "89069a1952cb87ddf621f0e8528b3160c4b192fd66eefe668cf2a70a9aba8b5b",
+        "png_sha256": "91813d6eb38dd8d2c44dc909db57c5a7998b3d89983f47316c8ed3e9201e74c6"
+      }
+    },
+    {
+      "uuid": "7540e0bc-fb30-577c-b398-b260ab12252d",
+      "title": "Mondrian Art Problem, n = 6",
+      "description": "An optimal split of a 6 × 6 square into 5 non-congruent rectangles (D4 orientation 0); largest minus smallest area = 5.",
+      "figcaption": "Mondrian Art Problem, n = 6. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "ab6bd7a8da33cd7b9570daca91b83ba8d23b3362f80da5d8cc67509a382415d4",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-04-n6-s0-o0-ab6bd7a8da33.svg",
+        "png": "udit-cr-mondrian-art-04-n6-s0-o0-ab6bd7a8da33.png",
+        "svg_sha256": "ab6bd7a8da33cd7b9570daca91b83ba8d23b3362f80da5d8cc67509a382415d4",
+        "png_sha256": "0eb3db773e55bd6cb9231c3106c0fb486d2a957d1242c2e579ddc18b19adaf9d"
+      }
+    },
+    {
+      "uuid": "5025b8ed-d9ed-56f6-bcb4-e31cc1b21df0",
+      "title": "Mondrian Art Problem, n = 6",
+      "description": "An optimal split of a 6 × 6 square into 6 non-congruent rectangles (D4 orientation 2); largest minus smallest area = 5.",
+      "figcaption": "Mondrian Art Problem, n = 6. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "ea4050a33ce7778125cf461f53a2c3063a122533cf0cfbff7e189d74d1fee29b",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-05-n6-s9-o2-ea4050a33ce7.svg",
+        "png": "udit-cr-mondrian-art-05-n6-s9-o2-ea4050a33ce7.png",
+        "svg_sha256": "ea4050a33ce7778125cf461f53a2c3063a122533cf0cfbff7e189d74d1fee29b",
+        "png_sha256": "6ae55fc4d725702a3e7b3526b149be73b7a4926518f29ec1950ebc8a6f09c44a"
+      }
+    },
+    {
+      "uuid": "10f3d61a-7d2d-50b1-8cbb-65742fa3a610",
+      "title": "Mondrian Art Problem, n = 6",
+      "description": "An optimal split of a 6 × 6 square into 7 non-congruent rectangles (D4 orientation 5); largest minus smallest area = 5.",
+      "figcaption": "Mondrian Art Problem, n = 6. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "24ca087021d93027012b53257d72cc1dda08fc0351144552bc49c72d077f6099",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-06-n6-s18-o5-24ca087021d9.svg",
+        "png": "udit-cr-mondrian-art-06-n6-s18-o5-24ca087021d9.png",
+        "svg_sha256": "24ca087021d93027012b53257d72cc1dda08fc0351144552bc49c72d077f6099",
+        "png_sha256": "f020d5405dff4de8902a562bd690628b13f0cef5cb963b9442a549dc9c5194a7"
+      }
+    },
+    {
+      "uuid": "3883431c-a517-5d6d-af6b-f308df062532",
+      "title": "Mondrian Art Problem, n = 7",
+      "description": "An optimal split of a 7 × 7 square into 5 non-congruent rectangles (D4 orientation 1); largest minus smallest area = 5.",
+      "figcaption": "Mondrian Art Problem, n = 7. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "53af501a7611ffd90a5b0cf1e328301ed56af240a774cd4de254c91efe18f56d",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-07-n7-s0-o1-53af501a7611.svg",
+        "png": "udit-cr-mondrian-art-07-n7-s0-o1-53af501a7611.png",
+        "svg_sha256": "53af501a7611ffd90a5b0cf1e328301ed56af240a774cd4de254c91efe18f56d",
+        "png_sha256": "e8e43a2040122027655fb2f734988d8610befe42604056332ccf8985e327f9d4"
+      }
+    },
+    {
+      "uuid": "9a06e417-adf1-5c9b-b57d-08dcad9686a6",
+      "title": "Mondrian Art Problem, n = 7",
+      "description": "An optimal split of a 7 × 7 square into 8 non-congruent rectangles (D4 orientation 4); largest minus smallest area = 5.",
+      "figcaption": "Mondrian Art Problem, n = 7. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "570c6571946e47fc7fe4bb32990185e294fb7de0453b712583774bb0799b856d",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-08-n7-s20-o4-570c6571946e.svg",
+        "png": "udit-cr-mondrian-art-08-n7-s20-o4-570c6571946e.png",
+        "svg_sha256": "570c6571946e47fc7fe4bb32990185e294fb7de0453b712583774bb0799b856d",
+        "png_sha256": "cc4977387d5471a6a9f28b2d3dd3076846e2694105850baf86c85e8c27ed1cf7"
+      }
+    },
+    {
+      "uuid": "a0450b53-8911-5a7f-aca2-21a6e70b849e",
+      "title": "Mondrian Art Problem, n = 8",
+      "description": "An optimal split of a 8 × 8 square into 6 non-congruent rectangles (D4 orientation 0); largest minus smallest area = 6.",
+      "figcaption": "Mondrian Art Problem, n = 8. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "1cb34b72c367785d2fd24c6050fdb4c389313d7fc435f0cc16ddcbdc4d9b3438",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-09-n8-s0-o0-1cb34b72c367.svg",
+        "png": "udit-cr-mondrian-art-09-n8-s0-o0-1cb34b72c367.png",
+        "svg_sha256": "1cb34b72c367785d2fd24c6050fdb4c389313d7fc435f0cc16ddcbdc4d9b3438",
+        "png_sha256": "3ef2ed0c457b86b2148f8573102b8e25a4b9007ebc92e08dbadb6760921dfea6"
+      }
+    },
+    {
+      "uuid": "29c16f06-88dd-532f-ad06-81c6c3262bf1",
+      "title": "Mondrian Art Problem, n = 8",
+      "description": "An optimal split of a 8 × 8 square into 6 non-congruent rectangles (D4 orientation 7); largest minus smallest area = 6.",
+      "figcaption": "Mondrian Art Problem, n = 8. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "f88c06f9bfa7084812699b1d5c42addb8c365461172af5eaf130723b866f5495",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-10-n8-s6-o7-f88c06f9bfa7.svg",
+        "png": "udit-cr-mondrian-art-10-n8-s6-o7-f88c06f9bfa7.png",
+        "svg_sha256": "f88c06f9bfa7084812699b1d5c42addb8c365461172af5eaf130723b866f5495",
+        "png_sha256": "06fa098622de82dc453bb167449a4f2218463111e78477e45754c1fe609aff39"
+      }
+    },
+    {
+      "uuid": "8241eb0c-3a84-5d58-ae92-29d2d4ffcfb7",
+      "title": "Minimal partition mark, symmetry 1",
+      "description": "The n = 3 optimum (areas 4, 3, 2) as a single mark under D4 orientation 0, role cycle 0.",
+      "figcaption": "Minimal partition mark, symmetry 1. d(3) = 2 · rectangles 2×2, 1×3, 2×1. The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "e751db77d2e1f70e801c341b259570cc799666e84aa63141dd2f6ae57c4e9736",
+      "created_at": "2026-12-08T15:43:05.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "9724cd1b-3a93-5d31-89f4-eee9eea6c585",
+          "fractal_hash256": "a6afb76095be08bb92c9beab020df22e3da92b420099bf82448312aa4e4470d3",
+          "title": "Minimal Mondrian partition (n = 3)",
+          "display": "d(3) = 2 · rectangles 2×2, 1×3, 2×1",
+          "basic_explanation": "The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(3) = 2\\quad (2\\times 2,\\ 1\\times 3,\\ 2\\times 1)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-minimal-partition-01-mark-o0-e751db77d2e1.svg",
+        "png": "udit-cr-minimal-partition-01-mark-o0-e751db77d2e1.png",
+        "svg_sha256": "e751db77d2e1f70e801c341b259570cc799666e84aa63141dd2f6ae57c4e9736",
+        "png_sha256": "abb53e235c055d63a45b13547fefb775eb55b20c18f2bf57888de7f3bdcff8a9"
+      }
+    },
+    {
+      "uuid": "6286a5e6-3159-5ea9-8196-6b1b8a298b3e",
+      "title": "Minimal partition mark, symmetry 3",
+      "description": "The n = 3 optimum (areas 4, 3, 2) as a single mark under D4 orientation 2, role cycle 1.",
+      "figcaption": "Minimal partition mark, symmetry 3. d(3) = 2 · rectangles 2×2, 1×3, 2×1. The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "144ba5f8340599caec484aeecd6134daee4679309485ef6c279146840923e371",
+      "created_at": "2026-12-08T15:43:05.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "9724cd1b-3a93-5d31-89f4-eee9eea6c585",
+          "fractal_hash256": "a6afb76095be08bb92c9beab020df22e3da92b420099bf82448312aa4e4470d3",
+          "title": "Minimal Mondrian partition (n = 3)",
+          "display": "d(3) = 2 · rectangles 2×2, 1×3, 2×1",
+          "basic_explanation": "The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(3) = 2\\quad (2\\times 2,\\ 1\\times 3,\\ 2\\times 1)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-minimal-partition-02-mark-o2-144ba5f83405.svg",
+        "png": "udit-cr-minimal-partition-02-mark-o2-144ba5f83405.png",
+        "svg_sha256": "144ba5f8340599caec484aeecd6134daee4679309485ef6c279146840923e371",
+        "png_sha256": "9f8cdcc1518e0be684bd580e3639ab2060dc6eb673ec1c928fe5840344f72261"
+      }
+    },
+    {
+      "uuid": "8c001ab3-3944-5021-8e3b-31abef017c53",
+      "title": "Minimal partition mark, symmetry 6",
+      "description": "The n = 3 optimum (areas 4, 3, 2) as a single mark under D4 orientation 5, role cycle 2.",
+      "figcaption": "Minimal partition mark, symmetry 6. d(3) = 2 · rectangles 2×2, 1×3, 2×1. The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "75d3f7df719f72eb1a05b325e3ea18dc179d2dacc76c44eddc82a6253ed2b6b2",
+      "created_at": "2026-12-08T15:43:05.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "9724cd1b-3a93-5d31-89f4-eee9eea6c585",
+          "fractal_hash256": "a6afb76095be08bb92c9beab020df22e3da92b420099bf82448312aa4e4470d3",
+          "title": "Minimal Mondrian partition (n = 3)",
+          "display": "d(3) = 2 · rectangles 2×2, 1×3, 2×1",
+          "basic_explanation": "The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(3) = 2\\quad (2\\times 2,\\ 1\\times 3,\\ 2\\times 1)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-minimal-partition-03-mark-o5-75d3f7df719f.svg",
+        "png": "udit-cr-minimal-partition-03-mark-o5-75d3f7df719f.png",
+        "svg_sha256": "75d3f7df719f72eb1a05b325e3ea18dc179d2dacc76c44eddc82a6253ed2b6b2",
+        "png_sha256": "e93038ea92980e6d94b8c04a0093bda87a08ee35a2c5a287fa0a0ea793d092d0"
+      }
+    },
+    {
+      "uuid": "7ee974fc-30c8-5139-b83b-990a16092bf0",
+      "title": "Minimal partition mark, symmetry 8",
+      "description": "The n = 3 optimum (areas 4, 3, 2) as a single mark under D4 orientation 7, role cycle 3.",
+      "figcaption": "Minimal partition mark, symmetry 8. d(3) = 2 · rectangles 2×2, 1×3, 2×1. The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "246f456cf36b34ab5728f1ec6fdb2a8632196777b665d0f9374b9aabe6a1656a",
+      "created_at": "2026-12-08T15:43:05.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "9724cd1b-3a93-5d31-89f4-eee9eea6c585",
+          "fractal_hash256": "a6afb76095be08bb92c9beab020df22e3da92b420099bf82448312aa4e4470d3",
+          "title": "Minimal Mondrian partition (n = 3)",
+          "display": "d(3) = 2 · rectangles 2×2, 1×3, 2×1",
+          "basic_explanation": "The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(3) = 2\\quad (2\\times 2,\\ 1\\times 3,\\ 2\\times 1)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-minimal-partition-04-mark-o7-246f456cf36b.svg",
+        "png": "udit-cr-minimal-partition-04-mark-o7-246f456cf36b.png",
+        "svg_sha256": "246f456cf36b34ab5728f1ec6fdb2a8632196777b665d0f9374b9aabe6a1656a",
+        "png_sha256": "f33d35c753573166caa6c7d43c0d14cc96375c1831625d1a0277fe1347d26fa6"
+      }
+    },
+    {
+      "uuid": "be8cecc4-c3c8-5d7b-bf33-8c9937bf5b8b",
+      "title": "Minimal partition lattice 2×3",
+      "description": "A 2×3 lattice of the n = 3 optimum (defect 2) under D4 orientation 1, role cycle 0.",
+      "figcaption": "Minimal partition lattice 2×3. d(3) = 2 · rectangles 2×2, 1×3, 2×1. The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "55523d1c948c1176f0e1504ed079b38a73be7e9d81789aa1dc03abe582806f62",
+      "created_at": "2026-12-08T15:43:05.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "9724cd1b-3a93-5d31-89f4-eee9eea6c585",
+          "fractal_hash256": "a6afb76095be08bb92c9beab020df22e3da92b420099bf82448312aa4e4470d3",
+          "title": "Minimal Mondrian partition (n = 3)",
+          "display": "d(3) = 2 · rectangles 2×2, 1×3, 2×1",
+          "basic_explanation": "The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(3) = 2\\quad (2\\times 2,\\ 1\\times 3,\\ 2\\times 1)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-minimal-partition-05-lat-2x3-55523d1c948c.svg",
+        "png": "udit-cr-minimal-partition-05-lat-2x3-55523d1c948c.png",
+        "svg_sha256": "55523d1c948c1176f0e1504ed079b38a73be7e9d81789aa1dc03abe582806f62",
+        "png_sha256": "c02a2ec9886913df215c2fb32860e089fc89ee7d503d6bc21b937b1f2679ac31"
+      }
+    },
+    {
+      "uuid": "fda11528-9c77-5996-80a3-dac695f72152",
+      "title": "Minimal partition lattice 3×2",
+      "description": "A 3×2 lattice of the n = 3 optimum (defect 2) under D4 orientation 3, role cycle 1.",
+      "figcaption": "Minimal partition lattice 3×2. d(3) = 2 · rectangles 2×2, 1×3, 2×1. The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "236f1881a43ce8334718407a0f4e3a8af260158e0dee96dd84c6f25db49869a2",
+      "created_at": "2026-12-08T15:43:05.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "9724cd1b-3a93-5d31-89f4-eee9eea6c585",
+          "fractal_hash256": "a6afb76095be08bb92c9beab020df22e3da92b420099bf82448312aa4e4470d3",
+          "title": "Minimal Mondrian partition (n = 3)",
+          "display": "d(3) = 2 · rectangles 2×2, 1×3, 2×1",
+          "basic_explanation": "The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(3) = 2\\quad (2\\times 2,\\ 1\\times 3,\\ 2\\times 1)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-minimal-partition-06-lat-3x2-236f1881a43c.svg",
+        "png": "udit-cr-minimal-partition-06-lat-3x2-236f1881a43c.png",
+        "svg_sha256": "236f1881a43ce8334718407a0f4e3a8af260158e0dee96dd84c6f25db49869a2",
+        "png_sha256": "95c0104d11e11c6eb341a12b16eabf6b578eadccea8938825e35380182b89237"
+      }
+    },
+    {
+      "uuid": "a09c8ec0-e71b-563e-ac7e-f099df7648eb",
+      "title": "Minimal partition lattice 2×2",
+      "description": "A 2×2 lattice of the n = 3 optimum (defect 2) under D4 orientation 4, role cycle 2.",
+      "figcaption": "Minimal partition lattice 2×2. d(3) = 2 · rectangles 2×2, 1×3, 2×1. The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "fea92481bb63c2b5dc08a1c88db30d93bec44dad19b378d97e802f1a636e348b",
+      "created_at": "2026-12-08T15:43:05.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "9724cd1b-3a93-5d31-89f4-eee9eea6c585",
+          "fractal_hash256": "a6afb76095be08bb92c9beab020df22e3da92b420099bf82448312aa4e4470d3",
+          "title": "Minimal Mondrian partition (n = 3)",
+          "display": "d(3) = 2 · rectangles 2×2, 1×3, 2×1",
+          "basic_explanation": "The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(3) = 2\\quad (2\\times 2,\\ 1\\times 3,\\ 2\\times 1)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-minimal-partition-07-lat-2x2-fea92481bb63.svg",
+        "png": "udit-cr-minimal-partition-07-lat-2x2-fea92481bb63.png",
+        "svg_sha256": "fea92481bb63c2b5dc08a1c88db30d93bec44dad19b378d97e802f1a636e348b",
+        "png_sha256": "953514df8862f069685be8218aa6aa4c976ae2690f07a3ab08abc22fc5215814"
+      }
+    },
+    {
+      "uuid": "bd19510a-e7d2-5257-914d-476ec0cf1f93",
+      "title": "Minimal partition lattice 3×3",
+      "description": "A 3×3 lattice of the n = 3 optimum (defect 2) under D4 orientation 6, role cycle 3.",
+      "figcaption": "Minimal partition lattice 3×3. d(3) = 2 · rectangles 2×2, 1×3, 2×1. The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "a34c365e5ca93d14326e77f9dbcd93df518434e0bc08ef034f73bd94fa45c0fd",
+      "created_at": "2026-12-08T15:43:05.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "9724cd1b-3a93-5d31-89f4-eee9eea6c585",
+          "fractal_hash256": "a6afb76095be08bb92c9beab020df22e3da92b420099bf82448312aa4e4470d3",
+          "title": "Minimal Mondrian partition (n = 3)",
+          "display": "d(3) = 2 · rectangles 2×2, 1×3, 2×1",
+          "basic_explanation": "The unique (up to symmetry) least-defect partition of a 3 × 3 square into three non-congruent integer rectangles — the studio favicon geometry. Backdrops either enlarge the mark or lattice it across the right field, cycling Web Atelier roles.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(3) = 2\\quad (2\\times 2,\\ 1\\times 3,\\ 2\\times 1)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-minimal-partition-08-lat-3x3-a34c365e5ca9.svg",
+        "png": "udit-cr-minimal-partition-08-lat-3x3-a34c365e5ca9.png",
+        "svg_sha256": "a34c365e5ca93d14326e77f9dbcd93df518434e0bc08ef034f73bd94fa45c0fd",
+        "png_sha256": "e829f830c0f7216619c85c1d363ccd5fc20fec51a2e2e72a18af994d32a855df"
+      }
+    }
+  ]
+}

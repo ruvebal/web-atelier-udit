@@ -1,0 +1,849 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "fractal-architect.figcaption-data",
+  "release_ids": [
+    "6dd1ead1f8a0c512",
+    "f2064f4c49bb98a9",
+    "25d42ecf13aa3cf3"
+  ],
+  "updated_at": "2026-12-08T15:43:06.301Z",
+  "authorship": {
+    "name": "Ruvebal",
+    "email": "ruvebal@crea-comm.net"
+  },
+  "formulae": [
+    {
+      "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+      "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+      "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+      "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+      "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+      "citation": {
+        "inline": "(Barnsley et al. 1988, 225)",
+        "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+      },
+      "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+    },
+    {
+      "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+      "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+      "title": "Parametric L-system tree production rule",
+      "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+      "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+      "citation": {
+        "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+        "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+      },
+      "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+    },
+    {
+      "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+      "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+      "title": "Hénon strange attractor",
+      "display": "H(x,y) = (y+1-ax², bx)",
+      "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+      "citation": {
+        "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+        "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+      },
+      "latex": "H(x,y) = (y+1-ax^2, bx)",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+    }
+  ],
+  "figures": [
+    {
+      "uuid": "a1330c9e-ea78-5e08-bf5b-7af2810d5964",
+      "title": "IFS component tree 1 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w2 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 1 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "c46aff88f44cc9e69b86db2dcedddb6e6cc0478ed59fd81df4db521bbc76fd0a",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-01-island-2-c46aff88f44c.svg",
+        "png": "udit-cr-ifs-component-tree-01-island-2-c46aff88f44c.png",
+        "svg_sha256": "c46aff88f44cc9e69b86db2dcedddb6e6cc0478ed59fd81df4db521bbc76fd0a",
+        "png_sha256": "3850217ce21420df8152ed5b8560356b46cc8419b12f052703715fa0c1806371"
+      }
+    },
+    {
+      "uuid": "ebaac302-8956-5e68-b975-9df56556208d",
+      "title": "IFS component tree 2 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w3 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 2 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "26e514973c01959f836006f2e524cddcfede737dc2c828ea2d2400fc773fea6a",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-02-island-3-26e514973c01.svg",
+        "png": "udit-cr-ifs-component-tree-02-island-3-26e514973c01.png",
+        "svg_sha256": "26e514973c01959f836006f2e524cddcfede737dc2c828ea2d2400fc773fea6a",
+        "png_sha256": "aeda40cd6ac6076faf6ca2588ba205b311916c8926d598eb98a6121f73d2d234"
+      }
+    },
+    {
+      "uuid": "b542de73-803d-5d0a-852e-4b029e2a706e",
+      "title": "IFS component tree 3 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w1 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 3 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "c1c145f5a8580a764bfecc9bf6797f9f22ab93c385f3e4a47dabe8c3386162e4",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-03-island-1-c1c145f5a858.svg",
+        "png": "udit-cr-ifs-component-tree-03-island-1-c1c145f5a858.png",
+        "svg_sha256": "c1c145f5a8580a764bfecc9bf6797f9f22ab93c385f3e4a47dabe8c3386162e4",
+        "png_sha256": "c826f80b23041e921a80f1c32e7ea95360fc80ae13b06d9a3271c4b274144a25"
+      }
+    },
+    {
+      "uuid": "d53b8d43-464e-5c85-ba7f-fcf8fbd38a90",
+      "title": "IFS component tree 4 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w2∘w3 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 4 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "6cb61f981f584a76317d5777c1988c0fecbf7bbf7eda8baf0d866094aa3f5d11",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-04-island-23-6cb61f981f58.svg",
+        "png": "udit-cr-ifs-component-tree-04-island-23-6cb61f981f58.png",
+        "svg_sha256": "6cb61f981f584a76317d5777c1988c0fecbf7bbf7eda8baf0d866094aa3f5d11",
+        "png_sha256": "2a292a7d32b1c444daf3987022857afe9b7660781f5075a9256cece15b535a1d"
+      }
+    },
+    {
+      "uuid": "95326ff7-ced4-5932-a9a4-62e03f3eb41c",
+      "title": "IFS component tree 5 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w1∘w2 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 5 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "6212d9e23c2fafbf080af6d39ebeb10258e8ec982787bbcf03a924b24cfe6097",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-05-island-12-6212d9e23c2f.svg",
+        "png": "udit-cr-ifs-component-tree-05-island-12-6212d9e23c2f.png",
+        "svg_sha256": "6212d9e23c2fafbf080af6d39ebeb10258e8ec982787bbcf03a924b24cfe6097",
+        "png_sha256": "e63f0adbaffb512724ebf99baa064f98f438e3a6ba7c986139788bfe94ea19b1"
+      }
+    },
+    {
+      "uuid": "e909c8e1-1890-5569-88f0-b0dfb271f853",
+      "title": "IFS component tree 6 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w3∘w1 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 6 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "49936c58f3d1a0b1c45240d373b887a157a78d557fab78c5c79d62f41e818841",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-06-island-31-49936c58f3d1.svg",
+        "png": "udit-cr-ifs-component-tree-06-island-31-49936c58f3d1.png",
+        "svg_sha256": "49936c58f3d1a0b1c45240d373b887a157a78d557fab78c5c79d62f41e818841",
+        "png_sha256": "906b60e75becd65263c530ee2ff022a2512ff7fdb71116fe25be714a1093a821"
+      }
+    },
+    {
+      "uuid": "aa385399-f41c-55af-8c3e-1798f50ae4f7",
+      "title": "IFS component tree 7 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w2∘w1 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 7 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "845442c0b126483f1f4b97ec72d42acb3dc4e1a98f00a9b789f180bb24d0e4be",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-07-island-21-845442c0b126.svg",
+        "png": "udit-cr-ifs-component-tree-07-island-21-845442c0b126.png",
+        "svg_sha256": "845442c0b126483f1f4b97ec72d42acb3dc4e1a98f00a9b789f180bb24d0e4be",
+        "png_sha256": "999f6720b1ef2f7f803871b5dc16249676f05b0cbc6d68003866680f9cb20f2e"
+      }
+    },
+    {
+      "uuid": "8722cdb3-2858-5a46-bb96-f5da5adcc149",
+      "title": "IFS component tree 8 of 8",
+      "description": "The Sierpinski IFS address tree to depth 6 (1,093 nodes): each child is one of three contraction maps applied to its parent; subtree w1∘w3 and one root-to-leaf path are highlighted.",
+      "figcaption": "IFS component tree 8 of 8. P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P). The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle. (Barnsley et al. 1988, 225).",
+      "fractal_hash256": "2c3269e5eabe2743f6282c79c673fb66d5d47a14202acf85039d8ebfeaa31469",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+          "fractal_hash256": "b1dcabe0a4b74ec605d76188dc236207a15b2c9a532135d0120e0aaaa8d4a947",
+          "title": "Hutchinson IFS attractor union (Sierpinski-triangle instance)",
+          "display": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+          "basic_explanation": "The attractor P is the unique set left invariant by the union of N contraction maps. Each node here applies one of the three verified half-scale maps to its parent, so six levels of addresses already trace the Sierpinski triangle.",
+          "citation": {
+            "inline": "(Barnsley et al. 1988, 225)",
+            "chicago": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer."
+          },
+          "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>w</mi><mn>1</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mn>2</mn></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0222A;</mo><mo>&#x022EF;</mo><mo>&#x0222A;</mo><msub><mi>w</mi><mi>N</mi></msub><mo stretchy=\"false\">&#x00028;</mo><mi>P</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-ifs-component-tree-08-island-13-2c3269e5eabe.svg",
+        "png": "udit-cr-ifs-component-tree-08-island-13-2c3269e5eabe.png",
+        "svg_sha256": "2c3269e5eabe2743f6282c79c673fb66d5d47a14202acf85039d8ebfeaa31469",
+        "png_sha256": "ae664817f98c72bd76ec74fe15ed8b3bac91391e7a714f83fc8b610499a4a75f"
+      }
+    },
+    {
+      "uuid": "3b775f60-07e1-534e-8c44-0e2022f60968",
+      "title": "L-system route map 1 of 8",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn growing up, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 1 of 8. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "2a6ce32bdcc62c86435b661a8930acd7ba53f17374bbda66989fdc772712d9c0",
+      "created_at": "2026-12-08T15:43:05.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-01-up-a-2a6ce32bdcc6.svg",
+        "png": "udit-cr-lsystem-routes-01-up-a-2a6ce32bdcc6.png",
+        "svg_sha256": "2a6ce32bdcc62c86435b661a8930acd7ba53f17374bbda66989fdc772712d9c0",
+        "png_sha256": "2afb6ef3fb26d667d1844fce96583a061db97667298041e69a32814f255abfa2"
+      }
+    },
+    {
+      "uuid": "73a25f10-a772-5572-9170-100bba78d743",
+      "title": "L-system route map 2 of 8",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn hanging down, like a sitemap, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 2 of 8. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "89aef508a67bb37e7abb81c6a4065f96501ae545f0ee34d5f2620d7b583d9625",
+      "created_at": "2026-12-08T15:43:05.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-02-down-a-89aef508a67b.svg",
+        "png": "udit-cr-lsystem-routes-02-down-a-89aef508a67b.png",
+        "svg_sha256": "89aef508a67bb37e7abb81c6a4065f96501ae545f0ee34d5f2620d7b583d9625",
+        "png_sha256": "27d59ceb8a8d7062ba8c1e93f0ac953c11569da791268ebe60877a246941cac0"
+      }
+    },
+    {
+      "uuid": "9841b044-17c7-5044-90d2-54d0bbcb9470",
+      "title": "L-system route map 3 of 8",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn growing up, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 3 of 8. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "a584057bbf6f06eddf10e28f15838f163f883aa97299a7b720b2feaa3427fede",
+      "created_at": "2026-12-08T15:43:05.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-03-up-b-a584057bbf6f.svg",
+        "png": "udit-cr-lsystem-routes-03-up-b-a584057bbf6f.png",
+        "svg_sha256": "a584057bbf6f06eddf10e28f15838f163f883aa97299a7b720b2feaa3427fede",
+        "png_sha256": "b7a258d6365342f93834f31ef301e86fc443dc9e23b8fce64f01bb001564a16e"
+      }
+    },
+    {
+      "uuid": "b5cbd315-1160-5d3e-a7f9-607fc0697895",
+      "title": "L-system route map 4 of 8",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn hanging down, like a sitemap, mirrored, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 4 of 8. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "253dc9a9d6a28d6d5436128139f0d1dfc7cf92f815d0fbd381f9652243c50e52",
+      "created_at": "2026-12-08T15:43:05.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-04-down-b-253dc9a9d6a2.svg",
+        "png": "udit-cr-lsystem-routes-04-down-b-253dc9a9d6a2.png",
+        "svg_sha256": "253dc9a9d6a28d6d5436128139f0d1dfc7cf92f815d0fbd381f9652243c50e52",
+        "png_sha256": "90a02118bbb14aed79e803cead289c83ff128e3524c6342b49c3e7ef4c5c95e9"
+      }
+    },
+    {
+      "uuid": "17613d8a-e099-5a5c-8df1-b06bcdc59197",
+      "title": "L-system route map 5 of 8",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn growing up, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 5 of 8. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "b9e1512281b74ec648a2ebef7ad1c51a99237182c0c3b295d7902b11109ec2e8",
+      "created_at": "2026-12-08T15:43:05.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-05-up-c-b9e1512281b7.svg",
+        "png": "udit-cr-lsystem-routes-05-up-c-b9e1512281b7.png",
+        "svg_sha256": "b9e1512281b74ec648a2ebef7ad1c51a99237182c0c3b295d7902b11109ec2e8",
+        "png_sha256": "f02fd05433f0dc5b3012c07e6fd25d4bb5326d7a2a851db7a2d70c82cfbc270e"
+      }
+    },
+    {
+      "uuid": "825b54df-9065-56a8-8b47-76fa9ea9b4fe",
+      "title": "L-system route map 6 of 8",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn hanging down, like a sitemap, mirrored, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 6 of 8. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "61edf186b4bfbad6fc52a680656c64ec791299c6758d973a23b2e046eaac9298",
+      "created_at": "2026-12-08T15:43:05.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-06-down-c-61edf186b4bf.svg",
+        "png": "udit-cr-lsystem-routes-06-down-c-61edf186b4bf.png",
+        "svg_sha256": "61edf186b4bfbad6fc52a680656c64ec791299c6758d973a23b2e046eaac9298",
+        "png_sha256": "9dc38d8af3ee8a1a4a3fd8e525a225898e997bd3e11013fcc5f4154c238929b3"
+      }
+    },
+    {
+      "uuid": "583a4cb7-2488-5d31-be91-0b263773efad",
+      "title": "L-system route map 7 of 8",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn growing up, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 7 of 8. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "0d0d19c2a5d8e9014d5c1d5f229f63297c580201d03bcb3a86aa1e0a18d92786",
+      "created_at": "2026-12-08T15:43:05.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-07-up-d-0d0d19c2a5d8.svg",
+        "png": "udit-cr-lsystem-routes-07-up-d-0d0d19c2a5d8.png",
+        "svg_sha256": "0d0d19c2a5d8e9014d5c1d5f229f63297c580201d03bcb3a86aa1e0a18d92786",
+        "png_sha256": "fe7ec2ce9aead260ba028308ff8c44a94405ec21ffc6c64a12651ec071d1403b"
+      }
+    },
+    {
+      "uuid": "f8601367-665f-552c-838e-7f9490492ba3",
+      "title": "L-system route map 8 of 8",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn hanging down, like a sitemap, mirrored, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 8 of 8. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "4746ff228da1481ae04cf9d8f66bab7397ec177cae0845b88d141dd9644a7446",
+      "created_at": "2026-12-08T15:43:05.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-08-down-d-4746ff228da1.svg",
+        "png": "udit-cr-lsystem-routes-08-down-d-4746ff228da1.png",
+        "svg_sha256": "4746ff228da1481ae04cf9d8f66bab7397ec177cae0845b88d141dd9644a7446",
+        "png_sha256": "7f6aee1d16c4d503cc1ae6aa962a997c3b2e99f0cc209b8b4ca55a2d0cb6c54b"
+      }
+    },
+    {
+      "uuid": "38a21c57-9552-5bfc-a9c1-4aa81843aa07",
+      "title": "Hénon dot matrix 1 of 8",
+      "description": "259,900 Hénon iterates binned onto a 8-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 1 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "fea0d40686f657bc11987ae658348c3e898f18efe6e30ebca62157646d6da995",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-01-wide-8-fea0d40686f6.svg",
+        "png": "udit-cr-henon-dot-matrix-01-wide-8-fea0d40686f6.png",
+        "svg_sha256": "fea0d40686f657bc11987ae658348c3e898f18efe6e30ebca62157646d6da995",
+        "png_sha256": "fd609aec8b7dc8f7b81fc8bd60152914b52387acf549ead35b51029490bab04d"
+      }
+    },
+    {
+      "uuid": "d4d2cbeb-8c92-5513-bb71-580dd6f4de49",
+      "title": "Hénon dot matrix 2 of 8",
+      "description": "259,900 Hénon iterates binned onto a 9-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 2 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "1efdd271f4f56895efc541d6198e16d5e2bf45e6ff39c93a9db048158c7990c7",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-02-tall-9-1efdd271f4f5.svg",
+        "png": "udit-cr-henon-dot-matrix-02-tall-9-1efdd271f4f5.png",
+        "svg_sha256": "1efdd271f4f56895efc541d6198e16d5e2bf45e6ff39c93a9db048158c7990c7",
+        "png_sha256": "33b0f70810483a1fa7a5e096f5c660c9412648e1b11a31f2d788e709d519e8d9"
+      }
+    },
+    {
+      "uuid": "3d1066e3-ae20-54fa-be99-55370d9535ee",
+      "title": "Hénon dot matrix 3 of 8",
+      "description": "259,900 Hénon iterates binned onto a 10-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 3 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "9af2837e91a3e15bbd6d5a113b8ec80d7a820595069b34da242fb7df94650c24",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-03-wide-10-9af2837e91a3.svg",
+        "png": "udit-cr-henon-dot-matrix-03-wide-10-9af2837e91a3.png",
+        "svg_sha256": "9af2837e91a3e15bbd6d5a113b8ec80d7a820595069b34da242fb7df94650c24",
+        "png_sha256": "00e2637b909e78648a9a512ea4cd18fff3078f8eb99332e55dc7a6543e0905f3"
+      }
+    },
+    {
+      "uuid": "891eac02-b2a1-5105-9ca0-241778ddec92",
+      "title": "Hénon dot matrix 4 of 8",
+      "description": "259,900 Hénon iterates binned onto a 7-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 4 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "31fd4e563207766a2550efc68d89ab92479d108471e77b5b9d515df05a5e9479",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-04-tall-7-31fd4e563207.svg",
+        "png": "udit-cr-henon-dot-matrix-04-tall-7-31fd4e563207.png",
+        "svg_sha256": "31fd4e563207766a2550efc68d89ab92479d108471e77b5b9d515df05a5e9479",
+        "png_sha256": "aa699abfbb2523def862360f8d3d5454bdb3b5b55db75d2b3a88e893fcfdcbc9"
+      }
+    },
+    {
+      "uuid": "3754b14c-32b8-5858-92c7-4f876249b9fe",
+      "title": "Hénon dot matrix 5 of 8",
+      "description": "259,900 Hénon iterates binned onto a 8-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 5 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "2a14329cd56d71a624142a902a7bb36ca04d56a66d0cd44e7ebf907fdb0b3d7b",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-05-square-8-2a14329cd56d.svg",
+        "png": "udit-cr-henon-dot-matrix-05-square-8-2a14329cd56d.png",
+        "svg_sha256": "2a14329cd56d71a624142a902a7bb36ca04d56a66d0cd44e7ebf907fdb0b3d7b",
+        "png_sha256": "bff1db95fb5ac09d66d41b6cb68f94402afdb4830d680039272cd3761b69e2c4"
+      }
+    },
+    {
+      "uuid": "db110eb5-55e6-5797-888d-3ac953cf2002",
+      "title": "Hénon dot matrix 6 of 8",
+      "description": "259,900 Hénon iterates binned onto a 6-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 6 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "c5d09bbb4f35e9fae627278bdb84f8e863e436c5b13af00fbbb6b52930e1d628",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-06-wide-6-c5d09bbb4f35.svg",
+        "png": "udit-cr-henon-dot-matrix-06-wide-6-c5d09bbb4f35.png",
+        "svg_sha256": "c5d09bbb4f35e9fae627278bdb84f8e863e436c5b13af00fbbb6b52930e1d628",
+        "png_sha256": "bd3ffdc13b78f7058694d8d3a7b8e92b661760712ada02fe6e7436bc6a92f1aa"
+      }
+    },
+    {
+      "uuid": "8e450f6d-ac68-5424-86b3-df9b1de0e38c",
+      "title": "Hénon dot matrix 7 of 8",
+      "description": "259,900 Hénon iterates binned onto a 11-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 7 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "c299c6a6a50579d4679f6ebe1b8a8a3316cbf30bfc97a2788dcfa0ac32d151d8",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-07-tall-11-c299c6a6a505.svg",
+        "png": "udit-cr-henon-dot-matrix-07-tall-11-c299c6a6a505.png",
+        "svg_sha256": "c299c6a6a50579d4679f6ebe1b8a8a3316cbf30bfc97a2788dcfa0ac32d151d8",
+        "png_sha256": "22b453f473b56e0643b3c7b70d0d69641a63c7ecadabc8289ef70d46ca48748d"
+      }
+    },
+    {
+      "uuid": "0c3fa3d0-c508-5688-8fee-e53c2814761b",
+      "title": "Hénon dot matrix 8 of 8",
+      "description": "259,900 Hénon iterates binned onto a 9-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 8 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "44f81ef1977d7001d9f71e4fd439dfe235e595416ec6edbcbe00626a1b87ade7",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-08-square-9-44f81ef1977d.svg",
+        "png": "udit-cr-henon-dot-matrix-08-square-9-44f81ef1977d.png",
+        "svg_sha256": "44f81ef1977d7001d9f71e4fd439dfe235e595416ec6edbcbe00626a1b87ade7",
+        "png_sha256": "46dbb09288924fd7d9b8498fcad0f2016ac3441b2b92c46aca071ad2f153b43a"
+      }
+    }
+  ]
+}

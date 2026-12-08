@@ -1,0 +1,130 @@
+{
+  "status": "CONCEPTS_REVIEW_ART_RELEASED",
+  "deck": "feii",
+  "family": "ifs-component-tree",
+  "release_id": "21cf2ea6aa45c128",
+  "created_at": "2026-12-08T14:44:53.717Z",
+  "formula_contract": {
+    "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+    "fidelity_status": "EXACT",
+    "formula_uuid": "88bec2fb-6e89-5ea3-aabc-5191c426607a",
+    "evidence": {
+      "reused_from_release": "59e1f47d86f1bd19",
+      "citation_contract": "formula-citation-ifs.public.json"
+    }
+  },
+  "studio_stack": [
+    {
+      "kind": "skill",
+      "name": "visual-forger",
+      "version": "1.3.0",
+      "path": "/Users/ruvebal/src/.cursor/skills/visual-forger/SKILL.md",
+      "sha256": "29364d1b24ac13232defe3df00c8ab9551f88b6ce664d2aa868b1537412d0b3f",
+      "git_commit": "3ee884c349263bf39b7f92f835ddd295c6a0debb"
+    },
+    {
+      "kind": "agent+skill",
+      "name": "fractal-architect",
+      "version": "1.3.2",
+      "path": "/Users/ruvebal/src/.cursor/skills/fractal-architect/SKILL.md",
+      "sha256": "2d857ef621ad1f57e6dc88f1c21d21c958f85dfbdda15bc53c97a89db01d914b",
+      "git_commit": "3ee884c349263bf39b7f92f835ddd295c6a0debb"
+    },
+    {
+      "kind": "renderer",
+      "name": "concepts-review-art",
+      "version": "1.0.0",
+      "path": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/web-foundations/scripts/fractal-architecture/generate-concepts-review-art.mjs",
+      "sha256": "22c12da960bfbc5230c84541c0e6008c7a5d22e914217c7d722b5b63f7f96e49",
+      "git_commit": "777b35f1bb9b13d4ca6d9e4bd3a72a4ca9eea249"
+    }
+  ],
+  "palette": {
+    "source": "pass-track brands.udit",
+    "roles": {
+      "background": "#0f172a",
+      "primary": "#3b82f6",
+      "accent": "#10b981",
+      "tertiary": "#8b5cf6"
+    }
+  },
+  "original_release_dir": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-21cf2ea6aa45c128",
+  "delivery_dir": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/web-foundations/docs/assets/images/fractal-concepts-review",
+  "public_caption_manifest": "caption-manifests/21cf2ea6aa45c128.json",
+  "semantic_index": {
+    "provider": "ollama",
+    "status": "skipped",
+    "reason": "optional retrieval metadata; never validates a formula or caption"
+  },
+  "public_asset_policy": "No corpus or local-architecture metadata is embedded in SVG/PNG outputs or public manifests.",
+  "outputs": [
+    {
+      "file": "udit-cr-ifs-component-tree-01-island-2-b35b40cd4f77.svg",
+      "png": "udit-cr-ifs-component-tree-01-island-2-b35b40cd4f77.png",
+      "sha256": "b35b40cd4f77cbccdffd62b1fae234beb3ef1cedb15504f96fd8f5b2bf993fb0",
+      "png_sha256": "8d84c20fc16d30f0c63310d1448dbb7cf2a99d171b588b70055c3c5f3686d031",
+      "uuid": "98808a6a-1ec6-59b1-a2a2-70f0bd2f348f",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-21cf2ea6aa45c128/udit-cr-ifs-component-tree-01-island-2-b35b40cd4f77.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-21cf2ea6aa45c128/udit-cr-ifs-component-tree-01-island-2-b35b40cd4f77.png"
+      },
+      "params": {
+        "corner": "bottom",
+        "island": "2",
+        "focus": "213123",
+        "depth": 6
+      }
+    },
+    {
+      "file": "udit-cr-ifs-component-tree-02-island-3-02401fccf78f.svg",
+      "png": "udit-cr-ifs-component-tree-02-island-3-02401fccf78f.png",
+      "sha256": "02401fccf78fbade189f448a5653e7adf68dfbb935413319a6a290b052ec4998",
+      "png_sha256": "aa07a08e841a10c071d94ac24884d212453626e387bd4e28c2b26be06c21dba0",
+      "uuid": "f55c8db9-2a91-5238-869d-d1a548d5f2c5",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-21cf2ea6aa45c128/udit-cr-ifs-component-tree-02-island-3-02401fccf78f.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-21cf2ea6aa45c128/udit-cr-ifs-component-tree-02-island-3-02401fccf78f.png"
+      },
+      "params": {
+        "corner": "top",
+        "island": "3",
+        "focus": "321312",
+        "depth": 6
+      }
+    },
+    {
+      "file": "udit-cr-ifs-component-tree-03-island-1-08ce1c7c7224.svg",
+      "png": "udit-cr-ifs-component-tree-03-island-1-08ce1c7c7224.png",
+      "sha256": "08ce1c7c72243fd7345bf1f2d403d487ff1bd8d7f7a38960f6f4a0be36ba4e82",
+      "png_sha256": "72d07adfa586b73e5d6cd499d0b6c1698579ad50f49a45a89cb413f7761ee30f",
+      "uuid": "50fb704c-812e-5478-b933-9c65dc044059",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-21cf2ea6aa45c128/udit-cr-ifs-component-tree-03-island-1-08ce1c7c7224.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-21cf2ea6aa45c128/udit-cr-ifs-component-tree-03-island-1-08ce1c7c7224.png"
+      },
+      "params": {
+        "corner": "bottom",
+        "island": "1",
+        "focus": "132213",
+        "depth": 6
+      }
+    },
+    {
+      "file": "udit-cr-ifs-component-tree-04-island-23-50547995446e.svg",
+      "png": "udit-cr-ifs-component-tree-04-island-23-50547995446e.png",
+      "sha256": "50547995446e8e128342a18c8a8e2a521b5c3afda5fa77c1150e08c6a9329773",
+      "png_sha256": "0273dad8a6f347d3ef3a36eb663e232342452fc97c94980b34a0daeef1af8986",
+      "uuid": "81115338-b33f-5a80-a9e3-6ba981a62469",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-21cf2ea6aa45c128/udit-cr-ifs-component-tree-04-island-23-50547995446e.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-21cf2ea6aa45c128/udit-cr-ifs-component-tree-04-island-23-50547995446e.png"
+      },
+      "params": {
+        "corner": "top",
+        "island": "23",
+        "focus": "231231",
+        "depth": 6
+      }
+    }
+  ]
+}

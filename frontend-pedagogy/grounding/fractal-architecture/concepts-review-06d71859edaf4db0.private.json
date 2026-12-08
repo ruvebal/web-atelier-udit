@@ -1,0 +1,201 @@
+{
+  "status": "CONCEPTS_REVIEW_ART_RELEASED",
+  "deck": "fei",
+  "family": "squared-square",
+  "release_id": "06d71859edaf4db0",
+  "created_at": "2026-12-08T14:42:59.827Z",
+  "formula_contract": {
+    "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)",
+    "fidelity_status": "COMPUTED",
+    "formula_uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+    "evidence": {
+      "identity": "decodeBouwkamp(DUIJVESTIJN_21): 21 distinct sides, Σs² = 12544 = 112² (asserted at generation; neoplasticizer verify-grounding.mjs exit 0)",
+      "bibliography": "Crossref metadata for DOI 10.1016/0095-8956(78)90041-2 (title, journal, volume 25, issue 2, pages 240–243, 1978)",
+      "page_locator": "open: no page-level check of the printed figure (neoplasticizer NP-01)"
+    }
+  },
+  "studio_stack": [
+    {
+      "kind": "skill",
+      "name": "visual-forger",
+      "version": "1.3.0",
+      "path": "/Users/ruvebal/src/.cursor/skills/visual-forger/SKILL.md",
+      "sha256": "29364d1b24ac13232defe3df00c8ab9551f88b6ce664d2aa868b1537412d0b3f",
+      "git_commit": "3ee884c349263bf39b7f92f835ddd295c6a0debb"
+    },
+    {
+      "kind": "skill",
+      "name": "neoplasticizer",
+      "version": "1.0.0",
+      "path": "/Users/ruvebal/src/.cursor/skills/neoplasticizer/SKILL.md",
+      "sha256": "725fecdc331775f14971d3dcae9d72a8fd7b05bd467705a05ace7a289614ddf4",
+      "git_commit": "3ee884c349263bf39b7f92f835ddd295c6a0debb"
+    },
+    {
+      "kind": "renderer",
+      "name": "concepts-review-art",
+      "version": "1.0.0",
+      "path": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/web-foundations/scripts/fractal-architecture/generate-concepts-review-art.mjs",
+      "sha256": "976f3437e0cd5e33bc43438a47e5bc01fa02ebd9e08bc852984f6c654cde1699",
+      "git_commit": "777b35f1bb9b13d4ca6d9e4bd3a72a4ca9eea249"
+    }
+  ],
+  "palette": {
+    "source": "neoplasticizer §5 Web Atelier (dark)",
+    "roles": {
+      "red": "#ff7a59",
+      "yellow": "#f3c969",
+      "blue": "#54d6be",
+      "black": "#f7f2e8",
+      "white": "#050816",
+      "line": "#f7f2e8"
+    }
+  },
+  "original_release_dir": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0",
+  "delivery_dir": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/web-foundations/docs/assets/images/neoplastic-concepts-review",
+  "public_caption_manifest": "caption-manifests/06d71859edaf4db0.json",
+  "semantic_index": {
+    "provider": "ollama",
+    "status": "skipped",
+    "reason": "optional retrieval metadata; never validates a formula or caption"
+  },
+  "public_asset_policy": "No corpus or local-architecture metadata is embedded in SVG/PNG outputs or public manifests.",
+  "outputs": [
+    {
+      "file": "udit-cr-squared-square-01-o0-3f9e87fe1993.svg",
+      "png": "udit-cr-squared-square-01-o0-3f9e87fe1993.png",
+      "sha256": "3f9e87fe1993db8bccba06bcf0d53ed9de6af57a12fcdf1da0751f8a3fc14299",
+      "png_sha256": "98ea277e6a2b50b5a6c6f14a8218cd4fb71093d2d7573233981b40ff9c9fa53d",
+      "uuid": "515c7ffd-0693-5b24-9061-acf4f6577dcf",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-01-o0-3f9e87fe1993.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-01-o0-3f9e87fe1993.png"
+      },
+      "params": {
+        "orientation": 0,
+        "depth": 1,
+        "splitAt": 260,
+        "seed": 7
+      }
+    },
+    {
+      "file": "udit-cr-squared-square-02-o1-84fee8464325.svg",
+      "png": "udit-cr-squared-square-02-o1-84fee8464325.png",
+      "sha256": "84fee8464325910edf7e4961378743abc37a6c950373758bfb1ef5726e283605",
+      "png_sha256": "140cbf750b47db2e19fa487e97beef5d8a7d8a1053ef981caa2ad89606d68535",
+      "uuid": "58713b8b-c5ec-5d8b-9b0e-b75de9eff3a7",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-02-o1-84fee8464325.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-02-o1-84fee8464325.png"
+      },
+      "params": {
+        "orientation": 1,
+        "depth": 2,
+        "splitAt": 200,
+        "seed": 20
+      }
+    },
+    {
+      "file": "udit-cr-squared-square-03-o2-b8eacabdd080.svg",
+      "png": "udit-cr-squared-square-03-o2-b8eacabdd080.png",
+      "sha256": "b8eacabdd0809219c7729ab96fdbb7d824ced6acd8ce81ae3838168a2b928918",
+      "png_sha256": "ccbceb312a9df137a1693041de904873e4f39da55e7fe085b541629f9f95287e",
+      "uuid": "834f5cf8-84fd-52df-90b3-e0bb5c95298c",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-03-o2-b8eacabdd080.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-03-o2-b8eacabdd080.png"
+      },
+      "params": {
+        "orientation": 2,
+        "depth": 1,
+        "splitAt": 260,
+        "seed": 33
+      }
+    },
+    {
+      "file": "udit-cr-squared-square-04-o3-7262d6c4e33a.svg",
+      "png": "udit-cr-squared-square-04-o3-7262d6c4e33a.png",
+      "sha256": "7262d6c4e33ad1faf393f8c0f1316656a903bd9a228ca10f56f7b1197972f22d",
+      "png_sha256": "22f175e89b0b424779c24b30d23d634c44bcfdb6442fde3831e05520c8f0dffa",
+      "uuid": "a196ab96-a7a6-5560-b69f-aa563ade5e97",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-04-o3-7262d6c4e33a.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-04-o3-7262d6c4e33a.png"
+      },
+      "params": {
+        "orientation": 3,
+        "depth": 2,
+        "splitAt": 200,
+        "seed": 46
+      }
+    },
+    {
+      "file": "udit-cr-squared-square-05-o4-399d8296aaab.svg",
+      "png": "udit-cr-squared-square-05-o4-399d8296aaab.png",
+      "sha256": "399d8296aaabeffcd4d44ba730d5467c2a515d807472031ca9cd84cd99e2d10b",
+      "png_sha256": "f7d829a9fbf8c5602e32c38b51342386b65cc3ac6b384851cd5fa5dab336eb57",
+      "uuid": "a384a4e0-9e75-5c7c-8ddc-b437cce67c36",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-05-o4-399d8296aaab.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-05-o4-399d8296aaab.png"
+      },
+      "params": {
+        "orientation": 4,
+        "depth": 1,
+        "splitAt": 260,
+        "seed": 59
+      }
+    },
+    {
+      "file": "udit-cr-squared-square-06-o5-585f6ee8fc02.svg",
+      "png": "udit-cr-squared-square-06-o5-585f6ee8fc02.png",
+      "sha256": "585f6ee8fc02394849fe361d07c30ed9b98860cfb788fa83039e9466161aed30",
+      "png_sha256": "9cd3e3f92dafbcb6c5bdced27eb87f437a0b450fd6fbc302d2ad56004ae52044",
+      "uuid": "6c0fee5c-8cdb-502c-bb25-df7e3613b8c2",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-06-o5-585f6ee8fc02.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-06-o5-585f6ee8fc02.png"
+      },
+      "params": {
+        "orientation": 5,
+        "depth": 2,
+        "splitAt": 200,
+        "seed": 72
+      }
+    },
+    {
+      "file": "udit-cr-squared-square-07-o6-e601b9718c92.svg",
+      "png": "udit-cr-squared-square-07-o6-e601b9718c92.png",
+      "sha256": "e601b9718c92fdb9560c7ad489fc2b66fde9e38be1bcdee33a1d5e579fb1be6d",
+      "png_sha256": "15191ed3bb3d896e0840258aeb5425efaabaf70b67bb5e8fd411eeef01a57603",
+      "uuid": "17ad5630-1f1a-51af-a375-a70613d33669",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-07-o6-e601b9718c92.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-07-o6-e601b9718c92.png"
+      },
+      "params": {
+        "orientation": 6,
+        "depth": 1,
+        "splitAt": 260,
+        "seed": 85
+      }
+    },
+    {
+      "file": "udit-cr-squared-square-08-o7-bbc155a2083d.svg",
+      "png": "udit-cr-squared-square-08-o7-bbc155a2083d.png",
+      "sha256": "bbc155a2083d8c2cec2fa429b2b7d30ba9a82f44807650ba77a26b3f8ea78cff",
+      "png_sha256": "91402e7ddc3c1ff2ca28f813863ce3155eb12cc456bf192278beab4a13e84b18",
+      "uuid": "d1f2e174-c4d8-51a0-8145-22e1b0c68ab0",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-08-o7-bbc155a2083d.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-06d71859edaf4db0/udit-cr-squared-square-08-o7-bbc155a2083d.png"
+      },
+      "params": {
+        "orientation": 7,
+        "depth": 2,
+        "splitAt": 200,
+        "seed": 98
+      }
+    }
+  ]
+}

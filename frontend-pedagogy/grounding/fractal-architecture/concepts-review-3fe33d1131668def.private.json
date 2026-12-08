@@ -1,0 +1,271 @@
+{
+  "status": "CONCEPTS_REVIEW_ART_RELEASED",
+  "deck": "fei",
+  "family": "mondrian-art",
+  "release_id": "3fe33d1131668def",
+  "created_at": "2026-12-08T14:44:54.180Z",
+  "formula_contract": {
+    "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)",
+    "fidelity_status": "COMPUTED",
+    "formula_uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+    "evidence": {
+      "identity": "every drawn solution re-checked at generation: exact cover of n², pairwise non-congruent, defect equals OEIS A276523 a(n)",
+      "bibliography": "OEIS A276523 JSON record: name, data 2,4,4,5,5,6,… (offset 3), author Ed Pegg Jr, created 2016-11-15",
+      "page_locator": "not applicable: database record"
+    }
+  },
+  "studio_stack": [
+    {
+      "kind": "skill",
+      "name": "visual-forger",
+      "version": "1.3.0",
+      "path": "/Users/ruvebal/src/.cursor/skills/visual-forger/SKILL.md",
+      "sha256": "29364d1b24ac13232defe3df00c8ab9551f88b6ce664d2aa868b1537412d0b3f",
+      "git_commit": "3ee884c349263bf39b7f92f835ddd295c6a0debb"
+    },
+    {
+      "kind": "skill",
+      "name": "neoplasticizer",
+      "version": "1.0.0",
+      "path": "/Users/ruvebal/src/.cursor/skills/neoplasticizer/SKILL.md",
+      "sha256": "725fecdc331775f14971d3dcae9d72a8fd7b05bd467705a05ace7a289614ddf4",
+      "git_commit": "3ee884c349263bf39b7f92f835ddd295c6a0debb"
+    },
+    {
+      "kind": "renderer",
+      "name": "concepts-review-art",
+      "version": "1.0.0",
+      "path": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/web-foundations/scripts/fractal-architecture/generate-concepts-review-art.mjs",
+      "sha256": "22c12da960bfbc5230c84541c0e6008c7a5d22e914217c7d722b5b63f7f96e49",
+      "git_commit": "777b35f1bb9b13d4ca6d9e4bd3a72a4ca9eea249"
+    }
+  ],
+  "palette": {
+    "source": "neoplasticizer §5 Web Atelier (dark)",
+    "roles": {
+      "red": "#ff7a59",
+      "yellow": "#f3c969",
+      "blue": "#54d6be",
+      "black": "#f7f2e8",
+      "white": "#050816",
+      "line": "#f7f2e8"
+    }
+  },
+  "original_release_dir": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-3fe33d1131668def",
+  "delivery_dir": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/web-foundations/docs/assets/images/neoplastic-concepts-review",
+  "public_caption_manifest": "caption-manifests/3fe33d1131668def.json",
+  "semantic_index": {
+    "provider": "ollama",
+    "status": "skipped",
+    "reason": "optional retrieval metadata; never validates a formula or caption"
+  },
+  "public_asset_policy": "No corpus or local-architecture metadata is embedded in SVG/PNG outputs or public manifests.",
+  "outputs": [
+    {
+      "file": "udit-cr-mondrian-art-01-n5-e6b7b4976de8.svg",
+      "png": "udit-cr-mondrian-art-01-n5-e6b7b4976de8.png",
+      "sha256": "e6b7b4976de8fe1df8213efb729faec0bbbe4a281d0e57b51beff178e620f845",
+      "png_sha256": "44e8e1c76583931e310c3d70b3be1cf1fc80b274e8b6db36a45f0461ecee5e08",
+      "uuid": "a5200c87-e54c-57b3-9400-57e6c5032cb8",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-3fe33d1131668def/udit-cr-mondrian-art-01-n5-e6b7b4976de8.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-3fe33d1131668def/udit-cr-mondrian-art-01-n5-e6b7b4976de8.png"
+      },
+      "params": {
+        "n": 5,
+        "rects": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 2,
+            "h": 3
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "w": 5,
+            "h": 2
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "w": 3,
+            "h": 3
+          }
+        ],
+        "defect": 4
+      }
+    },
+    {
+      "file": "udit-cr-mondrian-art-02-n6-666a6d177088.svg",
+      "png": "udit-cr-mondrian-art-02-n6-666a6d177088.png",
+      "sha256": "666a6d177088ce15cfdfdafe3da75eb2ace1b3bf516dbcf4259c4403de088f75",
+      "png_sha256": "c87510254fcbfd4a17ec2f2d6da2273c7455af8bfaa48125f1967db393654162",
+      "uuid": "4a34e490-1cf8-5093-9948-172921e18e14",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-3fe33d1131668def/udit-cr-mondrian-art-02-n6-666a6d177088.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-3fe33d1131668def/udit-cr-mondrian-art-02-n6-666a6d177088.png"
+      },
+      "params": {
+        "n": 6,
+        "rects": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 5
+          },
+          {
+            "x": 0,
+            "y": 5,
+            "w": 6,
+            "h": 1
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "w": 2,
+            "h": 5
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "w": 3,
+            "h": 3
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "w": 3,
+            "h": 2
+          }
+        ],
+        "defect": 5
+      }
+    },
+    {
+      "file": "udit-cr-mondrian-art-03-n7-096e419310c6.svg",
+      "png": "udit-cr-mondrian-art-03-n7-096e419310c6.png",
+      "sha256": "096e419310c662c0b71eb204e092b98aa5788643c5a9a10c18d0bf9e83fa7b5d",
+      "png_sha256": "9289ab45f0a52d6b33039bfb4474d3945daefa5cbf2590b6b680739e86aa78be",
+      "uuid": "e0b2d94f-4ef7-580d-9639-ea261fdedde9",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-3fe33d1131668def/udit-cr-mondrian-art-03-n7-096e419310c6.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-3fe33d1131668def/udit-cr-mondrian-art-03-n7-096e419310c6.png"
+      },
+      "params": {
+        "n": 7,
+        "rects": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 6
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "w": 7,
+            "h": 1
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "w": 2,
+            "h": 2
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "w": 1,
+            "h": 4
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "w": 2,
+            "h": 3
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "w": 5,
+            "h": 1
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "w": 4,
+            "h": 2
+          },
+          {
+            "x": 4,
+            "y": 2,
+            "w": 3,
+            "h": 3
+          }
+        ],
+        "defect": 5
+      }
+    },
+    {
+      "file": "udit-cr-mondrian-art-04-n8-cabc941022ff.svg",
+      "png": "udit-cr-mondrian-art-04-n8-cabc941022ff.png",
+      "sha256": "cabc941022ffa8e1e284764fe8ef7a8f4ad40b31f8962712154f2f27da010532",
+      "png_sha256": "b63f2e947f618fff53194c5f14ca5fbb76419130bd5234b98f1d645f861c744e",
+      "uuid": "b57c753e-3914-5ae7-a687-b0f701e8e157",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-3fe33d1131668def/udit-cr-mondrian-art-04-n8-cabc941022ff.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-3fe33d1131668def/udit-cr-mondrian-art-04-n8-cabc941022ff.png"
+      },
+      "params": {
+        "n": 8,
+        "rects": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 6
+          },
+          {
+            "x": 0,
+            "y": 6,
+            "w": 6,
+            "h": 2
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "w": 7,
+            "h": 1
+          },
+          {
+            "x": 1,
+            "y": 1,
+            "w": 3,
+            "h": 3
+          },
+          {
+            "x": 1,
+            "y": 4,
+            "w": 5,
+            "h": 2
+          },
+          {
+            "x": 4,
+            "y": 1,
+            "w": 4,
+            "h": 3
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "w": 2,
+            "h": 4
+          }
+        ],
+        "defect": 6
+      }
+    }
+  ]
+}

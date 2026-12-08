@@ -1,4 +1,6 @@
 .DS_Store
+# Local IDE multi-root maps (machine-specific folder lists)
+*.code-workspace
 .env
 .env*
 _site/

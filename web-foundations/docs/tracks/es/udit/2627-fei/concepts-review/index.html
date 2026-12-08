@@ -1,0 +1,48 @@
+---
+permalink: /tracks/fei/concepts-review/
+sitemap: false
+---
+
+<!--
+Front-End I — Repaso de conceptos
+UDIT · Grado en Desarrollo Full-Stack · 2026-27
+Rubén Vega Balbás, PhD · ruben.vega@udit.es
+-->
+{% assign track_page = site.pages | where: "permalink", "/tracks/fei/" | first %}
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Front-End I · Repaso de conceptos — UDIT 2026-27</title>
+		<link rel="stylesheet" href="{{ '/tracks/en/udit/2627-fei/how-to-pass-this-track/vendor/reveal.css' | relative_url }}" />
+		<link rel="stylesheet" href="{{ '/assets/css/pass-track-caption.css' | relative_url }}" />
+		<link rel="stylesheet" href="{{ '/assets/css/concepts-review-deck.css' | relative_url }}" />
+	</head>
+	<body
+		class="cr-deck cr-deck--fei"
+		data-brand="udit"
+		data-logo-url="{{ '/assets/images/institutional/udit-logo.png' | relative_url }}"
+		data-logo-alt="UDIT — Universidad de Diseño, Innovación y Tecnología"
+		data-lang="es"
+		data-lang-switch-en="{{ '/tracks/en/fei/concepts-review/' | relative_url }}"
+		data-lang-switch-es="{{ '/tracks/fei/concepts-review/' | relative_url }}"
+		data-track-title="{{ track_page.title | escape }}"
+		data-track-subtitle="{{ track_page.description | escape }}"
+		data-track-author="{{ track_page.author | escape }} · {{ track_page.date | date: "%-d %B %Y" }}"
+		data-content-url="{{ '/tracks/es/udit/2627-fei/concepts-review/data/content.json' | relative_url }}"
+		data-art-base="{{ '/assets/images/neoplastic-concepts-review' | relative_url }}">
+		<a class="track-back" href="{{ '/tracks/fei/' | relative_url }}" aria-label="Volver al track">← Volver al track</a>
+		<div class="deck-logo-strip" aria-label="Institutional logos">
+			<img src="{{ '/assets/images/institutional/udit-logo.png' | relative_url }}" alt="UDIT — Universidad de Diseño, Innovación y Tecnología" width="429" height="59" />
+		</div>
+		<div class="reveal">
+			<div class="slides" id="slides"></div>
+		</div>
+
+		<script src="{{ '/tracks/en/udit/2627-fei/how-to-pass-this-track/vendor/reveal.js' | relative_url }}"></script>
+		<script src="{{ '/assets/js/pass-track-deck.js' | relative_url }}"></script>
+		<script src="{{ '/assets/js/concepts-review-chrome.js' | relative_url }}"></script>
+	</body>
+</html>

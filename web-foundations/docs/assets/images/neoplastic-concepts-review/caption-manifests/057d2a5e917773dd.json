@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "fractal-architect.figcaption-data",
+  "release_id": "057d2a5e917773dd",
+  "created_at": "2026-12-08T15:43:04.145Z",
+  "authorship": {
+    "name": "Ruvebal",
+    "email": "ruvebal@crea-comm.net"
+  },
+  "formulae": [
+    {
+      "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+      "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+      "title": "Mondrian Art Problem (least area defect)",
+      "display": "d(n) = min (largest area − smallest area)",
+      "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+      "citation": {
+        "inline": "(OEIS Foundation Inc. 2016)",
+        "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+      },
+      "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+    }
+  ],
+  "figures": [
+    {
+      "uuid": "a5200c87-e54c-57b3-9400-57e6c5032cb8",
+      "title": "Mondrian Art Problem, n = 5",
+      "description": "An optimal split of a 5 × 5 square into 3 non-congruent rectangles (D4 orientation 0); largest minus smallest area = 4.",
+      "figcaption": "Mondrian Art Problem, n = 5. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "e6b7b4976de8fe1df8213efb729faec0bbbe4a281d0e57b51beff178e620f845",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-01-n5-s0-o0-e6b7b4976de8.svg",
+        "png": "udit-cr-mondrian-art-01-n5-s0-o0-e6b7b4976de8.png",
+        "svg_sha256": "e6b7b4976de8fe1df8213efb729faec0bbbe4a281d0e57b51beff178e620f845",
+        "png_sha256": "44e8e1c76583931e310c3d70b3be1cf1fc80b274e8b6db36a45f0461ecee5e08"
+      }
+    },
+    {
+      "uuid": "5bc67a7e-19fe-5173-bf4c-6fc81cb7824d",
+      "title": "Mondrian Art Problem, n = 5",
+      "description": "An optimal split of a 5 × 5 square into 3 non-congruent rectangles (D4 orientation 3); largest minus smallest area = 4.",
+      "figcaption": "Mondrian Art Problem, n = 5. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "717df04b579ade475a226801467bbf6aa3e38bddb448f7d0777a34c30140823d",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-02-n5-s0-o3-717df04b579a.svg",
+        "png": "udit-cr-mondrian-art-02-n5-s0-o3-717df04b579a.png",
+        "svg_sha256": "717df04b579ade475a226801467bbf6aa3e38bddb448f7d0777a34c30140823d",
+        "png_sha256": "ac17c271dd2abb55f899f8f7dc01384fcdabc1a83fe2fc286d3aae836f4e50e9"
+      }
+    },
+    {
+      "uuid": "a20704fb-8bad-568c-9bf4-fc42c52c32a1",
+      "title": "Mondrian Art Problem, n = 5",
+      "description": "An optimal split of a 5 × 5 square into 3 non-congruent rectangles (D4 orientation 6); largest minus smallest area = 4.",
+      "figcaption": "Mondrian Art Problem, n = 5. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "89069a1952cb87ddf621f0e8528b3160c4b192fd66eefe668cf2a70a9aba8b5b",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-03-n5-s0-o6-89069a1952cb.svg",
+        "png": "udit-cr-mondrian-art-03-n5-s0-o6-89069a1952cb.png",
+        "svg_sha256": "89069a1952cb87ddf621f0e8528b3160c4b192fd66eefe668cf2a70a9aba8b5b",
+        "png_sha256": "91813d6eb38dd8d2c44dc909db57c5a7998b3d89983f47316c8ed3e9201e74c6"
+      }
+    },
+    {
+      "uuid": "7540e0bc-fb30-577c-b398-b260ab12252d",
+      "title": "Mondrian Art Problem, n = 6",
+      "description": "An optimal split of a 6 × 6 square into 5 non-congruent rectangles (D4 orientation 0); largest minus smallest area = 5.",
+      "figcaption": "Mondrian Art Problem, n = 6. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "ab6bd7a8da33cd7b9570daca91b83ba8d23b3362f80da5d8cc67509a382415d4",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-04-n6-s0-o0-ab6bd7a8da33.svg",
+        "png": "udit-cr-mondrian-art-04-n6-s0-o0-ab6bd7a8da33.png",
+        "svg_sha256": "ab6bd7a8da33cd7b9570daca91b83ba8d23b3362f80da5d8cc67509a382415d4",
+        "png_sha256": "0eb3db773e55bd6cb9231c3106c0fb486d2a957d1242c2e579ddc18b19adaf9d"
+      }
+    },
+    {
+      "uuid": "5025b8ed-d9ed-56f6-bcb4-e31cc1b21df0",
+      "title": "Mondrian Art Problem, n = 6",
+      "description": "An optimal split of a 6 × 6 square into 6 non-congruent rectangles (D4 orientation 2); largest minus smallest area = 5.",
+      "figcaption": "Mondrian Art Problem, n = 6. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "ea4050a33ce7778125cf461f53a2c3063a122533cf0cfbff7e189d74d1fee29b",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-05-n6-s9-o2-ea4050a33ce7.svg",
+        "png": "udit-cr-mondrian-art-05-n6-s9-o2-ea4050a33ce7.png",
+        "svg_sha256": "ea4050a33ce7778125cf461f53a2c3063a122533cf0cfbff7e189d74d1fee29b",
+        "png_sha256": "6ae55fc4d725702a3e7b3526b149be73b7a4926518f29ec1950ebc8a6f09c44a"
+      }
+    },
+    {
+      "uuid": "10f3d61a-7d2d-50b1-8cbb-65742fa3a610",
+      "title": "Mondrian Art Problem, n = 6",
+      "description": "An optimal split of a 6 × 6 square into 7 non-congruent rectangles (D4 orientation 5); largest minus smallest area = 5.",
+      "figcaption": "Mondrian Art Problem, n = 6. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "24ca087021d93027012b53257d72cc1dda08fc0351144552bc49c72d077f6099",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-06-n6-s18-o5-24ca087021d9.svg",
+        "png": "udit-cr-mondrian-art-06-n6-s18-o5-24ca087021d9.png",
+        "svg_sha256": "24ca087021d93027012b53257d72cc1dda08fc0351144552bc49c72d077f6099",
+        "png_sha256": "f020d5405dff4de8902a562bd690628b13f0cef5cb963b9442a549dc9c5194a7"
+      }
+    },
+    {
+      "uuid": "3883431c-a517-5d6d-af6b-f308df062532",
+      "title": "Mondrian Art Problem, n = 7",
+      "description": "An optimal split of a 7 × 7 square into 5 non-congruent rectangles (D4 orientation 1); largest minus smallest area = 5.",
+      "figcaption": "Mondrian Art Problem, n = 7. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "53af501a7611ffd90a5b0cf1e328301ed56af240a774cd4de254c91efe18f56d",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-07-n7-s0-o1-53af501a7611.svg",
+        "png": "udit-cr-mondrian-art-07-n7-s0-o1-53af501a7611.png",
+        "svg_sha256": "53af501a7611ffd90a5b0cf1e328301ed56af240a774cd4de254c91efe18f56d",
+        "png_sha256": "e8e43a2040122027655fb2f734988d8610befe42604056332ccf8985e327f9d4"
+      }
+    },
+    {
+      "uuid": "9a06e417-adf1-5c9b-b57d-08dcad9686a6",
+      "title": "Mondrian Art Problem, n = 7",
+      "description": "An optimal split of a 7 × 7 square into 8 non-congruent rectangles (D4 orientation 4); largest minus smallest area = 5.",
+      "figcaption": "Mondrian Art Problem, n = 7. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "570c6571946e47fc7fe4bb32990185e294fb7de0453b712583774bb0799b856d",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-08-n7-s20-o4-570c6571946e.svg",
+        "png": "udit-cr-mondrian-art-08-n7-s20-o4-570c6571946e.png",
+        "svg_sha256": "570c6571946e47fc7fe4bb32990185e294fb7de0453b712583774bb0799b856d",
+        "png_sha256": "cc4977387d5471a6a9f28b2d3dd3076846e2694105850baf86c85e8c27ed1cf7"
+      }
+    },
+    {
+      "uuid": "a0450b53-8911-5a7f-aca2-21a6e70b849e",
+      "title": "Mondrian Art Problem, n = 8",
+      "description": "An optimal split of a 8 × 8 square into 6 non-congruent rectangles (D4 orientation 0); largest minus smallest area = 6.",
+      "figcaption": "Mondrian Art Problem, n = 8. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "1cb34b72c367785d2fd24c6050fdb4c389313d7fc435f0cc16ddcbdc4d9b3438",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-09-n8-s0-o0-1cb34b72c367.svg",
+        "png": "udit-cr-mondrian-art-09-n8-s0-o0-1cb34b72c367.png",
+        "svg_sha256": "1cb34b72c367785d2fd24c6050fdb4c389313d7fc435f0cc16ddcbdc4d9b3438",
+        "png_sha256": "3ef2ed0c457b86b2148f8573102b8e25a4b9007ebc92e08dbadb6760921dfea6"
+      }
+    },
+    {
+      "uuid": "29c16f06-88dd-532f-ad06-81c6c3262bf1",
+      "title": "Mondrian Art Problem, n = 8",
+      "description": "An optimal split of a 8 × 8 square into 6 non-congruent rectangles (D4 orientation 7); largest minus smallest area = 6.",
+      "figcaption": "Mondrian Art Problem, n = 8. d(n) = min (largest area − smallest area). Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose. (OEIS Foundation Inc. 2016).",
+      "fractal_hash256": "f88c06f9bfa7084812699b1d5c42addb8c365461172af5eaf130723b866f5495",
+      "created_at": "2026-12-08T15:43:04.145Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "ce58dfa8-d75f-572b-9e36-9b731df8ced8",
+          "fractal_hash256": "c31e1d948818e4a9787195b97a2b58b882537281d08d289d57efe4a0ea4ff13e",
+          "title": "Mondrian Art Problem (least area defect)",
+          "display": "d(n) = min (largest area − smallest area)",
+          "basic_explanation": "Cut an n × n square into integer-sided rectangles, no two congruent, and keep a cut whose largest and smallest areas differ least. The backdrops draw distinct optimal cuts for n = 5–8 (defects 4, 5, 5, 6), each turned through D4 so the field does not repeat a single pose.",
+          "citation": {
+            "inline": "(OEIS Foundation Inc. 2016)",
+            "chicago": "OEIS Foundation Inc. 2016. \"A276523: Partition an n X n Square into Multiple Non-congruent Integer-Sided Rectangles.\" The On-Line Encyclopedia of Integer Sequences. Sequence by Ed Pegg Jr. Accessed December 8, 2026. https://oeis.org/A276523."
+          },
+          "latex": "d(n) = \\min_{P}\\Bigl(\\max_{R \\in P} |R| - \\min_{R \\in P} |R|\\Bigr)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-mondrian-art-10-n8-s6-o7-f88c06f9bfa7.svg",
+        "png": "udit-cr-mondrian-art-10-n8-s6-o7-f88c06f9bfa7.png",
+        "svg_sha256": "f88c06f9bfa7084812699b1d5c42addb8c365461172af5eaf130723b866f5495",
+        "png_sha256": "06fa098622de82dc453bb167449a4f2218463111e78477e45754c1fe609aff39"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Mondrian Art Problem backdrop</title>
+  <desc id="desc">A text-free optimal dissection of a 5 by 5 square into non-congruent rectangles, drawn as an orthogonal neoplastic field.</desc>
+  <defs>
+    <linearGradient id="cr-ma-1-veil" x1="0" x2="1"><stop offset="0" stop-color="#050816" stop-opacity="0.97"/><stop offset="0.4" stop-color="#050816" stop-opacity="0.9"/><stop offset="0.62" stop-color="#050816" stop-opacity="0.5"/><stop offset="0.8" stop-color="#050816" stop-opacity="0.16"/><stop offset="1" stop-color="#050816" stop-opacity="0.06"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#050816"/>
+  <g stroke="#f7f2e8" stroke-width="3" opacity="0.16"><line x1="1146.00" y1="0" x2="1146.00" y2="900"/><line x1="0" y1="519.00" x2="1600" y2="519.00"/></g><svg x="870" y="105" width="690" height="690" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" aria-hidden="true"><rect x="0" y="0" width="200" height="300" fill="#54d6be"/><rect x="0" y="300" width="500" height="200" fill="#ff7a59"/><rect x="200" y="0" width="300" height="300" fill="#050816"/><g fill="none" stroke="#f7f2e8" stroke-width="7"><rect x="3.5" y="3.5" width="193" height="293"/><rect x="3.5" y="303.5" width="493" height="193"/><rect x="203.5" y="3.5" width="293" height="293"/></g></svg>
+  <rect width="1600" height="900" fill="url(#cr-ma-1-veil)"/>
+</svg>

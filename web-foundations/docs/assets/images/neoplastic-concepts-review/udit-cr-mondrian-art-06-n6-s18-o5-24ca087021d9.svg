@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Mondrian Art Problem backdrop</title>
+  <desc id="desc">A text-free optimal dissection of a 6 by 6 square into non-congruent rectangles, drawn as an orthogonal neoplastic field.</desc>
+  <defs>
+    <linearGradient id="cr-ma-6-veil" x1="0" x2="1"><stop offset="0" stop-color="#050816" stop-opacity="0.97"/><stop offset="0.4" stop-color="#050816" stop-opacity="0.9"/><stop offset="0.54" stop-color="#050816" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#050816"/>
+  <g stroke="#f7f2e8" stroke-width="3" opacity="0.16"><line x1="1100.00" y1="0" x2="1100.00" y2="900"/><line x1="1215.00" y1="0" x2="1215.00" y2="900"/><line x1="1330.00" y1="0" x2="1330.00" y2="900"/><line x1="0" y1="680.00" x2="1600" y2="680.00"/><line x1="0" y1="565.00" x2="1600" y2="565.00"/><line x1="0" y1="450.00" x2="1600" y2="450.00"/></g><g transform="translate(1215.00 450.00) scale(-1 1) translate(-1215.00 -450.00) rotate(90 1215.00 450.00)"><svg x="870" y="105" width="690" height="690" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" aria-hidden="true"><rect x="0" y="0" width="100" height="600" fill="#050816"/><rect x="100" y="0" width="100" height="300" fill="#f7f2e8"/><rect x="100" y="300" width="500" height="100" fill="#050816"/><rect x="100" y="400" width="200" height="200" fill="#f3c969"/><rect x="200" y="0" width="400" height="200" fill="#ff7a59"/><rect x="200" y="200" width="400" height="100" fill="#050816"/><rect x="300" y="400" width="300" height="200" fill="#54d6be"/><g fill="none" stroke="#f7f2e8" stroke-width="6"><rect x="3" y="3" width="94" height="594"/><rect x="103" y="3" width="94" height="294"/><rect x="103" y="303" width="494" height="94"/><rect x="103" y="403" width="194" height="194"/><rect x="203" y="3" width="394" height="194"/><rect x="203" y="203" width="394" height="94"/><rect x="303" y="403" width="294" height="194"/></g></svg></g>
+  <rect width="1600" height="900" fill="url(#cr-ma-6-veil)"/>
+</svg>

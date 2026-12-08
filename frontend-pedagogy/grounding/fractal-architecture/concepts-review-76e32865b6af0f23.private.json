@@ -1,0 +1,221 @@
+{
+  "status": "CONCEPTS_REVIEW_ART_RELEASED",
+  "deck": "fei",
+  "family": "minimal-partition",
+  "release_id": "76e32865b6af0f23",
+  "created_at": "2026-12-08T15:43:05.145Z",
+  "formula_contract": {
+    "latex": "d(3) = 2\\quad (2\\times 2,\\ 1\\times 3,\\ 2\\times 1)",
+    "fidelity_status": "COMPUTED",
+    "formula_uuid": "9724cd1b-3a93-5d31-89f4-eee9eea6c585",
+    "evidence": {
+      "identity": "MINIMAL_PARTITION areas 4, 3, 2 cover 9 with defect 2 = OEIS A276523 a(3); asserted unique up to D4 in neoplasticizer",
+      "bibliography": "OEIS A276523 JSON record (same sequence as Mondrian Art Problem)",
+      "page_locator": "not applicable: database record"
+    }
+  },
+  "studio_stack": [
+    {
+      "kind": "skill",
+      "name": "neoplasticizer",
+      "version": "1.0.0",
+      "path": "/Users/ruvebal/src/.cursor/skills/neoplasticizer/SKILL.md",
+      "sha256": "725fecdc331775f14971d3dcae9d72a8fd7b05bd467705a05ace7a289614ddf4",
+      "git_commit": "3ee884c349263bf39b7f92f835ddd295c6a0debb"
+    },
+    {
+      "kind": "skill",
+      "name": "canvas-25d-content-hero",
+      "version": "1.0.0",
+      "path": "/Users/ruvebal/src/.cursor/skills/canvas-25d-content-hero/SKILL.md",
+      "sha256": "4039b9c4d33e4405c5565948a2eec2692256fa695972f35eadb14305017a361f",
+      "git_commit": "3ee884c349263bf39b7f92f835ddd295c6a0debb"
+    },
+    {
+      "kind": "renderer",
+      "name": "concepts-review-art",
+      "version": "1.1.0",
+      "path": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/web-foundations/scripts/fractal-architecture/generate-concepts-review-art.mjs",
+      "sha256": "61f6dae42ebab6c081e283e780031d99b792f204b819034d6f0f18e0b6649df4",
+      "git_commit": "777b35f1bb9b13d4ca6d9e4bd3a72a4ca9eea249"
+    }
+  ],
+  "palette": {
+    "source": "neoplasticizer §5 Web Atelier (dark)",
+    "roles": {
+      "red": "#ff7a59",
+      "yellow": "#f3c969",
+      "blue": "#54d6be",
+      "black": "#f7f2e8",
+      "white": "#050816",
+      "line": "#f7f2e8"
+    }
+  },
+  "original_release_dir": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23",
+  "delivery_dir": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/web-foundations/docs/assets/images/neoplastic-concepts-review",
+  "public_caption_manifest": "caption-manifests/76e32865b6af0f23.json",
+  "semantic_index": {
+    "provider": "ollama",
+    "status": "skipped",
+    "reason": "optional retrieval metadata; never validates a formula or caption"
+  },
+  "public_asset_policy": "No corpus or local-architecture metadata is embedded in SVG/PNG outputs or public manifests.",
+  "outputs": [
+    {
+      "file": "udit-cr-minimal-partition-01-mark-o0-e751db77d2e1.svg",
+      "png": "udit-cr-minimal-partition-01-mark-o0-e751db77d2e1.png",
+      "sha256": "e751db77d2e1f70e801c341b259570cc799666e84aa63141dd2f6ae57c4e9736",
+      "png_sha256": "abb53e235c055d63a45b13547fefb775eb55b20c18f2bf57888de7f3bdcff8a9",
+      "uuid": "8241eb0c-3a84-5d58-ae92-29d2d4ffcfb7",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-01-mark-o0-e751db77d2e1.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-01-mark-o0-e751db77d2e1.png"
+      },
+      "params": {
+        "key": "mark-o0",
+        "mode": "mark",
+        "orientation": 0,
+        "roleCycle": 0,
+        "line": 10
+      }
+    },
+    {
+      "file": "udit-cr-minimal-partition-02-mark-o2-144ba5f83405.svg",
+      "png": "udit-cr-minimal-partition-02-mark-o2-144ba5f83405.png",
+      "sha256": "144ba5f8340599caec484aeecd6134daee4679309485ef6c279146840923e371",
+      "png_sha256": "9f8cdcc1518e0be684bd580e3639ab2060dc6eb673ec1c928fe5840344f72261",
+      "uuid": "6286a5e6-3159-5ea9-8196-6b1b8a298b3e",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-02-mark-o2-144ba5f83405.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-02-mark-o2-144ba5f83405.png"
+      },
+      "params": {
+        "key": "mark-o2",
+        "mode": "mark",
+        "orientation": 2,
+        "roleCycle": 1,
+        "line": 14
+      }
+    },
+    {
+      "file": "udit-cr-minimal-partition-03-mark-o5-75d3f7df719f.svg",
+      "png": "udit-cr-minimal-partition-03-mark-o5-75d3f7df719f.png",
+      "sha256": "75d3f7df719f72eb1a05b325e3ea18dc179d2dacc76c44eddc82a6253ed2b6b2",
+      "png_sha256": "e93038ea92980e6d94b8c04a0093bda87a08ee35a2c5a287fa0a0ea793d092d0",
+      "uuid": "8c001ab3-3944-5021-8e3b-31abef017c53",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-03-mark-o5-75d3f7df719f.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-03-mark-o5-75d3f7df719f.png"
+      },
+      "params": {
+        "key": "mark-o5",
+        "mode": "mark",
+        "orientation": 5,
+        "roleCycle": 2,
+        "line": 8
+      }
+    },
+    {
+      "file": "udit-cr-minimal-partition-04-mark-o7-246f456cf36b.svg",
+      "png": "udit-cr-minimal-partition-04-mark-o7-246f456cf36b.png",
+      "sha256": "246f456cf36b34ab5728f1ec6fdb2a8632196777b665d0f9374b9aabe6a1656a",
+      "png_sha256": "f33d35c753573166caa6c7d43c0d14cc96375c1831625d1a0277fe1347d26fa6",
+      "uuid": "7ee974fc-30c8-5139-b83b-990a16092bf0",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-04-mark-o7-246f456cf36b.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-04-mark-o7-246f456cf36b.png"
+      },
+      "params": {
+        "key": "mark-o7",
+        "mode": "mark",
+        "orientation": 7,
+        "roleCycle": 3,
+        "line": 12
+      }
+    },
+    {
+      "file": "udit-cr-minimal-partition-05-lat-2x3-55523d1c948c.svg",
+      "png": "udit-cr-minimal-partition-05-lat-2x3-55523d1c948c.png",
+      "sha256": "55523d1c948c1176f0e1504ed079b38a73be7e9d81789aa1dc03abe582806f62",
+      "png_sha256": "c02a2ec9886913df215c2fb32860e089fc89ee7d503d6bc21b937b1f2679ac31",
+      "uuid": "be8cecc4-c3c8-5d7b-bf33-8c9937bf5b8b",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-05-lat-2x3-55523d1c948c.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-05-lat-2x3-55523d1c948c.png"
+      },
+      "params": {
+        "key": "lat-2x3",
+        "mode": "lattice",
+        "orientation": 1,
+        "roleCycle": 0,
+        "rows": 2,
+        "cols": 3,
+        "cell": 210,
+        "gap": 28
+      }
+    },
+    {
+      "file": "udit-cr-minimal-partition-06-lat-3x2-236f1881a43c.svg",
+      "png": "udit-cr-minimal-partition-06-lat-3x2-236f1881a43c.png",
+      "sha256": "236f1881a43ce8334718407a0f4e3a8af260158e0dee96dd84c6f25db49869a2",
+      "png_sha256": "95c0104d11e11c6eb341a12b16eabf6b578eadccea8938825e35380182b89237",
+      "uuid": "fda11528-9c77-5996-80a3-dac695f72152",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-06-lat-3x2-236f1881a43c.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-06-lat-3x2-236f1881a43c.png"
+      },
+      "params": {
+        "key": "lat-3x2",
+        "mode": "lattice",
+        "orientation": 3,
+        "roleCycle": 1,
+        "rows": 3,
+        "cols": 2,
+        "cell": 200,
+        "gap": 24
+      }
+    },
+    {
+      "file": "udit-cr-minimal-partition-07-lat-2x2-fea92481bb63.svg",
+      "png": "udit-cr-minimal-partition-07-lat-2x2-fea92481bb63.png",
+      "sha256": "fea92481bb63c2b5dc08a1c88db30d93bec44dad19b378d97e802f1a636e348b",
+      "png_sha256": "953514df8862f069685be8218aa6aa4c976ae2690f07a3ab08abc22fc5215814",
+      "uuid": "a09c8ec0-e71b-563e-ac7e-f099df7648eb",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-07-lat-2x2-fea92481bb63.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-07-lat-2x2-fea92481bb63.png"
+      },
+      "params": {
+        "key": "lat-2x2",
+        "mode": "lattice",
+        "orientation": 4,
+        "roleCycle": 2,
+        "rows": 2,
+        "cols": 2,
+        "cell": 280,
+        "gap": 36
+      }
+    },
+    {
+      "file": "udit-cr-minimal-partition-08-lat-3x3-a34c365e5ca9.svg",
+      "png": "udit-cr-minimal-partition-08-lat-3x3-a34c365e5ca9.png",
+      "sha256": "a34c365e5ca93d14326e77f9dbcd93df518434e0bc08ef034f73bd94fa45c0fd",
+      "png_sha256": "e829f830c0f7216619c85c1d363ccd5fc20fec51a2e2e72a18af994d32a855df",
+      "uuid": "bd19510a-e7d2-5257-914d-476ec0cf1f93",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-08-lat-3x3-a34c365e5ca9.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-neoplastic/release-76e32865b6af0f23/udit-cr-minimal-partition-08-lat-3x3-a34c365e5ca9.png"
+      },
+      "params": {
+        "key": "lat-3x3",
+        "mode": "lattice",
+        "orientation": 6,
+        "roleCycle": 3,
+        "rows": 3,
+        "cols": 3,
+        "cell": 170,
+        "gap": 18
+      }
+    }
+  ]
+}

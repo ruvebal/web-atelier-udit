@@ -34,6 +34,8 @@ hero_tagline: 'Critical coding for a better living.'
 
 **Empieza aquí para calificación, entregables, calendario y normas de recuperación:** [Cómo aprobar Front-End I]({{ '/tracks/fei/how-to-pass-this-track/' | relative_url }}).
 
+**Repasa los conceptos antes del examen:** [Presentación de repaso de conceptos]({{ '/tracks/fei/concepts-review/' | relative_url }}), doce conceptos en tres pasos cada uno: concepto, código clave y pregunta crítica abierta.
+
 > **Nota sobre idioma de las lecciones:** Este índice y la guía de aprobación están en español. Las **Sesiones 1–13** del semestre 1 y la mayoría de lecciones React (S14–S27) están en `/lessons/es/…`. S17, S24, S28–S29 y el resto siguen la biblioteca canónica en inglés hasta traducción.
 
 ---

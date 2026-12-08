@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "fractal-architect.figcaption-data",
+  "release_id": "406415ff02400869",
+  "created_at": "2026-12-08T14:44:54.717Z",
+  "authorship": {
+    "name": "Ruvebal",
+    "email": "ruvebal@crea-comm.net"
+  },
+  "formulae": [
+    {
+      "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+      "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+      "title": "Parametric L-system tree production rule",
+      "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+      "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+      "citation": {
+        "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+        "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+      },
+      "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+    }
+  ],
+  "figures": [
+    {
+      "uuid": "6b83a4ae-a3dc-5b93-a939-c5884f1716d6",
+      "title": "L-system route map 1 of 4",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn growing up, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 1 of 4. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "6012f47d8d44d352cdaf422f965fe603c3ba51b15cb5a4b24ca0dad9d702367a",
+      "created_at": "2026-12-08T14:44:54.717Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-01-up-a-6012f47d8d44.svg",
+        "png": "udit-cr-lsystem-routes-01-up-a-6012f47d8d44.png",
+        "svg_sha256": "6012f47d8d44d352cdaf422f965fe603c3ba51b15cb5a4b24ca0dad9d702367a",
+        "png_sha256": "354dbad3a1242fe3710348c5b6df766dc5a15e66fd09943d138ffd43872a7e22"
+      }
+    },
+    {
+      "uuid": "383af5a0-65dd-5e53-b5e6-676b5847b87c",
+      "title": "L-system route map 2 of 4",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn hanging down, like a sitemap, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 2 of 4. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "56b9944bb2419f835c54d72329cfaa29e8a2a3d4a35cd5fb45eec55860754abf",
+      "created_at": "2026-12-08T14:44:54.717Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-02-down-a-56b9944bb241.svg",
+        "png": "udit-cr-lsystem-routes-02-down-a-56b9944bb241.png",
+        "svg_sha256": "56b9944bb2419f835c54d72329cfaa29e8a2a3d4a35cd5fb45eec55860754abf",
+        "png_sha256": "cd3da6f7872eaf25c20e1c0156a25281537a38873add0c00f5c81529237e264f"
+      }
+    },
+    {
+      "uuid": "63fba709-f7b2-542f-a451-12d3c9497c1f",
+      "title": "L-system route map 3 of 4",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn growing up, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 3 of 4. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "7d332fc63ec2c13eaad5ead4c6b53c35d3e416c353a12332c063847e943ba8c4",
+      "created_at": "2026-12-08T14:44:54.717Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-03-up-b-7d332fc63ec2.svg",
+        "png": "udit-cr-lsystem-routes-03-up-b-7d332fc63ec2.png",
+        "svg_sha256": "7d332fc63ec2c13eaad5ead4c6b53c35d3e416c353a12332c063847e943ba8c4",
+        "png_sha256": "cae8e8cc25f5f57f740c129e238e7bd72776632e9370d1b0ab4fce95399089f7"
+      }
+    },
+    {
+      "uuid": "82f2b843-ce6c-5bdc-8b6f-ab59dae802ba",
+      "title": "L-system route map 4 of 4",
+      "description": "The verified tree rule (R = 1.42, 27°, 7 iterations) drawn hanging down, like a sitemap, with one root-to-tip route highlighted.",
+      "figcaption": "L-system route map 4 of 4. A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R). Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure. (Prusinkiewicz and Lindenmayer 2004, 187).",
+      "fractal_hash256": "e5fd9fd9d3063b03fb31f07d98244aad2f80141d4c699260a2039d3a7440cce6",
+      "created_at": "2026-12-08T14:44:54.717Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+          "fractal_hash256": "0acbd0f17df922f0817841aadd1a26aeeffab42cd1d7d6f74130bb6cca52b043",
+          "title": "Parametric L-system tree production rule",
+          "display": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "basic_explanation": "Each branch segment rewrites into a forward step, two child branches at ±angle with length scaled down by R, and a continuing trunk — a turtle-graphics interpretation of the rewriting rule produces the self-similar branching structure.",
+          "citation": {
+            "inline": "(Prusinkiewicz and Lindenmayer 2004, 187)",
+            "chicago": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer."
+          },
+          "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>&#x003C9;</mi><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mn>1</mn><mo stretchy=\"false\">&#x00029;</mo><mi>;</mi><mspace width=\"1em\" /><msub><mi>p</mi><mn>1</mn></msub><mi>:</mi><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>:</mi><mo>&#x0002A;</mo><mo>&#x02192;</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">[</mo><mo>&#x0002B;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><mo>&#x02212;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo><mo stretchy=\"false\">]</mo><mi>F</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo stretchy=\"false\">&#x00029;</mo><mi>A</mi><mo stretchy=\"false\">&#x00028;</mo><mi>s</mi><mo>&#x0002F;</mo><mi>R</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-lsystem-routes-04-down-b-e5fd9fd9d306.svg",
+        "png": "udit-cr-lsystem-routes-04-down-b-e5fd9fd9d306.png",
+        "svg_sha256": "e5fd9fd9d3063b03fb31f07d98244aad2f80141d4c699260a2039d3a7440cce6",
+        "png_sha256": "b61c2bbd4693e96d0590c2db6075cef7c4a7c5a5651a8bb46f4255ba3eab3507"
+      }
+    }
+  ]
+}

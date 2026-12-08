@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "fractal-architect.figcaption-data",
+  "release_id": "e7af163d9d40394d",
+  "created_at": "2026-12-08T14:44:53.180Z",
+  "authorship": {
+    "name": "Ruvebal",
+    "email": "ruvebal@crea-comm.net"
+  },
+  "formulae": [
+    {
+      "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+      "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+      "title": "Duijvestijn's simple perfect squared square (order 21)",
+      "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+      "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries.",
+      "citation": {
+        "inline": "(Duijvestijn 1978)",
+        "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+      },
+      "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+    }
+  ],
+  "figures": [
+    {
+      "uuid": "0273664f-c841-5c25-a60d-8a82a67ea0d7",
+      "title": "Squared-square field, symmetry 1 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 0; white planes of side ≥ 26/112 open into the whole to depth 1.",
+      "figcaption": "Squared-square field, symmetry 1 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries. (Duijvestijn 1978).",
+      "fractal_hash256": "0a64135d18d016d04b0dfd9f61300076c8620048864f41a467ea425e3b230812",
+      "created_at": "2026-12-08T14:44:53.180Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-01-o0-0a64135d18d0.svg",
+        "png": "udit-cr-squared-square-01-o0-0a64135d18d0.png",
+        "svg_sha256": "0a64135d18d016d04b0dfd9f61300076c8620048864f41a467ea425e3b230812",
+        "png_sha256": "64de4ab2476784b0761b74b943d607e184dd28091e3adbd1f3414153dcf17a87"
+      }
+    },
+    {
+      "uuid": "973f94ea-c132-5e24-ab3f-1d3b26e23b70",
+      "title": "Squared-square field, symmetry 2 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 1; white planes of side ≥ 20/112 open into the whole to depth 2.",
+      "figcaption": "Squared-square field, symmetry 2 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries. (Duijvestijn 1978).",
+      "fractal_hash256": "a9b977011daebe6939cd7a3815a826c5f9ea4f289af94efdc08641583efe823c",
+      "created_at": "2026-12-08T14:44:53.180Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-02-o1-a9b977011dae.svg",
+        "png": "udit-cr-squared-square-02-o1-a9b977011dae.png",
+        "svg_sha256": "a9b977011daebe6939cd7a3815a826c5f9ea4f289af94efdc08641583efe823c",
+        "png_sha256": "340caf3262549194f0d0b21017a99e8c321d6ba164c91c319e404e14fe65e823"
+      }
+    },
+    {
+      "uuid": "ab190059-757b-5c9f-888a-2da9c96b6280",
+      "title": "Squared-square field, symmetry 3 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 2; white planes of side ≥ 26/112 open into the whole to depth 1.",
+      "figcaption": "Squared-square field, symmetry 3 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries. (Duijvestijn 1978).",
+      "fractal_hash256": "06640833b4a729684adf3be9fd3b95cb303d6ddc144863659b8bb31b4929ee3a",
+      "created_at": "2026-12-08T14:44:53.180Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-03-o2-06640833b4a7.svg",
+        "png": "udit-cr-squared-square-03-o2-06640833b4a7.png",
+        "svg_sha256": "06640833b4a729684adf3be9fd3b95cb303d6ddc144863659b8bb31b4929ee3a",
+        "png_sha256": "a67f387e7dea729cd0053072688d49e6f3d3e55aa3f964575fd6f95d494b741c"
+      }
+    },
+    {
+      "uuid": "443e5456-024f-532f-87ff-894e0f46a91a",
+      "title": "Squared-square field, symmetry 4 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 3; white planes of side ≥ 20/112 open into the whole to depth 2.",
+      "figcaption": "Squared-square field, symmetry 4 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries. (Duijvestijn 1978).",
+      "fractal_hash256": "5d1f0c5be83a83664722bcc3bb9265cb0047b61721cb47f797a1466618a95dbe",
+      "created_at": "2026-12-08T14:44:53.180Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-04-o3-5d1f0c5be83a.svg",
+        "png": "udit-cr-squared-square-04-o3-5d1f0c5be83a.png",
+        "svg_sha256": "5d1f0c5be83a83664722bcc3bb9265cb0047b61721cb47f797a1466618a95dbe",
+        "png_sha256": "e4c406fc520440bd785d3b6acebb9dcebb5454d4b07e65daa045f8378d5f8269"
+      }
+    },
+    {
+      "uuid": "61363daf-1105-55dd-b38a-9881016151ce",
+      "title": "Squared-square field, symmetry 5 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 4; white planes of side ≥ 26/112 open into the whole to depth 1.",
+      "figcaption": "Squared-square field, symmetry 5 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries. (Duijvestijn 1978).",
+      "fractal_hash256": "704c4abd808ec11e0b1aba6d37f7ef6bff5870446b93a58c921a311b0063e9d2",
+      "created_at": "2026-12-08T14:44:53.180Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-05-o4-704c4abd808e.svg",
+        "png": "udit-cr-squared-square-05-o4-704c4abd808e.png",
+        "svg_sha256": "704c4abd808ec11e0b1aba6d37f7ef6bff5870446b93a58c921a311b0063e9d2",
+        "png_sha256": "a1b229df32696e8418e6321871bf41071a64643d9083d795f043d2c6657340ce"
+      }
+    },
+    {
+      "uuid": "c41e9ca2-f542-519f-b103-273e7a74bafb",
+      "title": "Squared-square field, symmetry 6 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 5; white planes of side ≥ 20/112 open into the whole to depth 2.",
+      "figcaption": "Squared-square field, symmetry 6 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries. (Duijvestijn 1978).",
+      "fractal_hash256": "1d6482f0d6146ccb4887621d5645cc37bc73a0f9b83638a8f20657382783b082",
+      "created_at": "2026-12-08T14:44:53.180Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-06-o5-1d6482f0d614.svg",
+        "png": "udit-cr-squared-square-06-o5-1d6482f0d614.png",
+        "svg_sha256": "1d6482f0d6146ccb4887621d5645cc37bc73a0f9b83638a8f20657382783b082",
+        "png_sha256": "21710687086d95f6b0bff8d46986bb8d1e445049020723da2e48e687e23730ea"
+      }
+    },
+    {
+      "uuid": "14155d62-a183-5434-97d4-f73f8eb82b8f",
+      "title": "Squared-square field, symmetry 7 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 6; white planes of side ≥ 26/112 open into the whole to depth 1.",
+      "figcaption": "Squared-square field, symmetry 7 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries. (Duijvestijn 1978).",
+      "fractal_hash256": "a411c56c59ac97e850708821078ce15b8d2570ddb4ec46a0b5dc3a7b622b8c5e",
+      "created_at": "2026-12-08T14:44:53.180Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-07-o6-a411c56c59ac.svg",
+        "png": "udit-cr-squared-square-07-o6-a411c56c59ac.png",
+        "svg_sha256": "a411c56c59ac97e850708821078ce15b8d2570ddb4ec46a0b5dc3a7b622b8c5e",
+        "png_sha256": "ae5698f1171a084204b3ac26878bb92516f1df6eb345b8dee97e2489ba621903"
+      }
+    },
+    {
+      "uuid": "9a3fd591-cbc6-5dd6-a528-473c5d3cf4f7",
+      "title": "Squared-square field, symmetry 8 of 8",
+      "description": "Duijvestijn's 21 unequal squares under D4 orientation 7; white planes of side ≥ 20/112 open into the whole to depth 2.",
+      "figcaption": "Squared-square field, symmetry 8 of 8. 112² = s₁² + s₂² + ⋯ + s₂₁². Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries. (Duijvestijn 1978).",
+      "fractal_hash256": "be9d90f719520c6338fe4a662bb65fe571c3b591826c6d478fe6ccccd7818341",
+      "created_at": "2026-12-08T14:44:53.180Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "f032da80-05ce-54dc-af56-2c94ee648640",
+          "fractal_hash256": "e84988afe4c58f5756b28916ca58c65f4900442af6c41f69954293d91c531662",
+          "title": "Duijvestijn's simple perfect squared square (order 21)",
+          "display": "112² = s₁² + s₂² + ⋯ + s₂₁²",
+          "basic_explanation": "Twenty-one squares, no two the same size, tile a 112 × 112 square with no gaps, so their areas sum to 112². In each backdrop the white planes open into the whole dissection again, turned by one of the square's eight symmetries.",
+          "citation": {
+            "inline": "(Duijvestijn 1978)",
+            "chicago": "Duijvestijn, A. J. W. 1978. \"Simple Perfect Squared Square of Lowest Order.\" Journal of Combinatorial Theory, Series B 25 (2): 240–43. https://doi.org/10.1016/0095-8956(78)90041-2."
+          },
+          "latex": "112^2 = \\sum_{i=1}^{21} s_i^2,\\quad s_i \\neq s_j \\ (i \\neq j)"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-squared-square-08-o7-be9d90f71952.svg",
+        "png": "udit-cr-squared-square-08-o7-be9d90f71952.png",
+        "svg_sha256": "be9d90f719520c6338fe4a662bb65fe571c3b591826c6d478fe6ccccd7818341",
+        "png_sha256": "68d73cfa1c20b6a59ce0093d8fa122ac8e83c7e4d6ad907fc0206b3165b1468f"
+      }
+    }
+  ]
+}

@@ -1,0 +1,571 @@
+{
+  "schema_version": 1,
+  "current_release": "6dd1ead1f8a0c512",
+  "releases": [
+    {
+      "release_id": "21cf2ea6aa45c128",
+      "created_at": "2026-12-08T14:44:53.717Z",
+      "brand": "udit",
+      "formula": {
+        "text": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+        "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+        "fidelity_status": "EXACT"
+      },
+      "caption": {
+        "source": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer.",
+        "source_evaluator_safe": true,
+        "credit": "Image by @ruvebal with visual-forger 1.3.0, fractal-architect 1.3.2, and concepts-review-art 1.0.0."
+      },
+      "figcaption_manifest": "caption-manifests/21cf2ea6aa45c128.json",
+      "studio_stack": [
+        {
+          "kind": "skill",
+          "name": "visual-forger",
+          "version": "1.3.0"
+        },
+        {
+          "kind": "agent+skill",
+          "name": "fractal-architect",
+          "version": "1.3.2"
+        },
+        {
+          "kind": "renderer",
+          "name": "concepts-review-art",
+          "version": "1.0.0"
+        }
+      ],
+      "assets": [
+        {
+          "family": "ifs-component-tree",
+          "uuid": "98808a6a-1ec6-59b1-a2a2-70f0bd2f348f",
+          "svg": "udit-cr-ifs-component-tree-01-island-2-b35b40cd4f77.svg",
+          "png": "udit-cr-ifs-component-tree-01-island-2-b35b40cd4f77.png",
+          "sha256": "b35b40cd4f77cbccdffd62b1fae234beb3ef1cedb15504f96fd8f5b2bf993fb0",
+          "png_sha256": "8d84c20fc16d30f0c63310d1448dbb7cf2a99d171b588b70055c3c5f3686d031"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "f55c8db9-2a91-5238-869d-d1a548d5f2c5",
+          "svg": "udit-cr-ifs-component-tree-02-island-3-02401fccf78f.svg",
+          "png": "udit-cr-ifs-component-tree-02-island-3-02401fccf78f.png",
+          "sha256": "02401fccf78fbade189f448a5653e7adf68dfbb935413319a6a290b052ec4998",
+          "png_sha256": "aa07a08e841a10c071d94ac24884d212453626e387bd4e28c2b26be06c21dba0"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "50fb704c-812e-5478-b933-9c65dc044059",
+          "svg": "udit-cr-ifs-component-tree-03-island-1-08ce1c7c7224.svg",
+          "png": "udit-cr-ifs-component-tree-03-island-1-08ce1c7c7224.png",
+          "sha256": "08ce1c7c72243fd7345bf1f2d403d487ff1bd8d7f7a38960f6f4a0be36ba4e82",
+          "png_sha256": "72d07adfa586b73e5d6cd499d0b6c1698579ad50f49a45a89cb413f7761ee30f"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "81115338-b33f-5a80-a9e3-6ba981a62469",
+          "svg": "udit-cr-ifs-component-tree-04-island-23-50547995446e.svg",
+          "png": "udit-cr-ifs-component-tree-04-island-23-50547995446e.png",
+          "sha256": "50547995446e8e128342a18c8a8e2a521b5c3afda5fa77c1150e08c6a9329773",
+          "png_sha256": "0273dad8a6f347d3ef3a36eb663e232342452fc97c94980b34a0daeef1af8986"
+        }
+      ]
+    },
+    {
+      "release_id": "406415ff02400869",
+      "created_at": "2026-12-08T14:44:54.717Z",
+      "brand": "udit",
+      "formula": {
+        "text": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+        "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+        "fidelity_status": "EXACT"
+      },
+      "caption": {
+        "source": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer.",
+        "source_evaluator_safe": true,
+        "credit": "Image by @ruvebal with visual-forger 1.3.0, fractal-architect 1.3.2, and concepts-review-art 1.0.0."
+      },
+      "figcaption_manifest": "caption-manifests/406415ff02400869.json",
+      "studio_stack": [
+        {
+          "kind": "skill",
+          "name": "visual-forger",
+          "version": "1.3.0"
+        },
+        {
+          "kind": "agent+skill",
+          "name": "fractal-architect",
+          "version": "1.3.2"
+        },
+        {
+          "kind": "renderer",
+          "name": "concepts-review-art",
+          "version": "1.0.0"
+        }
+      ],
+      "assets": [
+        {
+          "family": "lsystem-routes",
+          "uuid": "6b83a4ae-a3dc-5b93-a939-c5884f1716d6",
+          "svg": "udit-cr-lsystem-routes-01-up-a-6012f47d8d44.svg",
+          "png": "udit-cr-lsystem-routes-01-up-a-6012f47d8d44.png",
+          "sha256": "6012f47d8d44d352cdaf422f965fe603c3ba51b15cb5a4b24ca0dad9d702367a",
+          "png_sha256": "354dbad3a1242fe3710348c5b6df766dc5a15e66fd09943d138ffd43872a7e22"
+        },
+        {
+          "family": "lsystem-routes",
+          "uuid": "383af5a0-65dd-5e53-b5e6-676b5847b87c",
+          "svg": "udit-cr-lsystem-routes-02-down-a-56b9944bb241.svg",
+          "png": "udit-cr-lsystem-routes-02-down-a-56b9944bb241.png",
+          "sha256": "56b9944bb2419f835c54d72329cfaa29e8a2a3d4a35cd5fb45eec55860754abf",
+          "png_sha256": "cd3da6f7872eaf25c20e1c0156a25281537a38873add0c00f5c81529237e264f"
+        },
+        {
+          "family": "lsystem-routes",
+          "uuid": "63fba709-f7b2-542f-a451-12d3c9497c1f",
+          "svg": "udit-cr-lsystem-routes-03-up-b-7d332fc63ec2.svg",
+          "png": "udit-cr-lsystem-routes-03-up-b-7d332fc63ec2.png",
+          "sha256": "7d332fc63ec2c13eaad5ead4c6b53c35d3e416c353a12332c063847e943ba8c4",
+          "png_sha256": "cae8e8cc25f5f57f740c129e238e7bd72776632e9370d1b0ab4fce95399089f7"
+        },
+        {
+          "family": "lsystem-routes",
+          "uuid": "82f2b843-ce6c-5bdc-8b6f-ab59dae802ba",
+          "svg": "udit-cr-lsystem-routes-04-down-b-e5fd9fd9d306.svg",
+          "png": "udit-cr-lsystem-routes-04-down-b-e5fd9fd9d306.png",
+          "sha256": "e5fd9fd9d3063b03fb31f07d98244aad2f80141d4c699260a2039d3a7440cce6",
+          "png_sha256": "b61c2bbd4693e96d0590c2db6075cef7c4a7c5a5651a8bb46f4255ba3eab3507"
+        }
+      ]
+    },
+    {
+      "release_id": "6c28bece19e593c1",
+      "created_at": "2026-12-08T14:44:55.717Z",
+      "brand": "udit",
+      "formula": {
+        "text": "H(x,y) = (y+1-ax², bx)",
+        "latex": "H(x,y) = (y+1-ax^2, bx)",
+        "fidelity_status": "EXACT"
+      },
+      "caption": {
+        "source": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer.",
+        "source_evaluator_safe": true,
+        "credit": "Image by @ruvebal with visual-forger 1.3.0, fractal-architect 1.3.2, and concepts-review-art 1.0.0."
+      },
+      "figcaption_manifest": "caption-manifests/6c28bece19e593c1.json",
+      "studio_stack": [
+        {
+          "kind": "skill",
+          "name": "visual-forger",
+          "version": "1.3.0"
+        },
+        {
+          "kind": "agent+skill",
+          "name": "fractal-architect",
+          "version": "1.3.2"
+        },
+        {
+          "kind": "renderer",
+          "name": "concepts-review-art",
+          "version": "1.0.0"
+        }
+      ],
+      "assets": [
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "1e080b57-2d4c-5b88-9efc-83ab80aadd1e",
+          "svg": "udit-cr-henon-dot-matrix-01-wide-8-180ec1a475d9.svg",
+          "png": "udit-cr-henon-dot-matrix-01-wide-8-180ec1a475d9.png",
+          "sha256": "180ec1a475d9a401eb640ec634557874dd4cb4464afc234f1c9c0b487a6ba473",
+          "png_sha256": "711a97dc41f6bb1ae0e3a213907767b1599117d2fd66d07034dc967e625bff38"
+        },
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "a7ffc467-b5e1-54e6-886f-81e75f95a381",
+          "svg": "udit-cr-henon-dot-matrix-02-tall-9-c9ea695f902c.svg",
+          "png": "udit-cr-henon-dot-matrix-02-tall-9-c9ea695f902c.png",
+          "sha256": "c9ea695f902c48d61236395b8a17c2f20b4c1a6d6f51d1789577df14313eab0e",
+          "png_sha256": "1cabc56de480dd66879138973d9dfd371488276a39d454a01df5f1f90e7cb1b7"
+        },
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "78194b8d-5ef5-54f9-8922-4c144f7c8697",
+          "svg": "udit-cr-henon-dot-matrix-03-wide-10-3365372be51a.svg",
+          "png": "udit-cr-henon-dot-matrix-03-wide-10-3365372be51a.png",
+          "sha256": "3365372be51a9fd6bc161d89484bcabee81a373c13399aa3510c1394907b3900",
+          "png_sha256": "f1818519a4a8ed37705449ed294811d6934077947a00f00ecc07f1676a0aacf1"
+        },
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "5f596d96-85b7-533b-92ba-d615411211b1",
+          "svg": "udit-cr-henon-dot-matrix-04-tall-7-cbf39c1d92a9.svg",
+          "png": "udit-cr-henon-dot-matrix-04-tall-7-cbf39c1d92a9.png",
+          "sha256": "cbf39c1d92a9d2a9376789b383ba2ed398f59d797e7ba343cf24943c582dc7f3",
+          "png_sha256": "6c81eacf7f6b29e47c0b4d7f390147bb3383b4bd6cffe4d4e57b45c37a16e584"
+        }
+      ]
+    },
+    {
+      "release_id": "2e5411689082b496",
+      "created_at": "2026-12-08T15:19:54.587Z",
+      "brand": "udit",
+      "formula": {
+        "text": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+        "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+        "fidelity_status": "EXACT"
+      },
+      "caption": {
+        "source": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer.",
+        "source_evaluator_safe": true,
+        "credit": "Image by @ruvebal with visual-forger 1.3.0, fractal-architect 1.3.2, and concepts-review-art 1.0.0."
+      },
+      "figcaption_manifest": "caption-manifests/2e5411689082b496.json",
+      "studio_stack": [
+        {
+          "kind": "skill",
+          "name": "visual-forger",
+          "version": "1.3.0"
+        },
+        {
+          "kind": "agent+skill",
+          "name": "fractal-architect",
+          "version": "1.3.2"
+        },
+        {
+          "kind": "renderer",
+          "name": "concepts-review-art",
+          "version": "1.0.0"
+        }
+      ],
+      "assets": [
+        {
+          "family": "ifs-component-tree",
+          "uuid": "98808a6a-1ec6-59b1-a2a2-70f0bd2f348f",
+          "svg": "udit-cr-ifs-component-tree-01-island-2-b35b40cd4f77.svg",
+          "png": "udit-cr-ifs-component-tree-01-island-2-b35b40cd4f77.png",
+          "sha256": "b35b40cd4f77cbccdffd62b1fae234beb3ef1cedb15504f96fd8f5b2bf993fb0",
+          "png_sha256": "8d84c20fc16d30f0c63310d1448dbb7cf2a99d171b588b70055c3c5f3686d031"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "f55c8db9-2a91-5238-869d-d1a548d5f2c5",
+          "svg": "udit-cr-ifs-component-tree-02-island-3-02401fccf78f.svg",
+          "png": "udit-cr-ifs-component-tree-02-island-3-02401fccf78f.png",
+          "sha256": "02401fccf78fbade189f448a5653e7adf68dfbb935413319a6a290b052ec4998",
+          "png_sha256": "aa07a08e841a10c071d94ac24884d212453626e387bd4e28c2b26be06c21dba0"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "50fb704c-812e-5478-b933-9c65dc044059",
+          "svg": "udit-cr-ifs-component-tree-03-island-1-08ce1c7c7224.svg",
+          "png": "udit-cr-ifs-component-tree-03-island-1-08ce1c7c7224.png",
+          "sha256": "08ce1c7c72243fd7345bf1f2d403d487ff1bd8d7f7a38960f6f4a0be36ba4e82",
+          "png_sha256": "72d07adfa586b73e5d6cd499d0b6c1698579ad50f49a45a89cb413f7761ee30f"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "81115338-b33f-5a80-a9e3-6ba981a62469",
+          "svg": "udit-cr-ifs-component-tree-04-island-23-50547995446e.svg",
+          "png": "udit-cr-ifs-component-tree-04-island-23-50547995446e.png",
+          "sha256": "50547995446e8e128342a18c8a8e2a521b5c3afda5fa77c1150e08c6a9329773",
+          "png_sha256": "0273dad8a6f347d3ef3a36eb663e232342452fc97c94980b34a0daeef1af8986"
+        }
+      ]
+    },
+    {
+      "release_id": "6dd1ead1f8a0c512",
+      "created_at": "2026-12-08T15:43:04.301Z",
+      "brand": "udit",
+      "formula": {
+        "text": "P = w₁(P) ∪ w₂(P) ∪ ⋯ ∪ wₙ(P)",
+        "latex": "P = w_1(P) \\cup w_2(P) \\cup \\cdots \\cup w_N(P)",
+        "fidelity_status": "EXACT"
+      },
+      "caption": {
+        "source": "Barnsley, Michael F., Robert L. Devaney, Benoit B. Mandelbrot, Heinz-Otto Peitgen, Dietmar Saupe, and Richard F. Voss. 1988. The Science of Fractal Images. New York: Springer.",
+        "source_evaluator_safe": true,
+        "credit": "Image by @ruvebal with fractal-architect 1.3.2, visual-forger 1.3.0, and concepts-review-art 1.1.0."
+      },
+      "figcaption_manifest": "caption-manifests/6dd1ead1f8a0c512.json",
+      "studio_stack": [
+        {
+          "kind": "agent+skill",
+          "name": "fractal-architect",
+          "version": "1.3.2"
+        },
+        {
+          "kind": "skill",
+          "name": "visual-forger",
+          "version": "1.3.0"
+        },
+        {
+          "kind": "renderer",
+          "name": "concepts-review-art",
+          "version": "1.1.0"
+        }
+      ],
+      "assets": [
+        {
+          "family": "ifs-component-tree",
+          "uuid": "a1330c9e-ea78-5e08-bf5b-7af2810d5964",
+          "svg": "udit-cr-ifs-component-tree-01-island-2-c46aff88f44c.svg",
+          "png": "udit-cr-ifs-component-tree-01-island-2-c46aff88f44c.png",
+          "sha256": "c46aff88f44cc9e69b86db2dcedddb6e6cc0478ed59fd81df4db521bbc76fd0a",
+          "png_sha256": "3850217ce21420df8152ed5b8560356b46cc8419b12f052703715fa0c1806371"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "ebaac302-8956-5e68-b975-9df56556208d",
+          "svg": "udit-cr-ifs-component-tree-02-island-3-26e514973c01.svg",
+          "png": "udit-cr-ifs-component-tree-02-island-3-26e514973c01.png",
+          "sha256": "26e514973c01959f836006f2e524cddcfede737dc2c828ea2d2400fc773fea6a",
+          "png_sha256": "aeda40cd6ac6076faf6ca2588ba205b311916c8926d598eb98a6121f73d2d234"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "b542de73-803d-5d0a-852e-4b029e2a706e",
+          "svg": "udit-cr-ifs-component-tree-03-island-1-c1c145f5a858.svg",
+          "png": "udit-cr-ifs-component-tree-03-island-1-c1c145f5a858.png",
+          "sha256": "c1c145f5a8580a764bfecc9bf6797f9f22ab93c385f3e4a47dabe8c3386162e4",
+          "png_sha256": "c826f80b23041e921a80f1c32e7ea95360fc80ae13b06d9a3271c4b274144a25"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "d53b8d43-464e-5c85-ba7f-fcf8fbd38a90",
+          "svg": "udit-cr-ifs-component-tree-04-island-23-6cb61f981f58.svg",
+          "png": "udit-cr-ifs-component-tree-04-island-23-6cb61f981f58.png",
+          "sha256": "6cb61f981f584a76317d5777c1988c0fecbf7bbf7eda8baf0d866094aa3f5d11",
+          "png_sha256": "2a292a7d32b1c444daf3987022857afe9b7660781f5075a9256cece15b535a1d"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "95326ff7-ced4-5932-a9a4-62e03f3eb41c",
+          "svg": "udit-cr-ifs-component-tree-05-island-12-6212d9e23c2f.svg",
+          "png": "udit-cr-ifs-component-tree-05-island-12-6212d9e23c2f.png",
+          "sha256": "6212d9e23c2fafbf080af6d39ebeb10258e8ec982787bbcf03a924b24cfe6097",
+          "png_sha256": "e63f0adbaffb512724ebf99baa064f98f438e3a6ba7c986139788bfe94ea19b1"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "e909c8e1-1890-5569-88f0-b0dfb271f853",
+          "svg": "udit-cr-ifs-component-tree-06-island-31-49936c58f3d1.svg",
+          "png": "udit-cr-ifs-component-tree-06-island-31-49936c58f3d1.png",
+          "sha256": "49936c58f3d1a0b1c45240d373b887a157a78d557fab78c5c79d62f41e818841",
+          "png_sha256": "906b60e75becd65263c530ee2ff022a2512ff7fdb71116fe25be714a1093a821"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "aa385399-f41c-55af-8c3e-1798f50ae4f7",
+          "svg": "udit-cr-ifs-component-tree-07-island-21-845442c0b126.svg",
+          "png": "udit-cr-ifs-component-tree-07-island-21-845442c0b126.png",
+          "sha256": "845442c0b126483f1f4b97ec72d42acb3dc4e1a98f00a9b789f180bb24d0e4be",
+          "png_sha256": "999f6720b1ef2f7f803871b5dc16249676f05b0cbc6d68003866680f9cb20f2e"
+        },
+        {
+          "family": "ifs-component-tree",
+          "uuid": "8722cdb3-2858-5a46-bb96-f5da5adcc149",
+          "svg": "udit-cr-ifs-component-tree-08-island-13-2c3269e5eabe.svg",
+          "png": "udit-cr-ifs-component-tree-08-island-13-2c3269e5eabe.png",
+          "sha256": "2c3269e5eabe2743f6282c79c673fb66d5d47a14202acf85039d8ebfeaa31469",
+          "png_sha256": "ae664817f98c72bd76ec74fe15ed8b3bac91391e7a714f83fc8b610499a4a75f"
+        }
+      ]
+    },
+    {
+      "release_id": "f2064f4c49bb98a9",
+      "created_at": "2026-12-08T15:43:05.301Z",
+      "brand": "udit",
+      "formula": {
+        "text": "A(s) → F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+        "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+        "fidelity_status": "EXACT"
+      },
+      "caption": {
+        "source": "Prusinkiewicz, Przemysław, and Aristid Lindenmayer. 2004. The Algorithmic Beauty of Plants. New York: Springer.",
+        "source_evaluator_safe": true,
+        "credit": "Image by @ruvebal with fractal-architect 1.3.2, canvas-25d-content-hero 1.0.0, and concepts-review-art 1.1.0."
+      },
+      "figcaption_manifest": "caption-manifests/f2064f4c49bb98a9.json",
+      "studio_stack": [
+        {
+          "kind": "agent+skill",
+          "name": "fractal-architect",
+          "version": "1.3.2"
+        },
+        {
+          "kind": "skill",
+          "name": "canvas-25d-content-hero",
+          "version": "1.0.0"
+        },
+        {
+          "kind": "renderer",
+          "name": "concepts-review-art",
+          "version": "1.1.0"
+        }
+      ],
+      "assets": [
+        {
+          "family": "lsystem-routes",
+          "uuid": "3b775f60-07e1-534e-8c44-0e2022f60968",
+          "svg": "udit-cr-lsystem-routes-01-up-a-2a6ce32bdcc6.svg",
+          "png": "udit-cr-lsystem-routes-01-up-a-2a6ce32bdcc6.png",
+          "sha256": "2a6ce32bdcc62c86435b661a8930acd7ba53f17374bbda66989fdc772712d9c0",
+          "png_sha256": "2afb6ef3fb26d667d1844fce96583a061db97667298041e69a32814f255abfa2"
+        },
+        {
+          "family": "lsystem-routes",
+          "uuid": "73a25f10-a772-5572-9170-100bba78d743",
+          "svg": "udit-cr-lsystem-routes-02-down-a-89aef508a67b.svg",
+          "png": "udit-cr-lsystem-routes-02-down-a-89aef508a67b.png",
+          "sha256": "89aef508a67bb37e7abb81c6a4065f96501ae545f0ee34d5f2620d7b583d9625",
+          "png_sha256": "27d59ceb8a8d7062ba8c1e93f0ac953c11569da791268ebe60877a246941cac0"
+        },
+        {
+          "family": "lsystem-routes",
+          "uuid": "9841b044-17c7-5044-90d2-54d0bbcb9470",
+          "svg": "udit-cr-lsystem-routes-03-up-b-a584057bbf6f.svg",
+          "png": "udit-cr-lsystem-routes-03-up-b-a584057bbf6f.png",
+          "sha256": "a584057bbf6f06eddf10e28f15838f163f883aa97299a7b720b2feaa3427fede",
+          "png_sha256": "b7a258d6365342f93834f31ef301e86fc443dc9e23b8fce64f01bb001564a16e"
+        },
+        {
+          "family": "lsystem-routes",
+          "uuid": "b5cbd315-1160-5d3e-a7f9-607fc0697895",
+          "svg": "udit-cr-lsystem-routes-04-down-b-253dc9a9d6a2.svg",
+          "png": "udit-cr-lsystem-routes-04-down-b-253dc9a9d6a2.png",
+          "sha256": "253dc9a9d6a28d6d5436128139f0d1dfc7cf92f815d0fbd381f9652243c50e52",
+          "png_sha256": "90a02118bbb14aed79e803cead289c83ff128e3524c6342b49c3e7ef4c5c95e9"
+        },
+        {
+          "family": "lsystem-routes",
+          "uuid": "17613d8a-e099-5a5c-8df1-b06bcdc59197",
+          "svg": "udit-cr-lsystem-routes-05-up-c-b9e1512281b7.svg",
+          "png": "udit-cr-lsystem-routes-05-up-c-b9e1512281b7.png",
+          "sha256": "b9e1512281b74ec648a2ebef7ad1c51a99237182c0c3b295d7902b11109ec2e8",
+          "png_sha256": "f02fd05433f0dc5b3012c07e6fd25d4bb5326d7a2a851db7a2d70c82cfbc270e"
+        },
+        {
+          "family": "lsystem-routes",
+          "uuid": "825b54df-9065-56a8-8b47-76fa9ea9b4fe",
+          "svg": "udit-cr-lsystem-routes-06-down-c-61edf186b4bf.svg",
+          "png": "udit-cr-lsystem-routes-06-down-c-61edf186b4bf.png",
+          "sha256": "61edf186b4bfbad6fc52a680656c64ec791299c6758d973a23b2e046eaac9298",
+          "png_sha256": "9dc38d8af3ee8a1a4a3fd8e525a225898e997bd3e11013fcc5f4154c238929b3"
+        },
+        {
+          "family": "lsystem-routes",
+          "uuid": "583a4cb7-2488-5d31-be91-0b263773efad",
+          "svg": "udit-cr-lsystem-routes-07-up-d-0d0d19c2a5d8.svg",
+          "png": "udit-cr-lsystem-routes-07-up-d-0d0d19c2a5d8.png",
+          "sha256": "0d0d19c2a5d8e9014d5c1d5f229f63297c580201d03bcb3a86aa1e0a18d92786",
+          "png_sha256": "fe7ec2ce9aead260ba028308ff8c44a94405ec21ffc6c64a12651ec071d1403b"
+        },
+        {
+          "family": "lsystem-routes",
+          "uuid": "f8601367-665f-552c-838e-7f9490492ba3",
+          "svg": "udit-cr-lsystem-routes-08-down-d-4746ff228da1.svg",
+          "png": "udit-cr-lsystem-routes-08-down-d-4746ff228da1.png",
+          "sha256": "4746ff228da1481ae04cf9d8f66bab7397ec177cae0845b88d141dd9644a7446",
+          "png_sha256": "7f6aee1d16c4d503cc1ae6aa962a997c3b2e99f0cc209b8b4ca55a2d0cb6c54b"
+        }
+      ]
+    },
+    {
+      "release_id": "25d42ecf13aa3cf3",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "brand": "udit",
+      "formula": {
+        "text": "H(x,y) = (y+1-ax², bx)",
+        "latex": "H(x,y) = (y+1-ax^2, bx)",
+        "fidelity_status": "EXACT"
+      },
+      "caption": {
+        "source": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer.",
+        "source_evaluator_safe": true,
+        "credit": "Image by @ruvebal with fractal-architect 1.3.2, hex-color-tools 1.0.0, and concepts-review-art 1.1.0."
+      },
+      "figcaption_manifest": "caption-manifests/25d42ecf13aa3cf3.json",
+      "studio_stack": [
+        {
+          "kind": "agent+skill",
+          "name": "fractal-architect",
+          "version": "1.3.2"
+        },
+        {
+          "kind": "skill",
+          "name": "hex-color-tools",
+          "version": "1.0.0"
+        },
+        {
+          "kind": "renderer",
+          "name": "concepts-review-art",
+          "version": "1.1.0"
+        }
+      ],
+      "assets": [
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "38a21c57-9552-5bfc-a9c1-4aa81843aa07",
+          "svg": "udit-cr-henon-dot-matrix-01-wide-8-fea0d40686f6.svg",
+          "png": "udit-cr-henon-dot-matrix-01-wide-8-fea0d40686f6.png",
+          "sha256": "fea0d40686f657bc11987ae658348c3e898f18efe6e30ebca62157646d6da995",
+          "png_sha256": "fd609aec8b7dc8f7b81fc8bd60152914b52387acf549ead35b51029490bab04d"
+        },
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "d4d2cbeb-8c92-5513-bb71-580dd6f4de49",
+          "svg": "udit-cr-henon-dot-matrix-02-tall-9-1efdd271f4f5.svg",
+          "png": "udit-cr-henon-dot-matrix-02-tall-9-1efdd271f4f5.png",
+          "sha256": "1efdd271f4f56895efc541d6198e16d5e2bf45e6ff39c93a9db048158c7990c7",
+          "png_sha256": "33b0f70810483a1fa7a5e096f5c660c9412648e1b11a31f2d788e709d519e8d9"
+        },
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "3d1066e3-ae20-54fa-be99-55370d9535ee",
+          "svg": "udit-cr-henon-dot-matrix-03-wide-10-9af2837e91a3.svg",
+          "png": "udit-cr-henon-dot-matrix-03-wide-10-9af2837e91a3.png",
+          "sha256": "9af2837e91a3e15bbd6d5a113b8ec80d7a820595069b34da242fb7df94650c24",
+          "png_sha256": "00e2637b909e78648a9a512ea4cd18fff3078f8eb99332e55dc7a6543e0905f3"
+        },
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "891eac02-b2a1-5105-9ca0-241778ddec92",
+          "svg": "udit-cr-henon-dot-matrix-04-tall-7-31fd4e563207.svg",
+          "png": "udit-cr-henon-dot-matrix-04-tall-7-31fd4e563207.png",
+          "sha256": "31fd4e563207766a2550efc68d89ab92479d108471e77b5b9d515df05a5e9479",
+          "png_sha256": "aa699abfbb2523def862360f8d3d5454bdb3b5b55db75d2b3a88e893fcfdcbc9"
+        },
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "3754b14c-32b8-5858-92c7-4f876249b9fe",
+          "svg": "udit-cr-henon-dot-matrix-05-square-8-2a14329cd56d.svg",
+          "png": "udit-cr-henon-dot-matrix-05-square-8-2a14329cd56d.png",
+          "sha256": "2a14329cd56d71a624142a902a7bb36ca04d56a66d0cd44e7ebf907fdb0b3d7b",
+          "png_sha256": "bff1db95fb5ac09d66d41b6cb68f94402afdb4830d680039272cd3761b69e2c4"
+        },
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "db110eb5-55e6-5797-888d-3ac953cf2002",
+          "svg": "udit-cr-henon-dot-matrix-06-wide-6-c5d09bbb4f35.svg",
+          "png": "udit-cr-henon-dot-matrix-06-wide-6-c5d09bbb4f35.png",
+          "sha256": "c5d09bbb4f35e9fae627278bdb84f8e863e436c5b13af00fbbb6b52930e1d628",
+          "png_sha256": "bd3ffdc13b78f7058694d8d3a7b8e92b661760712ada02fe6e7436bc6a92f1aa"
+        },
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "8e450f6d-ac68-5424-86b3-df9b1de0e38c",
+          "svg": "udit-cr-henon-dot-matrix-07-tall-11-c299c6a6a505.svg",
+          "png": "udit-cr-henon-dot-matrix-07-tall-11-c299c6a6a505.png",
+          "sha256": "c299c6a6a50579d4679f6ebe1b8a8a3316cbf30bfc97a2788dcfa0ac32d151d8",
+          "png_sha256": "22b453f473b56e0643b3c7b70d0d69641a63c7ecadabc8289ef70d46ca48748d"
+        },
+        {
+          "family": "henon-dot-matrix",
+          "uuid": "0c3fa3d0-c508-5688-8fee-e53c2814761b",
+          "svg": "udit-cr-henon-dot-matrix-08-square-9-44f81ef1977d.svg",
+          "png": "udit-cr-henon-dot-matrix-08-square-9-44f81ef1977d.png",
+          "sha256": "44f81ef1977d7001d9f71e4fd439dfe235e595416ec6edbcbe00626a1b87ade7",
+          "png_sha256": "46dbb09288924fd7d9b8498fcad0f2016ac3441b2b92c46aca071ad2f153b43a"
+        }
+      ]
+    }
+  ]
+}

@@ -35,6 +35,8 @@ status: complete
 
 **Start here for grading, deliverables, calendar checks, and resubmission rules:** [How to Pass Front-End I]({{ '/tracks/en/fei/how-to-pass-this-track/' | relative_url }}).
 
+**Study the concepts before an exam:** [Concept review deck]({{ '/tracks/en/fei/concepts-review/' | relative_url }}), twelve concepts in three steps each: concept, key code, open critical query.
+
 ---
 
 ## 🎯 Pedagogical Vision

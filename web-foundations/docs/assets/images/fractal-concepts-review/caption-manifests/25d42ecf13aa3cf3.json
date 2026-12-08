@@ -1,0 +1,291 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "fractal-architect.figcaption-data",
+  "release_id": "25d42ecf13aa3cf3",
+  "created_at": "2026-12-08T15:43:06.301Z",
+  "authorship": {
+    "name": "Ruvebal",
+    "email": "ruvebal@crea-comm.net"
+  },
+  "formulae": [
+    {
+      "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+      "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+      "title": "Hénon strange attractor",
+      "display": "H(x,y) = (y+1-ax², bx)",
+      "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+      "citation": {
+        "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+        "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+      },
+      "latex": "H(x,y) = (y+1-ax^2, bx)",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+    }
+  ],
+  "figures": [
+    {
+      "uuid": "38a21c57-9552-5bfc-a9c1-4aa81843aa07",
+      "title": "Hénon dot matrix 1 of 8",
+      "description": "259,900 Hénon iterates binned onto a 8-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 1 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "fea0d40686f657bc11987ae658348c3e898f18efe6e30ebca62157646d6da995",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-01-wide-8-fea0d40686f6.svg",
+        "png": "udit-cr-henon-dot-matrix-01-wide-8-fea0d40686f6.png",
+        "svg_sha256": "fea0d40686f657bc11987ae658348c3e898f18efe6e30ebca62157646d6da995",
+        "png_sha256": "fd609aec8b7dc8f7b81fc8bd60152914b52387acf549ead35b51029490bab04d"
+      }
+    },
+    {
+      "uuid": "d4d2cbeb-8c92-5513-bb71-580dd6f4de49",
+      "title": "Hénon dot matrix 2 of 8",
+      "description": "259,900 Hénon iterates binned onto a 9-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 2 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "1efdd271f4f56895efc541d6198e16d5e2bf45e6ff39c93a9db048158c7990c7",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-02-tall-9-1efdd271f4f5.svg",
+        "png": "udit-cr-henon-dot-matrix-02-tall-9-1efdd271f4f5.png",
+        "svg_sha256": "1efdd271f4f56895efc541d6198e16d5e2bf45e6ff39c93a9db048158c7990c7",
+        "png_sha256": "33b0f70810483a1fa7a5e096f5c660c9412648e1b11a31f2d788e709d519e8d9"
+      }
+    },
+    {
+      "uuid": "3d1066e3-ae20-54fa-be99-55370d9535ee",
+      "title": "Hénon dot matrix 3 of 8",
+      "description": "259,900 Hénon iterates binned onto a 10-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 3 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "9af2837e91a3e15bbd6d5a113b8ec80d7a820595069b34da242fb7df94650c24",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-03-wide-10-9af2837e91a3.svg",
+        "png": "udit-cr-henon-dot-matrix-03-wide-10-9af2837e91a3.png",
+        "svg_sha256": "9af2837e91a3e15bbd6d5a113b8ec80d7a820595069b34da242fb7df94650c24",
+        "png_sha256": "00e2637b909e78648a9a512ea4cd18fff3078f8eb99332e55dc7a6543e0905f3"
+      }
+    },
+    {
+      "uuid": "891eac02-b2a1-5105-9ca0-241778ddec92",
+      "title": "Hénon dot matrix 4 of 8",
+      "description": "259,900 Hénon iterates binned onto a 7-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 4 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "31fd4e563207766a2550efc68d89ab92479d108471e77b5b9d515df05a5e9479",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-04-tall-7-31fd4e563207.svg",
+        "png": "udit-cr-henon-dot-matrix-04-tall-7-31fd4e563207.png",
+        "svg_sha256": "31fd4e563207766a2550efc68d89ab92479d108471e77b5b9d515df05a5e9479",
+        "png_sha256": "aa699abfbb2523def862360f8d3d5454bdb3b5b55db75d2b3a88e893fcfdcbc9"
+      }
+    },
+    {
+      "uuid": "3754b14c-32b8-5858-92c7-4f876249b9fe",
+      "title": "Hénon dot matrix 5 of 8",
+      "description": "259,900 Hénon iterates binned onto a 8-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 5 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "2a14329cd56d71a624142a902a7bb36ca04d56a66d0cd44e7ebf907fdb0b3d7b",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-05-square-8-2a14329cd56d.svg",
+        "png": "udit-cr-henon-dot-matrix-05-square-8-2a14329cd56d.png",
+        "svg_sha256": "2a14329cd56d71a624142a902a7bb36ca04d56a66d0cd44e7ebf907fdb0b3d7b",
+        "png_sha256": "bff1db95fb5ac09d66d41b6cb68f94402afdb4830d680039272cd3761b69e2c4"
+      }
+    },
+    {
+      "uuid": "db110eb5-55e6-5797-888d-3ac953cf2002",
+      "title": "Hénon dot matrix 6 of 8",
+      "description": "259,900 Hénon iterates binned onto a 6-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 6 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "c5d09bbb4f35e9fae627278bdb84f8e863e436c5b13af00fbbb6b52930e1d628",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-06-wide-6-c5d09bbb4f35.svg",
+        "png": "udit-cr-henon-dot-matrix-06-wide-6-c5d09bbb4f35.png",
+        "svg_sha256": "c5d09bbb4f35e9fae627278bdb84f8e863e436c5b13af00fbbb6b52930e1d628",
+        "png_sha256": "bd3ffdc13b78f7058694d8d3a7b8e92b661760712ada02fe6e7436bc6a92f1aa"
+      }
+    },
+    {
+      "uuid": "8e450f6d-ac68-5424-86b3-df9b1de0e38c",
+      "title": "Hénon dot matrix 7 of 8",
+      "description": "259,900 Hénon iterates binned onto a 11-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 7 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "c299c6a6a50579d4679f6ebe1b8a8a3316cbf30bfc97a2788dcfa0ac32d151d8",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-07-tall-11-c299c6a6a505.svg",
+        "png": "udit-cr-henon-dot-matrix-07-tall-11-c299c6a6a505.png",
+        "svg_sha256": "c299c6a6a50579d4679f6ebe1b8a8a3316cbf30bfc97a2788dcfa0ac32d151d8",
+        "png_sha256": "22b453f473b56e0643b3c7b70d0d69641a63c7ecadabc8289ef70d46ca48748d"
+      }
+    },
+    {
+      "uuid": "0c3fa3d0-c508-5688-8fee-e53c2814761b",
+      "title": "Hénon dot matrix 8 of 8",
+      "description": "259,900 Hénon iterates binned onto a 9-pixel dot matrix; dot size follows visit density.",
+      "figcaption": "Hénon dot matrix 8 of 8. H(x,y) = (y+1-ax², bx). A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map. (Peitgen, Jürgens, and Saupe 2004, 610).",
+      "fractal_hash256": "44f81ef1977d7001d9f71e4fd439dfe235e595416ec6edbcbe00626a1b87ade7",
+      "created_at": "2026-12-08T15:43:06.301Z",
+      "authorship": {
+        "name": "Ruvebal",
+        "email": "ruvebal@crea-comm.net"
+      },
+      "formulae": [
+        {
+          "uuid": "97bd92ca-120c-59e7-9cae-de7619b0130c",
+          "fractal_hash256": "90b341c8c2bd1faee358fccdebb7dc95358277f90c170ff3db083c7d13047f5d",
+          "title": "Hénon strange attractor",
+          "display": "H(x,y) = (y+1-ax², bx)",
+          "basic_explanation": "A point orbit under the repeated stretch-fold-reflect map H(x,y)=(y+1-ax², bx) converges onto a strange attractor with a self-similar, Cantor-set-like cross-section — the classic 1.4/0.3-parameter Hénon map.",
+          "citation": {
+            "inline": "(Peitgen, Jürgens, and Saupe 2004, 610)",
+            "chicago": "Peitgen, Heinz-Otto, Hartmut Jürgens, and Dietmar Saupe. 2004. Chaos and Fractals: New Frontiers of Science. New York: Springer."
+          },
+          "latex": "H(x,y) = (y+1-ax^2, bx)",
+          "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mrow><mi>H</mi><mo stretchy=\"false\">&#x00028;</mo><mi>x</mi><mo>&#x0002C;</mo><mi>y</mi><mo stretchy=\"false\">&#x00029;</mo><mo>&#x0003D;</mo><mo stretchy=\"false\">&#x00028;</mo><mi>y</mi><mo>&#x0002B;</mo><mn>1</mn><mo>&#x02212;</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>&#x0002C;</mo><mi>b</mi><mi>x</mi><mo stretchy=\"false\">&#x00029;</mo></mrow></math>"
+        }
+      ],
+      "delivery": {
+        "svg": "udit-cr-henon-dot-matrix-08-square-9-44f81ef1977d.svg",
+        "png": "udit-cr-henon-dot-matrix-08-square-9-44f81ef1977d.png",
+        "svg_sha256": "44f81ef1977d7001d9f71e4fd439dfe235e595416ec6edbcbe00626a1b87ade7",
+        "png_sha256": "46dbb09288924fd7d9b8498fcad0f2016ac3441b2b92c46aca071ad2f153b43a"
+      }
+    }
+  ]
+}

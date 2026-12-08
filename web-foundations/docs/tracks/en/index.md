@@ -27,7 +27,7 @@ Three four-hour studios connecting Rust/Wasm, Web Audio and GPU 3D through a sep
 
 Front-end fundamentals as the human-facing interaction layer: semantic structure, the DOM, state, accessibility, and API interaction — taught twice, once framework-free and once with React, so the durable concepts are visibly independent of the framework.
 
-[View track →]({{ '/tracks/en/fei/' | relative_url }}) · [Índice ES →]({{ '/tracks/fei/' | relative_url }}) · [How to pass it →]({{ '/tracks/en/fei/how-to-pass-this-track/' | relative_url }}) · [React sequence →]({{ '/lessons/en/react/' | relative_url }})
+[View track →]({{ '/tracks/en/fei/' | relative_url }}) · [Índice ES →]({{ '/tracks/fei/' | relative_url }}) · [How to pass it →]({{ '/tracks/en/fei/how-to-pass-this-track/' | relative_url }}) · [Concept review →]({{ '/tracks/en/fei/concepts-review/' | relative_url }}) · [React sequence →]({{ '/lessons/en/react/' | relative_url }})
 
 ---
 
@@ -39,7 +39,7 @@ Front-end fundamentals as the human-facing interaction layer: semantic structure
 
 Where Front-End I closes. Meta-framework architecture (Astro islands), PWA/offline, testing strategy and AI-assisted code review, performance engineering, and the frontier where "front-end = website" stops being true: 3D/WebGL interfaces, IoT/robotics control panels, and Python-backed services.
 
-[View track →]({{ '/tracks/en/feii/' | relative_url }}) · [Índice ES →]({{ '/tracks/feii/' | relative_url }}) · [How to pass it →]({{ '/tracks/en/feii/how-to-pass-this-track/' | relative_url }}) · [12-unit sequence →]({{ '/lessons/en/feii/' | relative_url }})
+[View track →]({{ '/tracks/en/feii/' | relative_url }}) · [Índice ES →]({{ '/tracks/feii/' | relative_url }}) · [How to pass it →]({{ '/tracks/en/feii/how-to-pass-this-track/' | relative_url }}) · [Concept review →]({{ '/tracks/en/feii/concepts-review/' | relative_url }}) · [12-unit sequence →]({{ '/lessons/en/feii/' | relative_url }})
 
 ---
 

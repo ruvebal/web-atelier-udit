@@ -34,6 +34,8 @@ hero_tagline: 'Critical coding for a better living.'
 
 **Empieza aquí para calificación, entregables, calendario y normas de recuperación:** [Cómo aprobar Front-End II]({{ '/tracks/feii/how-to-pass-this-track/' | relative_url }}).
 
+**Repasa los conceptos antes del examen:** [Presentación de repaso de conceptos]({{ '/tracks/feii/concepts-review/' | relative_url }}), once conceptos en tres pasos cada uno (concepto, código clave y pregunta crítica abierta), más la frontera entre FE I y FE II.
+
 > **Nota sobre idioma de las lecciones:** Este índice y la guía de aprobación están en español. Las **Unidades 1–4** están en `/lessons/es/feii/…`. El resto sigue la biblioteca canónica en inglés hasta que se publique traducción.
 
 ---

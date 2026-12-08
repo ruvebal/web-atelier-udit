@@ -1,0 +1,226 @@
+{
+  "status": "CONCEPTS_REVIEW_ART_RELEASED",
+  "deck": "feii",
+  "family": "lsystem-routes",
+  "release_id": "f2064f4c49bb98a9",
+  "created_at": "2026-12-08T15:43:05.301Z",
+  "formula_contract": {
+    "latex": "\\omega: A(1);\\quad p_1: A(s):* \\to F(s)[+A(s/R)][-A(s/R)]F(s)A(s/R)",
+    "fidelity_status": "EXACT",
+    "formula_uuid": "869968b7-f6e6-50ce-93f0-f251e9efb12f",
+    "evidence": {
+      "reused_from_release": "812eb1b06a6c1404",
+      "citation_contract": "formula-citation-lsystem.public.json"
+    }
+  },
+  "studio_stack": [
+    {
+      "kind": "agent+skill",
+      "name": "fractal-architect",
+      "version": "1.3.2",
+      "path": "/Users/ruvebal/src/.cursor/skills/fractal-architect/SKILL.md",
+      "sha256": "2d857ef621ad1f57e6dc88f1c21d21c958f85dfbdda15bc53c97a89db01d914b",
+      "git_commit": "3ee884c349263bf39b7f92f835ddd295c6a0debb"
+    },
+    {
+      "kind": "skill",
+      "name": "canvas-25d-content-hero",
+      "version": "1.0.0",
+      "path": "/Users/ruvebal/src/.cursor/skills/canvas-25d-content-hero/SKILL.md",
+      "sha256": "4039b9c4d33e4405c5565948a2eec2692256fa695972f35eadb14305017a361f",
+      "git_commit": "3ee884c349263bf39b7f92f835ddd295c6a0debb"
+    },
+    {
+      "kind": "renderer",
+      "name": "concepts-review-art",
+      "version": "1.1.0",
+      "path": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/web-foundations/scripts/fractal-architecture/generate-concepts-review-art.mjs",
+      "sha256": "61f6dae42ebab6c081e283e780031d99b792f204b819034d6f0f18e0b6649df4",
+      "git_commit": "777b35f1bb9b13d4ca6d9e4bd3a72a4ca9eea249"
+    }
+  ],
+  "palette": {
+    "source": "concepts-review-deck.css :root tokens (no invented hues)",
+    "roles": {
+      "background": "#0f172a",
+      "primary": "#3b82f6",
+      "accent": "#10b981",
+      "tertiary": "#94a3b8",
+      "muted": "#475569",
+      "border": "#334155",
+      "card": "#1e293b",
+      "foreground": "#f8fafc"
+    }
+  },
+  "original_release_dir": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9",
+  "delivery_dir": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/web-foundations/docs/assets/images/fractal-concepts-review",
+  "public_caption_manifest": "caption-manifests/f2064f4c49bb98a9.json",
+  "semantic_index": {
+    "provider": "ollama",
+    "status": "skipped",
+    "reason": "optional retrieval metadata; never validates a formula or caption"
+  },
+  "public_asset_policy": "No corpus or local-architecture metadata is embedded in SVG/PNG outputs or public manifests.",
+  "outputs": [
+    {
+      "file": "udit-cr-lsystem-routes-01-up-a-2a6ce32bdcc6.svg",
+      "png": "udit-cr-lsystem-routes-01-up-a-2a6ce32bdcc6.png",
+      "sha256": "2a6ce32bdcc62c86435b661a8930acd7ba53f17374bbda66989fdc772712d9c0",
+      "png_sha256": "2afb6ef3fb26d667d1844fce96583a061db97667298041e69a32814f255abfa2",
+      "uuid": "3b775f60-07e1-534e-8c44-0e2022f60968",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-01-up-a-2a6ce32bdcc6.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-01-up-a-2a6ce32bdcc6.png"
+      },
+      "params": {
+        "iterations": 7,
+        "R": 1.42,
+        "angleDeg": 27,
+        "base": 0.28,
+        "growth": "up",
+        "route": "CLCRCLC",
+        "mirrorX": false
+      }
+    },
+    {
+      "file": "udit-cr-lsystem-routes-02-down-a-89aef508a67b.svg",
+      "png": "udit-cr-lsystem-routes-02-down-a-89aef508a67b.png",
+      "sha256": "89aef508a67bb37e7abb81c6a4065f96501ae545f0ee34d5f2620d7b583d9625",
+      "png_sha256": "27d59ceb8a8d7062ba8c1e93f0ac953c11569da791268ebe60877a246941cac0",
+      "uuid": "73a25f10-a772-5572-9170-100bba78d743",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-02-down-a-89aef508a67b.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-02-down-a-89aef508a67b.png"
+      },
+      "params": {
+        "iterations": 7,
+        "R": 1.42,
+        "angleDeg": 27,
+        "base": 0.28,
+        "growth": "down",
+        "route": "RCLCRCL",
+        "mirrorX": false
+      }
+    },
+    {
+      "file": "udit-cr-lsystem-routes-03-up-b-a584057bbf6f.svg",
+      "png": "udit-cr-lsystem-routes-03-up-b-a584057bbf6f.png",
+      "sha256": "a584057bbf6f06eddf10e28f15838f163f883aa97299a7b720b2feaa3427fede",
+      "png_sha256": "b7a258d6365342f93834f31ef301e86fc443dc9e23b8fce64f01bb001564a16e",
+      "uuid": "9841b044-17c7-5044-90d2-54d0bbcb9470",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-03-up-b-a584057bbf6f.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-03-up-b-a584057bbf6f.png"
+      },
+      "params": {
+        "iterations": 7,
+        "R": 1.42,
+        "angleDeg": 27,
+        "base": 0.28,
+        "growth": "up",
+        "route": "LCRCLCR",
+        "mirrorX": false
+      }
+    },
+    {
+      "file": "udit-cr-lsystem-routes-04-down-b-253dc9a9d6a2.svg",
+      "png": "udit-cr-lsystem-routes-04-down-b-253dc9a9d6a2.png",
+      "sha256": "253dc9a9d6a28d6d5436128139f0d1dfc7cf92f815d0fbd381f9652243c50e52",
+      "png_sha256": "90a02118bbb14aed79e803cead289c83ff128e3524c6342b49c3e7ef4c5c95e9",
+      "uuid": "b5cbd315-1160-5d3e-a7f9-607fc0697895",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-04-down-b-253dc9a9d6a2.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-04-down-b-253dc9a9d6a2.png"
+      },
+      "params": {
+        "iterations": 7,
+        "R": 1.42,
+        "angleDeg": 27,
+        "base": 0.28,
+        "growth": "down",
+        "route": "CCLRCLC",
+        "mirrorX": true
+      }
+    },
+    {
+      "file": "udit-cr-lsystem-routes-05-up-c-b9e1512281b7.svg",
+      "png": "udit-cr-lsystem-routes-05-up-c-b9e1512281b7.png",
+      "sha256": "b9e1512281b74ec648a2ebef7ad1c51a99237182c0c3b295d7902b11109ec2e8",
+      "png_sha256": "f02fd05433f0dc5b3012c07e6fd25d4bb5326d7a2a851db7a2d70c82cfbc270e",
+      "uuid": "17613d8a-e099-5a5c-8df1-b06bcdc59197",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-05-up-c-b9e1512281b7.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-05-up-c-b9e1512281b7.png"
+      },
+      "params": {
+        "iterations": 7,
+        "R": 1.42,
+        "angleDeg": 27,
+        "base": 0.28,
+        "growth": "up",
+        "route": "RLCRLCR",
+        "mirrorX": false
+      }
+    },
+    {
+      "file": "udit-cr-lsystem-routes-06-down-c-61edf186b4bf.svg",
+      "png": "udit-cr-lsystem-routes-06-down-c-61edf186b4bf.png",
+      "sha256": "61edf186b4bfbad6fc52a680656c64ec791299c6758d973a23b2e046eaac9298",
+      "png_sha256": "9dc38d8af3ee8a1a4a3fd8e525a225898e997bd3e11013fcc5f4154c238929b3",
+      "uuid": "825b54df-9065-56a8-8b47-76fa9ea9b4fe",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-06-down-c-61edf186b4bf.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-06-down-c-61edf186b4bf.png"
+      },
+      "params": {
+        "iterations": 7,
+        "R": 1.42,
+        "angleDeg": 27,
+        "base": 0.28,
+        "growth": "down",
+        "route": "LRLCRCL",
+        "mirrorX": true
+      }
+    },
+    {
+      "file": "udit-cr-lsystem-routes-07-up-d-0d0d19c2a5d8.svg",
+      "png": "udit-cr-lsystem-routes-07-up-d-0d0d19c2a5d8.png",
+      "sha256": "0d0d19c2a5d8e9014d5c1d5f229f63297c580201d03bcb3a86aa1e0a18d92786",
+      "png_sha256": "fe7ec2ce9aead260ba028308ff8c44a94405ec21ffc6c64a12651ec071d1403b",
+      "uuid": "583a4cb7-2488-5d31-be91-0b263773efad",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-07-up-d-0d0d19c2a5d8.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-07-up-d-0d0d19c2a5d8.png"
+      },
+      "params": {
+        "iterations": 7,
+        "R": 1.42,
+        "angleDeg": 27,
+        "base": 0.28,
+        "growth": "up",
+        "route": "CLRCLRC",
+        "mirrorX": false
+      }
+    },
+    {
+      "file": "udit-cr-lsystem-routes-08-down-d-4746ff228da1.svg",
+      "png": "udit-cr-lsystem-routes-08-down-d-4746ff228da1.png",
+      "sha256": "4746ff228da1481ae04cf9d8f66bab7397ec177cae0845b88d141dd9644a7446",
+      "png_sha256": "7f6aee1d16c4d503cc1ae6aa962a997c3b2e99f0cc209b8b4ca55a2d0cb6c54b",
+      "uuid": "f8601367-665f-552c-838e-7f9490492ba3",
+      "original_paths": {
+        "svg": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-08-down-d-4746ff228da1.svg",
+        "png": "/Users/ruvebal/projects/ruvebal/scholar/udit/web-atelier-udit/frontend-pedagogy/fractal-architecture/originals/concepts-review-fractal/release-f2064f4c49bb98a9/udit-cr-lsystem-routes-08-down-d-4746ff228da1.png"
+      },
+      "params": {
+        "iterations": 7,
+        "R": 1.42,
+        "angleDeg": 27,
+        "base": 0.28,
+        "growth": "down",
+        "route": "CRCLCRL",
+        "mirrorX": true
+      }
+    }
+  ]
+}
