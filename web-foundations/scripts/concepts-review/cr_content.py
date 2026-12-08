@@ -24,16 +24,23 @@ FRONTMATTER = "---\n# Frontmatter present so Jekyll/Liquid resolves relative_url
 
 CHROME = {
     "en": {"concept": "Concept", "code": "Key code", "query": "Critical query", "excerpt": "Excerpt",
-           "template": "Template", "source": "Taught in", "q": ("“", "”")},
+           "template": "Template", "source": "Taught in", "thread": "Board thread", "q": ("“", "”")},
     "es": {"concept": "Concepto", "code": "Código clave", "query": "Pregunta crítica", "excerpt": "Extracto",
-           "template": "Plantilla", "source": "Se enseña en", "q": ("«", "»")},
+           "template": "Plantilla", "source": "Se enseña en", "thread": "Hilo en la pizarra", "q": ("«", "»")},
 }
 
 TRANSLATABLE = {
     "deck_title", "kicker", "subtitle", "lede", "h2", "intro", "concept", "code", "query", "outro",
     "movement", "concept_title", "concept_body", "code_title", "label", "code_after", "scenario",
     "question", "source_text", "green", "yellow", "red", "note", "finale", "link_text", "outro_h2",
+    "thread",
 }
+
+
+def board(body: str, *points: str) -> str:
+    """Board cue: one narrative paragraph + must-not-miss bullets (no audience address)."""
+    items = "".join(f"<li>{point}</li>" for point in points)
+    return f"<p>{body}</p><ul class=\"cr-thread__points\">{items}</ul>"
 
 LIGHTS = {
     "green": "<strong>Green light</strong>: definitions you either know or don’t.",
@@ -57,7 +64,7 @@ FEI = {
     "title": {"kicker": "Concept review", "h1": "Front-End I", "subtitle": "Mondrian / Neoplastix and the durable core",
               "lede": "<strong>Critical coding</strong>: understand the stack, not the tricks.",
               "byline": "Rubén Vega Balbás, PhD · UDIT 2026-27"},
-    "howto": {"h2": "How to use this deck", "intro": "Every concept arrives as a trio:", **HOWTO_TRIAD,
+    "howto": {"h2": "How to use this deck", "intro": "Every concept arrives as a trio. On each slide, the <strong>Board thread</strong> keeps the spoken arc and the points that must not be skipped:", **HOWTO_TRIAD,
               "outro": "<p>Exams punish <em>testwiseness</em> (longest option, always/never, answer leaks). Study the material, not the shape of the items.</p>"},
     "flow": [
         {"epigraph": {"movement": "Before the stack", "quote": ["wis-033", "wis-034"]}},
@@ -206,7 +213,7 @@ FEII = {
     "title": {"kicker": "Concept review", "h1": "Front-End II", "subtitle": "Systems of interfaces",
               "lede": "<strong>Critical coding</strong>: decide, measure, defend.",
               "byline": "Rubén Vega Balbás, PhD · UDIT 2026-27"},
-    "howto": {"h2": "How to use this deck", "intro": "Every concept arrives as a trio, and each trio ends with a yellow- or red-light query:", **HOWTO_TRIAD,
+    "howto": {"h2": "How to use this deck", "intro": "Every concept arrives as a trio, and each trio ends with a yellow- or red-light query. The <strong>Board thread</strong> on each slide keeps the spoken arc and the points that must not be skipped:", **HOWTO_TRIAD,
               "outro_h2": "Before you start",
               "outro": "<p>This deck assumes the FE I component model (props, state, hooks); it does not re-teach it.</p><p>Exams are built so that test-wise guessing fails: equalized option lengths, no always/never tells, no item that leaks another, local course anchors.</p>"},
     "flow": [
@@ -312,7 +319,181 @@ FEII = {
               "link_href": {"en": "/tracks/en/feii/how-to-pass-this-track/", "es": "/tracks/feii/how-to-pass-this-track/"}},
 }
 
-DECKS = {"fei": FEI, "feii": FEII}
+# Board threads (merged onto trios by num). Keep the spoken arc short; bullets are the non-negotiables.
+THREADS = {
+    "fei": {
+        1: board(
+            "Start from where the work is allowed to run: Pages can only serve what was already computed; the browser may vary a plan; LAN Python is for teaching analysis, never for the public deploy.",
+            "Ask “Python now, or an already-emitted model?” before any new endpoint.",
+            "D-23: no FastAPI from the Pages deploy.",
+            "Trace one format-chip click through fetch → plan → paint.",
+        ),
+        2: board(
+            "Name the owners out loud: Astro owns routes and the zero-JS shell; Svelte is an island on named routes only; <code>packages/matrix</code> stays vanilla ESM so FE I literacy still reads it.",
+            "D-21: island boundary — matrix must not import Svelte.",
+            "A second island on a gallery route is often cleaner than leaking framework into matrix.",
+            "Competence check: can a student open matrix without a Svelte mental model?",
+        ),
+        3: board(
+            "Keep three nouns distinct on the board: Work (immutable measured source), CompositionState (visitor frame/format), Recipe (tiny shareable query).",
+            "Never put SVG or full <code>work.json</code> in the URL.",
+            "D-27: live URL sync stays ~150 B class.",
+            "If a QR “share” blows up, the first suspect is over-encoding.",
+        ),
+        4: board(
+            "Liquid-fill maps fractions across the whole frame after a chip or corner drag — it is not letterboxing the original aspect, and it is not Phase-2 refit.",
+            "D-30: full-frame fractions after interaction.",
+            "Empty bands after <code>1:1</code> usually mean letterbox, not liquid-fill.",
+            "Read the plan numbers before blaming paint.",
+        ),
+        5: board(
+            "MVP interaction is only the outer frame corners. Internal Mondrian lines are geometry, not Figma handles.",
+            "D-24: corner handles only.",
+            "“Drag the black lines” is Phase 2 or another product — say which in the PR.",
+            "Pointer capture belongs on the frame, not on every divider.",
+        ),
+        6: board(
+            "One <code>deriveRenderPlan</code> must feed both SVG (canonical live/export) and CSS Grid (pedagogy/gallery). The numbers agree or CI fails.",
+            "D-22: dual serialization / JS ≡ Python gate.",
+            "Hand PNGs that drift from the plan fail the gate — who owns the review seat?",
+            "Do not treat Grid as the live editor surface.",
+        ),
+        7: board(
+            "Honesty starts at schema: planes and lines are separate; the public artefact is a measured SVG study, not a photo of the museum work.",
+            "D-05 / D-32: schema authority + rights/uncertainty.",
+            "Diagonals “because cool” without schema changes → reject or amend with evidence.",
+            "Four validators agreeing is the habit, not a slogan.",
+        ),
+        8: board(
+            "Hue armature rotates only chromatic planes via relative color and <code>--theta</code>; neutrals stay fixed. Invert filters are not a variation.",
+            "D-07: chromatic rotate; black/white/gray fixed.",
+            "Whole-composition invert breaks pedagogy and rights narrative.",
+            "Show the CSS custom property on the board before the demo.",
+        ),
+        9: board(
+            "GSAP ScrollTrigger lives on <code>/about/</code> storytelling only — keep it off the editor and kiosk paths for touch, bundle, and idle reasons.",
+            "D-29: About-only parallax.",
+            "Reusing About motion on <code>/create/</code> is a product risk, not a taste call.",
+            "Name bundle and kiosk idle explicitly when rejecting the reuse PR.",
+        ),
+        10: board(
+            "Return to the durable CSS core under every Mondrian decision: one-axis Flex vs two-axis Grid, cascade for custom properties, visible focus, rem, ethics from Module 1.",
+            "Focus rings are ethics, not decoration — no <code>!important</code> “cleanup” that kills them.",
+            "Event delegation is the DOM pattern they must still explain without a framework.",
+            "Tie accessibility back to the course claim, not a late checklist.",
+        ),
+        11: board(
+            "Async UI is three honest states: loading, success, error. <code>fetch</code> does not throw on HTTP 404 — status transitions do.",
+            "Always model the failure path in the UI before celebrating the happy path.",
+            "Modules (<code>import</code>/<code>export</code>) are FE I literacy; bundlers are optional tooling.",
+            "A stuck spinner after 404 is almost always a status bug.",
+        ),
+        12: board(
+            "Cohort process is part of the craft: seats, CODEOWNERS, ACCEPT/REJECT with reasons, and an oral defence of one bound or one number — not demo polish.",
+            "D-19: human remains responsible for AI decisions.",
+            "If they cannot explain liquid-fill area equality, send them to the plan math, not the script.",
+            "Cross-lane review on schema/matrix is the non-negotiable habit.",
+        ),
+    },
+    "feii": {
+        1: board(
+            "Static HTML is the ocean; islands hydrate only where interaction earns its JS cost. Directives are budget decisions, not fashion labels.",
+            "Name each directive and what it costs on first paint.",
+            "Below-the-fold <code>client:load</code> is the classic LCP/TBT trap.",
+            "Prefer <code>client:visible</code> / <code>client:idle</code> before deleting features.",
+        ),
+        2: board(
+            "SSG vs SSR is a product question: same-for-everyone cacheable HTML at build time, versus per-request HTML when identity or freshness is load-bearing.",
+            "Hybrid is deliberate, not “SSR because modern.”",
+            "Logged-in live sensor first paint → SSR (or justify the failure modes of SSG + client fetch).",
+            "Write the checklist on the board before the case study.",
+        ),
+        3: board(
+            "Multi-framework islands prove the component model transfers — and they multiply runtimes. Each extra framework needs a reason, not a collection.",
+            "Teaching win: same props/state story across React and Svelte islands.",
+            "Debt: two runtimes for one widget with no pedagogical payoff.",
+            "Reject “we already had the Vue package” without a boundary story.",
+        ),
+        4: board(
+            "PWA resilience is a strategy map per route class: shell/assets vs fresh API JSON vs stale-while-revalidate content — not blanket offline magic.",
+            "cache-first on live sensors lies to the operator.",
+            "Manifest + SW without a strategy table is incomplete.",
+            "Walk one request through the chosen strategy aloud.",
+        ),
+        5: board(
+            "Tests earn their cost by buying down a named risk. Snapshots of class names rarely do; role-based interaction and failure paths often do.",
+            "Ask “what risk does this test buy down?” on every PR.",
+            "Trophy/Pyramid literacy continues from FE I — add cost/benefit, don’t contradict it.",
+            "Zero assertions on save failure is a review fail even with many snapshots.",
+        ),
+        6: board(
+            "AI suggests; the human ACCEPT/REJECTs with evidence: prompt, suggestion, decision, verification. Cognitive offloading without a defence is a shallow grade.",
+            "Falsify unknown APIs and invented “docs” citations in under two minutes.",
+            "Decision logs are graded artefacts, not diary fluff.",
+            "Consistency is not a reason to hydrate everything.",
+        ),
+        7: board(
+            "Performance budgets are a design constraint from Unit 7 onward: Core Web Vitals and CI gates shape behaviour; end-of-term audits invite last-minute theatre.",
+            "Mandatory CI gate changes what students ship week to week.",
+            "Less JS work → less energy — keep the ethics line audible.",
+            "Contrast budget-from-day-one vs audit-at-the-end on the board.",
+        ),
+        8: board(
+            "R3F is the same component model moved onto a scene graph: props, state, hooks still explain the click. Imperative Three.js escapes need a measured reason.",
+            "Transfer skill > premature escape hatch.",
+            "Album-cover brief: interface layer moves, thinking stays.",
+            "“R3F is slow” is not evidence — measure, then justify.",
+        ),
+        9: board(
+            "KTX2 literacy: file size is not GPU memory at runtime. ETC1S vs UASTC is a reasoned choice tied to the cover shader and brief.",
+            "Smallest download can still OOM a mid-tier phone.",
+            "Document why this cover uses which packing.",
+            "Kill the misconception “compress harder = always better.”",
+        ),
+        10: board(
+            "WebSockets are stateful and bidirectional; REST/GraphQL are largely request/response. The teaching stream is an honest placeholder until BE II synergy lands.",
+            "Polling every 50 ms is not realtime architecture — compare battery, sockets, failure UX.",
+            "Keep the React state update path visible: message → <code>setLatest</code>.",
+            "Say out loud that the endpoint is a lab contract, not production magic.",
+        ),
+        11: board(
+            "Capstone evidence is the defence: decisions, iterations, AI declarations, and narrating your own diff. Polish without explanation fails the construct.",
+            "If they cannot defend network-first vs cache-first choices, they are not ready.",
+            "Rehearse one real commit: intent → rejected alternative → proof.",
+            "Live modification under question is expected.",
+        ),
+        12: board(
+            "Draw the boundary once: FE I asks whether you can build and ship; FE II asks whether it should be this way and whether you can prove it. Do not re-teach hooks in the FE II exam — apply them inside new surfaces.",
+            "Exam items live in islands, PWA, 3D, streams — not React 101.",
+            "Keep the one-sentence premise on the board for the whole session.",
+            "Point back to Unit 1 kickoff when students drift into FE I retreads.",
+        ),
+    },
+}
+
+
+THREADS_ES = json.loads(
+    (Path(__file__).with_name("cr_threads_es.json")).read_text(encoding="utf-8")
+)
+
+
+def attach_threads(deck: dict, key: str, lang: str = "en") -> dict:
+    source = THREADS[key] if lang == "en" else {
+        int(num): html for num, html in THREADS_ES[key].items()
+    }
+    for item in deck["flow"]:
+        trio = item.get("trio")
+        if not trio:
+            continue
+        thread = source.get(trio["num"])
+        if thread:
+            trio["thread"] = thread
+    if lang == "es" and key in THREADS_ES.get("howto", {}):
+        deck["howto"]["intro"] = THREADS_ES["howto"][key]
+    return deck
+
+
+DECKS = {"fei": attach_threads(FEI, "fei"), "feii": attach_threads(FEII, "feii")}
 
 
 def liquid_url(path: str) -> str:
@@ -325,6 +506,17 @@ def kicker(lang, num, role, topic=None):
         parts.append(f'<span class="cr-kicker__topic">{topic}</span>')
     parts.append('<span class="cr-steps" aria-hidden="true"><i></i><i></i><i></i></span>')
     return f'<p class="cr-kicker">{"".join(parts)}</p>'
+
+
+def thread_block(lang, trio):
+    thread = trio.get("thread")
+    if not thread:
+        return ""
+    label = CHROME[lang]["thread"]
+    return (
+        f'<aside class="cr-thread" aria-label="{html.escape(label)}">'
+        f'<p class="cr-thread__label">{label}</p>{thread}</aside>'
+    )
 
 
 def _resolve_lesson(lang, href, text_en, text_es=None):
@@ -408,15 +600,16 @@ def build_slides(deck, lang):
             continue
         trio = item["trio"]
         refs = source_block(lang, trio)
+        thread = thread_block(lang, trio)
         slides.append(f'<div class="cr cr--concept">{kicker(lang, trio["num"], "concept")}<h2>{trio["concept_title"]}</h2>'
-                      f'{trio["concept_body"]}{refs}</div>')
+                      f'{trio["concept_body"]}{thread}{refs}</div>')
         if trio.get("blocks"):
             slides.append(f'<div class="cr cr--code">{kicker(lang, trio["num"], "code", trio["concept_title"])}<h2>{trio["code_title"]}</h2>'
-                          f'{code_blocks(lang, trio["blocks"])}{trio.get("code_after", "")}{refs}</div>')
+                          f'{code_blocks(lang, trio["blocks"])}{trio.get("code_after", "")}{thread}{refs}</div>')
         if trio.get("question"):
             scenario = f'<p class="cr-scenario">{trio["scenario"]}</p>' if trio.get("scenario") else ""
             slides.append(f'<div class="cr cr--query">{kicker(lang, trio["num"], "query", trio["concept_title"])}{scenario}'
-                          f'<h2 class="cr-query">{trio["question"]}</h2>{refs}</div>')
+                          f'<h2 class="cr-query">{trio["question"]}</h2>{thread}{refs}</div>')
     slides.append(
         f'<div class="cr cr-close"><h2>{c["h2"]}</h2><ul class="cr-lights">'
         f'<li class="cr-light cr-light--green">{c["green"]}</li><li class="cr-light cr-light--yellow">{c["yellow"]}</li>'
@@ -475,5 +668,7 @@ if __name__ == "__main__":
             DECKS[deck] = copy.deepcopy(DECKS[deck])
             for path, value in translated[deck].items():
                 assign(DECKS[deck], path, value)
+            # Board-thread twins are source-authored ES (Ollama may be busy); re-apply after field merge.
+            attach_threads(DECKS[deck], deck, lang="es")
     for deck in DECKS:
         write_deck(deck, lang)

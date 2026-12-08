@@ -12,14 +12,21 @@
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;');
 
-  const renderCaption = (figure, release) => `
+  const renderCaption = (figure, release) => {
+    const lang = body.dataset.lang || 'en';
+    const moreLabel = lang === 'es' ? 'Detalle' : 'Details';
+    return `
     <span class="pass-track-art__title">${escapeHtml(figure.title)}</span>
     <span class="pass-track-art__formula">${escapeHtml(figure.formulae[0].display)}</span>
-    <span class="pass-track-art__description">${escapeHtml(figure.formulae[0].basic_explanation)}</span>
-    <span class="pass-track-art__source">${escapeHtml(figure.formulae[0].citation.inline)} ${escapeHtml(release.caption.source)}</span>
-    <span class="pass-track-art__credit">${escapeHtml(figure.authorship.name)} · ${escapeHtml(figure.created_at.slice(0, 10))} · #${escapeHtml(figure.fractal_hash256)}</span>
+    <span class="pass-track-art__credit">${escapeHtml(figure.authorship.name)} · ${escapeHtml(figure.created_at.slice(0, 10))}</span>
     <span class="pass-track-art__forge">${escapeHtml(release.caption.credit)}</span>
-  `;
+    <details class="pass-track-art__more">
+      <summary class="pass-track-art__more-summary">${escapeHtml(moreLabel)}</summary>
+      <span class="pass-track-art__description">${escapeHtml(figure.formulae[0].basic_explanation)}</span>
+      <span class="pass-track-art__source">${escapeHtml(figure.formulae[0].citation.inline)} ${escapeHtml(release.caption.source)}</span>
+      <span class="pass-track-art__hash">#${escapeHtml(figure.fractal_hash256)}</span>
+    </details>`;
+  };
 
   const renderLangSwitchHtml = () => {
     const enUrl = body.dataset.langSwitchEn;

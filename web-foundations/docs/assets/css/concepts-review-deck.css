@@ -347,6 +347,49 @@ body.cr-deck--feii .cr-steps i {
 	line-height: 1.45;
 }
 
+/* Board thread: spoken arc + non-negotiable bullets while presenting. */
+.cr-deck .reveal .cr-thread {
+	margin: 0.85rem 0 0;
+	padding: 0.55rem 0.7rem;
+	border-left: 3px solid rgb(var(--cr-concept));
+	background: rgb(var(--card) / 0.72);
+	border-radius: 0 0.35rem 0.35rem 0;
+}
+
+.cr-deck .reveal .cr-thread__label {
+	margin: 0 0 0.35rem;
+	color: rgb(var(--cr-concept));
+	font-size: 0.58em;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.cr-deck .reveal .cr-thread p {
+	margin: 0 0 0.45rem;
+	color: rgb(var(--cr-secondary));
+	font-size: 0.72em;
+	line-height: 1.4;
+}
+
+.cr-deck .reveal .cr-thread__points {
+	margin: 0;
+	padding-left: 1.05em;
+	color: rgb(var(--foreground) / 0.92);
+	font-size: 0.68em;
+	line-height: 1.4;
+}
+
+.cr-deck .reveal .cr-thread__points li + li {
+	margin-top: 0.22em;
+}
+
+.cr-deck .reveal .cr--code .cr-thread,
+.cr-deck .reveal .cr--query .cr-thread {
+	/* Keep code/query slides readable: slightly tighter cue under the main ask. */
+	margin-top: 0.7rem;
+}
+
 .cr-deck .reveal .cr-refs li + li {
 	margin-top: 0.25em;
 }
