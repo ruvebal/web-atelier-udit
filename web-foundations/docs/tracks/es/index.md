@@ -12,13 +12,25 @@ Bienvenido a los cursos de WEB ATELIER. Aquí encontrarás rutas de aprendizaje 
 
 ## 📚 Cursos Disponibles
 
+### Presentaciones de repaso (examen)
+
+Ábrelas antes de un parcial o final: concepto → código clave → pregunta crítica.
+
+| Asignatura | Repaso de conceptos | Cómo aprobar |
+| --- | --- | --- |
+| **Front-End I** | [Repaso de conceptos →]({{ '/tracks/fei/concepts-review/' | relative_url }}) | [Cómo aprobar →]({{ '/tracks/fei/how-to-pass-this-track/' | relative_url }}) |
+| **Front-End II** | [Repaso de conceptos →]({{ '/tracks/feii/concepts-review/' | relative_url }}) | [Cómo aprobar →]({{ '/tracks/feii/how-to-pass-this-track/' | relative_url }}) |
+
 ### Desarrollo Web: Front-End I
 
 **Duración:** anual, 6 ECTS (150 h · 30 h laboratorio)
 **Público:** Grado en Desarrollo Full-Stack y Grado en Ciencia de Datos e IA
 **Objetivo:** Construir la base durable del front-end: HTML, CSS, JavaScript, React, accesibilidad, rendimiento y proyecto publicado
 
-[Ver track →]({{ '/tracks/fei/' | relative_url }}) · [Cómo aprobar →]({{ '/tracks/fei/how-to-pass-this-track/' | relative_url }}) · [Repaso de conceptos →]({{ '/tracks/fei/concepts-review/' | relative_url }}) · [EN →]({{ '/tracks/en/fei/' | relative_url }})
+- [Ver track →]({{ '/tracks/fei/' | relative_url }})
+- [**Repaso de conceptos** →]({{ '/tracks/fei/concepts-review/' | relative_url }})
+- [Cómo aprobar →]({{ '/tracks/fei/how-to-pass-this-track/' | relative_url }})
+- [EN →]({{ '/tracks/en/fei/' | relative_url }})
 
 ---
 
@@ -28,7 +40,10 @@ Bienvenido a los cursos de WEB ATELIER. Aquí encontrarás rutas de aprendizaje 
 **Público:** Grado en Desarrollo Full-Stack y Grado en Ciencia de Datos e IA
 **Objetivo:** Pasar de interfaces a sistemas de interfaces: Astro, PWA, testing, performance, R3F, shaders e IoT/Python
 
-[Ver track →]({{ '/tracks/feii/' | relative_url }}) · [Cómo aprobar →]({{ '/tracks/feii/how-to-pass-this-track/' | relative_url }}) · [Repaso de conceptos →]({{ '/tracks/feii/concepts-review/' | relative_url }}) · [EN →]({{ '/tracks/en/feii/' | relative_url }})
+- [Ver track →]({{ '/tracks/feii/' | relative_url }})
+- [**Repaso de conceptos** →]({{ '/tracks/feii/concepts-review/' | relative_url }})
+- [Cómo aprobar →]({{ '/tracks/feii/how-to-pass-this-track/' | relative_url }})
+- [EN →]({{ '/tracks/en/feii/' | relative_url }})
 
 ---
 

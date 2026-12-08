@@ -221,6 +221,8 @@ AI assistance is integrated following the **[AI Practical Guide]({{ '/methodolog
 
 ## 🔗 Related Resources
 
+- **[Concept review deck]({{ '/tracks/en/fei/concepts-review/' | relative_url }})** — twelve concepts: concept → key code → critical query (exam prep)
+- **[How to Pass Front-End I]({{ '/tracks/en/fei/how-to-pass-this-track/' | relative_url }})** — grading, deliverables, calendar, resubmission
 - **[AI Declaration & Oral Defence Rubric]({{ '/evaluation/shared/ai-declaration-oral-defence-rubric/' | relative_url }})** — Shared rubric for AI use declarations and oral defences
 - **[React Teaching Sequence]({{ '/lessons/en/react/' | relative_url }})** — Detailed semester 2 curriculum with dependency graph
 - **[Astro Teaching Sequence]({{ '/lessons/en/astro/' | relative_url }})** — FE II continuation: islands, SSR, Astro Docs MCP (preview for annual-track students)

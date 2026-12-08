@@ -211,6 +211,8 @@ La asistencia IA sigue la **[Guía práctica de IA]({{ '/methodology/es/ai-pract
 
 ## 🔗 Recursos relacionados
 
+- **[Presentación de repaso de conceptos]({{ '/tracks/feii/concepts-review/' | relative_url }})** — once conceptos + frontera FE I→FE II: concepto → código clave → pregunta crítica (prep. examen)
+- **[Cómo aprobar Front-End II]({{ '/tracks/feii/how-to-pass-this-track/' | relative_url }})** — calificación, entregables, calendario, recuperación
 - **[Declaración IA y rúbrica de defensa oral]({{ '/evaluation/shared/ai-declaration-oral-defence-rubric/' | relative_url }})** — Rúbrica compartida para declaraciones de uso de IA y defensas orales
 - **[Track Front-End I]({{ '/tracks/fei/' | relative_url }})** — curso prerrequisito; FE II abre donde FE I cierra
 - **[Guía práctica de IA]({{ '/methodology/es/ai-practical-guide/' | relative_url }})** — Cuándo planificar, cómo declarar, qué debes defender

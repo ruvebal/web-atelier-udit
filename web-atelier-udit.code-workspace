@@ -69,7 +69,21 @@
 			"path": "../../../../../src/profield",
 		},
 		{
+			"name": "mondrian-project",
 			"path": "../courses-repos/mondrian-project",
+		},
+		{
+			"name": "dev_tech_crea",
+			"path": "../../dev_tech_crea",
+		},
+		{
+			"path": "../courses-repos/feii-album-covers",
+		},
+		{
+			"path": "../../../../../src/vibrasolids",
+		},
+		{
+			"path": "../rust-wasm-music-visualizer",
 		},
 	],
 	"settings": {

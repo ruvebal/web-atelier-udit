@@ -29,6 +29,8 @@ status: draft
 
 Esta secuencia didáctica guía al alumnado desde los fundamentos filosóficos hasta el dominio de React, preparándoles para un desarrollo autónomo y crítico en la era de la programación asistida por IA.
 
+**Casa del curso:** [Track Front-End I]({{ '/tracks/fei/' | relative_url }}) · **Prep. examen:** [Repaso de conceptos]({{ '/tracks/fei/concepts-review/' | relative_url }}) · [Cómo aprobar]({{ '/tracks/fei/how-to-pass-this-track/' | relative_url }})
+
 ### El arco de aprendizaje
 
 ```

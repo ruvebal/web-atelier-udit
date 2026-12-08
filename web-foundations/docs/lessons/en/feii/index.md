@@ -35,7 +35,7 @@ status: complete
 
 The **canonical lesson sequence** for UDIT's _Desarrollo Web: Front-End II_ — 12 units, one semester, 6 ECTS (150 h total). The formal allocation is **10 h lección magistral + 30 h Prácticas de Laboratorio + 14 h Resolución de Ejercicios + 94 h autonomous study + 2 h assessment**. Taught to both the **Full-Stack** and **Data Science & AI** degrees.
 
-This page is the lesson index. For the course framing — objectives, deliverables, evaluation weights, methodology — see the **[Front-End II track]({{ '/tracks/en/feii/' | relative_url }})**; for how you are graded, see **[How to Pass This Track]({{ '/tracks/en/feii/how-to-pass-this-track/' | relative_url }})**.
+This page is the lesson index. For the course framing — objectives, deliverables, evaluation weights, methodology — see the **[Front-End II track]({{ '/tracks/en/feii/' | relative_url }})**; for how you are graded, see **[How to Pass This Track]({{ '/tracks/en/feii/how-to-pass-this-track/' | relative_url }})**; before an exam, open the **[Concept review deck]({{ '/tracks/en/feii/concepts-review/' | relative_url }})**.
 
 ### The one-sentence premise
 
@@ -154,6 +154,8 @@ Behind those institutional weights sits the Atelier rubric — **Technical 40 % 
 
 ## 🔗 Related
 
+- **[Concept review deck]({{ '/tracks/en/feii/concepts-review/' | relative_url }})** — exam prep: concept → key code → critical query
+- **[How to Pass This Track]({{ '/tracks/en/feii/how-to-pass-this-track/' | relative_url }})** — grading, deliverables, calendar
 - **[Front-End II track]({{ '/tracks/en/feii/' | relative_url }})** — course framing, objectives, methodology
 - **[Front-End I track]({{ '/tracks/en/fei/' | relative_url }})** — the prerequisite year
 - **[React Teaching Sequence]({{ '/lessons/en/react/' | relative_url }})** — FE I semester 2, the foundation this builds on

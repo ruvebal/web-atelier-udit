@@ -222,6 +222,8 @@ La asistencia IA sigue la **[Guía práctica de IA]({{ '/methodology/es/ai-pract
 
 ## 🔗 Recursos relacionados
 
+- **[Presentación de repaso de conceptos]({{ '/tracks/fei/concepts-review/' | relative_url }})** — doce conceptos: concepto → código clave → pregunta crítica (prep. examen)
+- **[Cómo aprobar Front-End I]({{ '/tracks/fei/how-to-pass-this-track/' | relative_url }})** — calificación, entregables, calendario, recuperación
 - **[Declaración IA y rúbrica de defensa oral]({{ '/evaluation/shared/ai-declaration-oral-defence-rubric/' | relative_url }})** — Rúbrica compartida para declaraciones de uso de IA y defensas orales
 - **[Secuencia docente React]({{ '/lessons/es/react/' | relative_url }})** — Currículo detallado del semestre 2 con grafo de dependencias
 - **[Secuencia docente Astro]({{ '/lessons/en/astro/' | relative_url }})** — Continuación FE II: islands, SSR, Astro Docs MCP (avance para estudiantes del track anual)

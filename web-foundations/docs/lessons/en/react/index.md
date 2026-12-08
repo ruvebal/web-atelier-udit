@@ -29,6 +29,8 @@ status: draft
 
 This teaching sequence guides students from philosophical foundations through React mastery, preparing them for autonomous, critical development in the age of AI-assisted programming.
 
+**Course home:** [Front-End I track]({{ '/tracks/en/fei/' | relative_url }}) · **Exam prep:** [Concept review deck]({{ '/tracks/en/fei/concepts-review/' | relative_url }}) · [How to pass]({{ '/tracks/en/fei/how-to-pass-this-track/' | relative_url }})
+
 ### The Learning Arc
 
 ```
