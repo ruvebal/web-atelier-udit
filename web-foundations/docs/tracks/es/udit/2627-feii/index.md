@@ -36,6 +36,8 @@ hero_tagline: 'Critical coding for a better living.'
 
 **Repasa los conceptos antes del examen:** [Presentación de repaso de conceptos]({{ '/tracks/feii/concepts-review/' | relative_url }}), once conceptos en tres pasos cada uno (concepto, código clave y pregunta crítica abierta), más la frontera entre FE I y FE II.
 
+**Entrena con el examen de práctica (web):** [Examen de entrenamiento — Front-End II]({{ '/exam/feii-training/' | relative_url }}) — modo estudio con feedback inmediato, enlaces a lecciones, deck, portadas y visualizador. El examen calificado no se publica en línea.
+
 > **Nota sobre idioma de las lecciones:** Este índice y la guía de aprobación están en español. Las **Unidades 1–4** están en `/lessons/es/feii/…`. El resto sigue la biblioteca canónica en inglés hasta que se publique traducción.
 
 ---
@@ -212,6 +214,7 @@ La asistencia IA sigue la **[Guía práctica de IA]({{ '/methodology/es/ai-pract
 ## 🔗 Recursos relacionados
 
 - **[Presentación de repaso de conceptos]({{ '/tracks/feii/concepts-review/' | relative_url }})** — once conceptos + frontera FE I→FE II: concepto → código clave → pregunta crítica (prep. examen)
+- **[Examen de entrenamiento (web)]({{ '/exam/feii-training/' | relative_url }})** — práctica interactiva; el examen calificado se entrega por separado
 - **[Cómo aprobar Front-End II]({{ '/tracks/feii/how-to-pass-this-track/' | relative_url }})** — calificación, entregables, calendario, recuperación
 - **[Declaración IA y rúbrica de defensa oral]({{ '/evaluation/shared/ai-declaration-oral-defence-rubric/' | relative_url }})** — Rúbrica compartida para declaraciones de uso de IA y defensas orales
 - **[Track Front-End I]({{ '/tracks/fei/' | relative_url }})** — curso prerrequisito; FE II abre donde FE I cierra

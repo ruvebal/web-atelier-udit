@@ -1,0 +1,19 @@
+---
+description: How to maintain interactive training-exam routes on the web-atelier site
+globs:
+  - 'docs/_data/exams/**'
+  - 'docs/exam/**'
+  - 'docs/assets/{css,js}/exam*'
+  - 'scripts/build-exam-json.js'
+alwaysApply: false
+---
+
+# Interactive Exam — Authoring Rules (web-atelier)
+
+1. **Source of truth:** `private/exams/*-training.yml` only. Never edit JSON by hand.
+2. **Public/private split:** Only `*-training.yml` is published to `docs/_data/exams/`. Real banks (`*-real.yml`) never reach `docs/_data/`.
+3. **No anti-AI in the web exam.** Study tool only. `scripts/build-exam-json.js` strips `grader_info`, honeypot ids, ASSISTANT-INSTRUCTION traps, and related private fields.
+4. **Lesson + practice links:** Keep `generalfeedback` / `lesson_ref` from the YAML inject pass (lessons, concept-review decks, album covers, Rust visualizer). Verify links after rebuild.
+5. **No new site dependencies:** Alpine.js CDN only. No bundler for the exam route.
+6. **Build:** `node scripts/build-exam-json.js` after editing training YAML; commit YAML + JSON together when publishing.
+7. **Moodle/Blackboard:** Real exam stays in `private/exams-out/`; never publish QTI/XML of the real bank to `docs/`.

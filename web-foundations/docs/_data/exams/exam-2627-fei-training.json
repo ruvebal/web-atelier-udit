@@ -1,0 +1,891 @@
+{
+  "metadata": {
+    "title": "Examen Final — Front-End I (Entrenamiento)",
+    "course": "26/27-GDMG-FDW-FEI",
+    "duration_minutes": 90,
+    "total_points": 100,
+    "language": "es",
+    "date_created": "2026-12-08",
+    "author": "Rubén Vega Balbás, PhD",
+    "assessment_mode": "concept",
+    "question_count": 26,
+    "category_counts": {
+      "mondrian-architecture": 7,
+      "computation-topology": 6,
+      "svg-geometry": 4,
+      "css-js-core": 5,
+      "accessibility-ethics": 2,
+      "git-ai-process": 2
+    },
+    "published_as": "interactive-training"
+  },
+  "categories": [
+    {
+      "id": "mondrian-architecture",
+      "name": "Arquitectura Mondrian / Neoplastix",
+      "description": "Astro 7 MPA, islas Svelte 5, packages/matrix, build-time catalog, FastAPI LAN"
+    },
+    {
+      "id": "computation-topology",
+      "name": "Topología de Cómputo",
+      "description": "Work / CompositionState / Recipe, deriveRenderPlan, formato, preset load"
+    },
+    {
+      "id": "svg-geometry",
+      "name": "Geometría SVG y Renderizado",
+      "description": "SVG editor vs CSS Grid pedagógico, liquid-fill, letterbox, tiradores MVP, Andrzejewski"
+    },
+    {
+      "id": "css-js-core",
+      "name": "CSS y JavaScript Core (S1)",
+      "description": "Flex vs Grid, custom properties, event delegation, fetch + async/await, ES modules"
+    },
+    {
+      "id": "accessibility-ethics",
+      "name": "Accesibilidad y Ética",
+      "description": "rem, :focus, WCAG contraste, derechos de imagen SVG vs foto museo"
+    },
+    {
+      "id": "git-ai-process",
+      "name": "Git Cohort y Proceso IA",
+      "description": "CODEOWNERS seats, logs ACCEPT/REJECT, flujo de revisión con IA"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q101",
+      "category": "mondrian-architecture",
+      "type": "multichoice",
+      "name": "Por qué MPA y no SPA",
+      "points": 3,
+      "question": "<p>Un compañero propone migrar Neoplastix de Astro MPA a un SPA con\nReact Router. ¿Cuál es el argumento <strong>más fuerte</strong> en contra\nde la migración?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/react/frameworks-comparative/",
+      "lesson_label": "S15 · Fundamentos y comparación de frameworks",
+      "generalfeedback": "<p>Astro MPA evita enviar JS donde no se necesita; solo /create/ y /kiosk/ requieren islas.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/react/frameworks-comparative/\" target=\"_blank\" rel=\"noopener noreferrer\">S15 · Fundamentos y comparación de frameworks</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a> · <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "La mayoría de las páginas (galería, about, docs) son estáticas; un SPA cargaría un runtime JS innecesario para contenido que no requiere interactividad.",
+          "fraction": 100,
+          "feedback": "Correcto. Astro MPA evita enviar JS donde no se necesita; solo /create/ y /kiosk/ requieren islas."
+        },
+        {
+          "text": "React Router no soporta archivos SVG como componentes de ruta, lo que impediría usar las composiciones directamente en el sistema de navegación de la aplicación web.",
+          "fraction": 0,
+          "feedback": "Incorrecto. React puede renderizar SVG; el problema no es compatibilidad de SVG sino el overhead de JS en páginas estáticas."
+        },
+        {
+          "text": "Un SPA con React obligaría a reescribir <code>packages/matrix</code> como hooks de React, ya que las funciones puras de ESM no son compatibles con el sistema de reconciliación del virtual DOM.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Las funciones ESM puras se importan perfectamente desde React; no necesitan ser hooks."
+        },
+        {
+          "text": "GitHub Pages bloquea automáticamente los despliegues de aplicaciones SPA que superen los 100 KB de JavaScript total en el bundle principal del punto de entrada de la aplicación web.",
+          "fraction": 0,
+          "feedback": "Incorrecto. GitHub Pages no tiene límite de tamaño de bundle JS; sirve archivos estáticos sin restricción de peso."
+        }
+      ],
+      "category_label": "Arquitectura Mondrian / Neoplastix"
+    },
+    {
+      "id": "q102",
+      "category": "mondrian-architecture",
+      "type": "multichoice",
+      "name": "Qué rompe client:load en /gallery/",
+      "points": 3,
+      "question": "<p>¿Qué consecuencia tendría añadir <code>client:load</code> a un\ncomponente de la página <code>/gallery/</code> de Neoplastix que actualmente\nes HTML estático?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/react/frameworks-comparative/",
+      "lesson_label": "S15 · Fundamentos y comparación de frameworks",
+      "generalfeedback": "<p>La galería no necesita interactividad; hidratar cargaría JS innecesario, empeorando el rendimiento sin aportar funcionalidad.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/react/frameworks-comparative/\" target=\"_blank\" rel=\"noopener noreferrer\">S15 · Fundamentos y comparación de frameworks</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a> · <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Se enviaría el runtime de Svelte 5 al navegador para esa página, aumentando el JS descargado sin beneficio funcional.",
+          "fraction": 100,
+          "feedback": "Correcto. La galería no necesita interactividad; hidratar cargaría JS innecesario, empeorando el rendimiento sin aportar funcionalidad."
+        },
+        {
+          "text": "GitHub Pages rechazaría el despliegue porque la directiva <code>client:load</code> activa el modo SSR de Astro, que requiere un servidor Node.js incompatible con el hosting estático de Pages.",
+          "fraction": 0,
+          "feedback": "Incorrecto. client:load es hidratación en cliente, no SSR; funciona en estáticos. El problema es el JS innecesario, no el hosting."
+        },
+        {
+          "text": "El build fallaría porque Astro 7 prohíbe explícitamente la directiva <code>client:load</code> en páginas que no estén listadas en el array <code>interactiveRoutes</code> de <code>astro.config.mjs</code>.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No existe interactiveRoutes; client:load funciona en cualquier página .astro sin restricción de configuración."
+        },
+        {
+          "text": "El componente de la galería se renderizaría dos veces: una en el servidor durante el build y otra en el cliente durante la hidratación, duplicando visualmente los elementos del catálogo de obras.",
+          "fraction": 0,
+          "feedback": "Incorrecto. La hidratación reemplaza el HTML estático con el componente interactivo; no duplica el renderizado visible."
+        }
+      ],
+      "category_label": "Arquitectura Mondrian / Neoplastix"
+    },
+    {
+      "id": "q103",
+      "category": "mondrian-architecture",
+      "type": "multichoice",
+      "name": "Qué es packages/matrix",
+      "points": 3,
+      "question": "<p>¿Qué tipo de código contiene <code>packages/matrix</code> en el\nproyecto Neoplastix y por qué?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/js-modules/",
+      "lesson_label": "S9 · Módulos JavaScript",
+      "generalfeedback": "<p>packages/matrix es vanilla ESM: funciones puras como deriveRenderPlan que no dependen de ningún runtime de UI.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/js-modules/\" target=\"_blank\" rel=\"noopener noreferrer\">S9 · Módulos JavaScript</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "JavaScript vanilla (ESM puro) sin dependencias de framework, para que sea portable y testable fuera de Astro o Svelte.",
+          "fraction": 100,
+          "feedback": "Correcto. packages/matrix es vanilla ESM: funciones puras como deriveRenderPlan que no dependen de ningún runtime de UI."
+        },
+        {
+          "text": "Componentes Svelte 5 compilados que exportan stores reactivos con la topología del grid, utilizando <code>$state</code> y <code>$derived</code> para la reactividad de las proporciones.",
+          "fraction": 0,
+          "feedback": "Incorrecto. packages/matrix no contiene Svelte; los stores y la reactividad pertenecen a la capa de UI, no al motor de cálculo."
+        },
+        {
+          "text": "Un módulo WASM compilado desde Rust que ejecuta los cálculos geométricos del grid con rendimiento nativo, ya que JavaScript no tiene la precisión numérica necesaria para las proporciones.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay WASM ni Rust; JavaScript tiene precisión suficiente (IEEE 754 float64) para los cálculos del grid."
+        },
+        {
+          "text": "Endpoints de FastAPI envueltos en un paquete npm para que el front-end los consuma como si fueran funciones locales, ocultando la llamada HTTP al servidor Python bajo una interfaz JavaScript.",
+          "fraction": 0,
+          "feedback": "Incorrecto. packages/matrix no envuelve llamadas a FastAPI; es código ESM puro que se ejecuta en el navegador."
+        }
+      ],
+      "category_label": "Arquitectura Mondrian / Neoplastix"
+    },
+    {
+      "id": "q104",
+      "category": "mondrian-architecture",
+      "type": "multichoice",
+      "name": "Origen de los JSON de patrones",
+      "points": 3,
+      "question": "<p>Un estudiante no encuentra los archivos\n<code>public/patterns/*.json</code> en el repositorio de Neoplastix y pregunta\nde dónde salen. ¿Cuál es la explicación correcta?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/primeros-pasos/",
+      "lesson_label": "S2 · Primeros pasos / GitHub Pages",
+      "generalfeedback": "<p>El catálogo se emite en build-time; el runtime solo lee JSON estáticos ya generados.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/primeros-pasos/\" target=\"_blank\" rel=\"noopener noreferrer\">S2 · Primeros pasos / GitHub Pages</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Los genera un script Python durante el build a partir de las fuentes medidas; se emiten como JSON estáticos bajo <code>public/patterns/</code>.",
+          "fraction": 100,
+          "feedback": "Correcto. El catálogo se emite en build-time; el runtime solo lee JSON estáticos ya generados."
+        },
+        {
+          "text": "Los descarga automáticamente <code>npm install</code> desde un registro privado de paquetes npm de la organización del proyecto, donde se publican junto con las dependencias de producción.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Los patrones no se distribuyen como paquetes npm; se generan localmente con Python durante el build."
+        },
+        {
+          "text": "GitHub Actions los genera en la nube con una GitHub App que tiene acceso a la API de un museo digital, descargando los datos originales de cada obra y convirtiéndolos a JSON automatizadamente.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay API de museo; los patrones se generan localmente desde las fuentes del proyecto con un script Python."
+        },
+        {
+          "text": "Se crean manualmente en un editor JSON visual externo al repositorio y se suben por FTP al directorio <code>public/patterns/</code> del hosting de GitHub Pages cada vez que se añade un nuevo patrón.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay FTP ni edición manual; el catálogo se genera programáticamente con Python durante el build del proyecto."
+        }
+      ],
+      "category_label": "Arquitectura Mondrian / Neoplastix"
+    },
+    {
+      "id": "q105",
+      "category": "mondrian-architecture",
+      "type": "multichoice",
+      "name": "Qué pasa si Pages hace fetch a FastAPI",
+      "points": 3,
+      "question": "<p>Un estudiante añade <code>fetch('http://localhost:8000/api/works')</code>\nen el front-end de Neoplastix desplegado en GitHub Pages. ¿Qué ocurrirá?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/js-modules/",
+      "lesson_label": "S9 · Módulos JavaScript",
+      "generalfeedback": "<p>FastAPI es local al aula; desde Pages, localhost:8000 no existe y el fetch lanza un error de red.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/js-modules/\" target=\"_blank\" rel=\"noopener noreferrer\">S9 · Módulos JavaScript</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "El fetch fallará porque el servidor FastAPI no está accesible desde la red pública; solo funciona en la LAN del aula (módulo M5).",
+          "fraction": 100,
+          "feedback": "Correcto. FastAPI es local al aula; desde Pages, localhost:8000 no existe y el fetch lanza un error de red."
+        },
+        {
+          "text": "GitHub Pages redirige automáticamente las peticiones a <code>localhost</code> al proxy inverso de Cloudflare que el plan gratuito de Pages incluye para APIs backend de los repositorios educativos.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Pages no tiene proxy inverso ni redirige peticiones a localhost; es un hosting de archivos estáticos puro."
+        },
+        {
+          "text": "El navegador del visitante ejecutará el fetch contra su propio <code>localhost:8000</code>, lo cual funcionará si tiene FastAPI instalado y ejecutándose exactamente en ese puerto.",
+          "fraction": 0,
+          "feedback": "Los visitantes públicos no tienen FastAPI en su máquina; aunque técnicamente el fetch iría a su localhost, esto no es una arquitectura viable."
+        },
+        {
+          "text": "El <code>Content-Security-Policy</code> de GitHub Pages bloquea automáticamente todo fetch a URLs que no estén en su lista blanca de dominios aprobados, mostrando un error 403 Forbidden.",
+          "fraction": 0,
+          "feedback": "Incorrecto. GitHub Pages no impone CSP por defecto; el problema es que localhost:8000 no es accesible, no que esté bloqueado por CSP."
+        }
+      ],
+      "category_label": "Arquitectura Mondrian / Neoplastix"
+    },
+    {
+      "id": "q106",
+      "category": "computation-topology",
+      "type": "multichoice",
+      "name": "Cuál de los tres es efímero",
+      "points": 3,
+      "question": "<p>De los tres conceptos de datos de Neoplastix (Work, CompositionState,\nRecipe), ¿cuál se pierde al cerrar la pestaña del navegador si no se\nha guardado explícitamente?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/js-dom-manipulation/",
+      "lesson_label": "S8 · Manipulación del DOM",
+      "generalfeedback": "<p>CompositionState es el estado vivo en memoria; sin guardar como Work o generar Recipe, se pierde al cerrar.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/js-dom-manipulation/\" target=\"_blank\" rel=\"noopener noreferrer\">S8 · Manipulación del DOM</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "CompositionState, que vive en memoria como estado del editor y no se persiste automáticamente.",
+          "fraction": 100,
+          "feedback": "Correcto. CompositionState es el estado vivo en memoria; sin guardar como Work o generar Recipe, se pierde al cerrar."
+        },
+        {
+          "text": "Recipe, porque la URL del query string se borra del historial del navegador al cerrar la pestaña y no puede recuperarse de ninguna forma posterior sin el servidor del proyecto.",
+          "fraction": 0,
+          "feedback": "Incorrecto. La Recipe URL persiste si se compartió (enlace, marcador); el CompositionState en memoria es lo que se pierde."
+        },
+        {
+          "text": "Work, porque los datos se almacenan en la memoria de sesión del server-side rendering de Astro y se purgan cuando expira la sesión HTTP del visitante del sitio estático.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Work es persistido (guardado); y Astro genera estáticos, no hay sesiones HTTP de servidor en producción."
+        },
+        {
+          "text": "Los tres se pierden porque Neoplastix no implementa ningún mecanismo de persistencia; toda la información existe únicamente durante la sesión activa del navegador del usuario.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Work se persiste y Recipe se serializa en URL; solo CompositionState es puramente efímero."
+        }
+      ],
+      "category_label": "Topología de Cómputo"
+    },
+    {
+      "id": "q107",
+      "category": "computation-topology",
+      "type": "multichoice",
+      "name": "Preset y deriveRenderPlan",
+      "points": 3,
+      "question": "<p>Al cargar un preset desde la galería, ¿de dónde obtiene\n<code>deriveRenderPlan</code> los datos de entrada?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/js-modules/",
+      "lesson_label": "S9 · Módulos JavaScript",
+      "generalfeedback": "<p>El preset es un JSON estático generado en build; deriveRenderPlan lo recibe y calcula el layout.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/js-modules/\" target=\"_blank\" rel=\"noopener noreferrer\">S9 · Módulos JavaScript</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Del archivo JSON estático pre-generado en <code>public/patterns/</code>, leído con un fetch al archivo local del sitio.",
+          "fraction": 100,
+          "feedback": "Correcto. El preset es un JSON estático generado en build; deriveRenderPlan lo recibe y calcula el layout."
+        },
+        {
+          "text": "De un endpoint WebSocket de FastAPI que envía los datos del preset en tiempo real, permitiendo que el servidor ajuste las proporciones según el viewport del cliente antes de renderizar.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay WebSocket ni FastAPI en producción; los datos vienen de archivos estáticos."
+        },
+        {
+          "text": "Del store global <code>$patterns</code> de Svelte 5, que se inicializa con un <code>fetch</code> a la API de IndexedDB del navegador donde se almacenan los presets descargados en la primera visita del usuario.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Los presets no se almacenan en IndexedDB; son archivos estáticos servidos directamente por el hosting."
+        },
+        {
+          "text": "Del módulo <code>@neoplastix/catalog</code> publicado en npm, que contiene todos los presets empaquetados como constantes JavaScript exportadas y versionadas junto con la dependencia del paquete.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No existe ese paquete npm; los presets son JSON estáticos generados por Python en build."
+        }
+      ],
+      "category_label": "Topología de Cómputo"
+    },
+    {
+      "id": "q108",
+      "category": "computation-topology",
+      "type": "multichoice",
+      "name": "Por qué Recipe cabe en ~150 B",
+      "points": 3,
+      "question": "<p>La Recipe URL de Neoplastix ocupa aproximadamente 150 bytes.\n¿Por qué es tan compacta?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/primeros-pasos/",
+      "lesson_label": "S2 · Primeros pasos / GitHub Pages",
+      "generalfeedback": "<p>La URL almacena inputs, no outputs; la función determinista reconstruye el mismo SVG a partir de los mismos parámetros.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/primeros-pasos/\" target=\"_blank\" rel=\"noopener noreferrer\">S2 · Primeros pasos / GitHub Pages</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Solo codifica los parámetros del grid (proporciones, formato, colores), no el SVG renderizado; el navegador receptor regenera el SVG con <code>deriveRenderPlan</code>.",
+          "fraction": 100,
+          "feedback": "Correcto. La URL almacena inputs, no outputs; la función determinista reconstruye el mismo SVG a partir de los mismos parámetros."
+        },
+        {
+          "text": "Usa compresión LZ77 sobre el SVG completo serializado en el query string, que GitHub Pages descomprime automáticamente al servir la página al navegador del visitante que recibe el enlace.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay compresión LZ77 en la URL ni descompresión por GitHub Pages; la compacidad viene de codificar solo parámetros."
+        },
+        {
+          "text": "El SVG se almacena en un bucket de S3 de AWS y la URL contiene solo el identificador del objeto en el bucket; el navegador descarga el SVG completo del CDN de Amazon cuando abre el enlace.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay S3 ni AWS; la Recipe es autónoma con parámetros en la URL, sin almacenamiento externo de servidor."
+        },
+        {
+          "text": "La URL contiene un token corto que el service worker del sitio mapea a la composición completa almacenada en Cache API; sin el service worker activo, la URL no produce ningún resultado visual.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay dependencia de service worker ni Cache API; la URL funciona con los parámetros que contiene."
+        }
+      ],
+      "category_label": "Topología de Cómputo"
+    },
+    {
+      "id": "q109",
+      "category": "computation-topology",
+      "type": "multichoice",
+      "name": "Qué desencadena fmt=custom",
+      "points": 3,
+      "question": "<p>¿Cuál de las siguientes acciones del usuario activa el formato\n<code>fmt=custom</code> en el editor de Neoplastix (D-31)?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/intrinsic-web-design/",
+      "lesson_label": "S5 · Diseño web intrínseco",
+      "generalfeedback": "<p>Cuando el arrastre produce proporciones libres, el sistema activa fmt=custom automáticamente.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/intrinsic-web-design/\" target=\"_blank\" rel=\"noopener noreferrer\">S5 · Diseño web intrínseco</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Arrastrar un tirador de esquina del marco exterior a proporciones que no coincidan con ningún chip predefinido.",
+          "fraction": 100,
+          "feedback": "Correcto. Cuando el arrastre produce proporciones libres, el sistema activa fmt=custom automáticamente."
+        },
+        {
+          "text": "Escribir dimensiones personalizadas (ancho × alto) en un formulario modal que aparece al hacer doble clic sobre el centro de la composición en el lienzo del editor SVG del navegador.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay formulario modal de dimensiones; fmt=custom se activa al arrastrar tiradores de esquina."
+        },
+        {
+          "text": "Seleccionar la opción «Custom» en un dropdown del panel lateral del editor que permite elegir entre formatos predefinidos y un modo libre con aspect ratio desbloqueado para el marco exterior.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay dropdown de formatos; los chips son botones y fmt=custom se activa por arrastre, no por selección de menú."
+        },
+        {
+          "text": "Ejecutar <code>matrix.setFormat(\"custom\")</code> desde la consola del navegador; es la única forma de activar formatos no predefinidos en el MVP, ya que la UI de chips solo incluye los estándar.",
+          "fraction": 0,
+          "feedback": "Incorrecto. fmt=custom se activa desde la UI al arrastrar tiradores; no requiere la consola del navegador."
+        }
+      ],
+      "category_label": "Topología de Cómputo"
+    },
+    {
+      "id": "q110",
+      "category": "svg-geometry",
+      "type": "multichoice",
+      "name": "Por qué SVG y no CSS Grid para el editor",
+      "points": 3,
+      "question": "<p>¿Por qué el editor interactivo de Neoplastix usa SVG en lugar de\nCSS Grid como motor de renderizado principal?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/web-animations/svg-master-session/",
+      "lesson_label": "S11 · Sesión maestra SVG",
+      "generalfeedback": "<p>SVG ofrece control geométrico preciso, interactividad sobre elementos y exportación vectorial nativa.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/web-animations/svg-master-session/\" target=\"_blank\" rel=\"noopener noreferrer\">S11 · Sesión maestra SVG</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a> · <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "SVG permite manipulación programática de geometría (arrastrar, redimensionar) y exportación directa como archivo vectorial.",
+          "fraction": 100,
+          "feedback": "Correcto. SVG ofrece control geométrico preciso, interactividad sobre elementos y exportación vectorial nativa."
+        },
+        {
+          "text": "CSS Grid no puede renderizar rectángulos de colores sólidos; necesita imágenes de fondo para cada celda, lo que consume más memoria del navegador que los elementos <code>&lt;rect&gt;</code> de SVG.",
+          "fraction": 0,
+          "feedback": "Incorrecto. CSS Grid renderiza colores sólidos perfectamente con background-color; la limitación real es la interactividad geométrica."
+        },
+        {
+          "text": "SVG es más rápido que CSS Grid porque el navegador delega el renderizado a la GPU mediante WebGL automáticamente, mientras que CSS Grid siempre se renderiza en el hilo principal de la CPU.",
+          "fraction": 0,
+          "feedback": "Incorrecto. SVG no se renderiza con WebGL; ambos usan el motor de renderizado 2D del navegador. La ventaja es la manipulación geométrica."
+        },
+        {
+          "text": "Astro 7 no soporta CSS Grid dentro de las islas Svelte 5 por un conflicto de especificidad entre los estilos scoped de Svelte y el sistema de grid de Astro durante la fase de hidratación.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay conflicto; CSS Grid funciona en Svelte perfectamente. La elección es de diseño, no de compatibilidad."
+        }
+      ],
+      "category_label": "Geometría SVG y Renderizado"
+    },
+    {
+      "id": "q111",
+      "category": "svg-geometry",
+      "type": "multichoice",
+      "name": "Qué puede arrastrar el usuario en MVP",
+      "points": 3,
+      "question": "<p>En el MVP de Neoplastix, un estudiante intenta arrastrar una línea\ninterna del grid. ¿Qué ocurre?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/js-dom-manipulation/",
+      "lesson_label": "S8 · Manipulación del DOM",
+      "generalfeedback": "<p>D-24 limita la interactividad a los corner handles del marco; las líneas internas no responden al drag.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/js-dom-manipulation/\" target=\"_blank\" rel=\"noopener noreferrer\">S8 · Manipulación del DOM</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Nada; en MVP (D-24) solo los tiradores de esquina del marco exterior son interactivos.",
+          "fraction": 100,
+          "feedback": "Correcto. D-24 limita la interactividad a los corner handles del marco; las líneas internas no responden al drag."
+        },
+        {
+          "text": "La línea se mueve y redistribuye los planos adyacentes proporcionalmente, recalculando el <code>CompositionState</code> en tiempo real con una animación de transición suave de 200 ms.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Las líneas internas no son interactivas en MVP; esa funcionalidad podría existir en fases posteriores."
+        },
+        {
+          "text": "El editor muestra un tooltip indicando que debe instalar la extensión XYFlow del navegador para habilitar la edición de líneas internas del grid con precisión sub-pixel en el canvas SVG.",
+          "fraction": 0,
+          "feedback": "Incorrecto. XYFlow no es una extensión necesaria; las líneas internas simplemente no son interactivas en MVP."
+        },
+        {
+          "text": "El navegador lanza un error JavaScript en consola porque los elementos <code>&lt;line&gt;</code> de SVG no soportan el evento <code>pointerdown</code> en la especificación SVG 2.0 actual.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Los elementos SVG soportan pointer events; en MVP simplemente no se les han registrado listeners."
+        }
+      ],
+      "category_label": "Geometría SVG y Renderizado"
+    },
+    {
+      "id": "q112",
+      "category": "svg-geometry",
+      "type": "multichoice",
+      "name": "Qué es letterbox en Neoplastix",
+      "points": 3,
+      "question": "<p>¿Qué efecto produce el modo <strong>letterbox</strong> cuando el\ncontenedor de Neoplastix tiene un aspect ratio distinto al de la\ncomposición?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/intrinsic-web-design/",
+      "lesson_label": "S5 · Diseño web intrínseco",
+      "generalfeedback": "<p>Letterbox preserva el aspect ratio original de la composición; las bandas ocupan el espacio sobrante.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/intrinsic-web-design/\" target=\"_blank\" rel=\"noopener noreferrer\">S5 · Diseño web intrínseco</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Añade bandas (negras u otro color de fondo) para mantener las proporciones originales de la composición sin deformarla.",
+          "fraction": 100,
+          "feedback": "Correcto. Letterbox preserva el aspect ratio original de la composición; las bandas ocupan el espacio sobrante."
+        },
+        {
+          "text": "Recorta la composición por los bordes para que encaje en el contenedor sin barras, eliminando los planos cromáticos que quedan fuera del área visible disponible del viewport.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Letterbox no recorta; eso sería un crop. Letterbox añade bandas para preservar la proporción completa."
+        },
+        {
+          "text": "Escala la composición para llenar el contenedor completo ignorando las proporciones, estirando los planos cromáticos horizontal o verticalmente según la diferencia de aspect ratio.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Eso describe liquid-fill (stretch), no letterbox. Letterbox preserva las proporciones."
+        },
+        {
+          "text": "Aplica un desenfoque gaussiano a las bandas laterales usando un filtro SVG <code>&lt;feGaussianBlur&gt;</code> sobre una copia ampliada de la composición como fondo decorativo estilo YouTube Cinema Mode.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Letterbox usa bandas sólidas simples; no hay filtro de desenfoque ni modo cinema en Neoplastix."
+        }
+      ],
+      "category_label": "Geometría SVG y Renderizado"
+    },
+    {
+      "id": "q113",
+      "category": "css-js-core",
+      "type": "multichoice",
+      "name": "Cuándo Grid supera a Flex",
+      "points": 3,
+      "question": "<p>¿En qué escenario CSS Grid es claramente más adecuado que Flexbox?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/html-css-basics/",
+      "lesson_label": "S3 · HTML semántico + CSS",
+      "generalfeedback": "<p>Grid excela en layouts 2D; Flex es unidimensional. Para filas + columnas, Grid es la herramienta correcta.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/html-css-basics/\" target=\"_blank\" rel=\"noopener noreferrer\">S3 · HTML semántico + CSS</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Cuando necesitas un layout de filas y columnas simultáneo con control explícito de ambos ejes.",
+          "fraction": 100,
+          "feedback": "Correcto. Grid excela en layouts 2D; Flex es unidimensional. Para filas + columnas, Grid es la herramienta correcta."
+        },
+        {
+          "text": "Cuando el contenedor tiene un solo hijo que debe centrarse horizontal y verticalmente, ya que Flexbox no puede centrar elementos en ambos ejes con una sola propiedad.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Flexbox centra en ambos ejes con justify-content + align-items; Grid también puede, pero no es la diferencia clave."
+        },
+        {
+          "text": "Cuando los elementos deben reordenarse visualmente con la propiedad <code>order</code>, ya que Flexbox no soporta <code>order</code> en su especificación actual vigente.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Flexbox sí soporta order; es una propiedad de flex items desde CSS3 Flexbox Level 1."
+        },
+        {
+          "text": "Cuando el diseño incluye animaciones CSS con <code>@keyframes</code>, porque los items de Flexbox no pueden animarse con <code>transform</code> debido a una limitación del modelo de composición del navegador.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Los flex items se animan con transform sin problema; no hay limitación de composición."
+        }
+      ],
+      "category_label": "CSS y JavaScript Core (S1)"
+    },
+    {
+      "id": "q114",
+      "category": "css-js-core",
+      "type": "multichoice",
+      "name": "Custom properties en cascada",
+      "points": 3,
+      "question": "<p>Se define <code>--color-accent: blue</code> en <code>:root</code>. Un contenedor padre del componente define <code>--color-accent: red</code>. ¿Qué color ve el componente al usar <code>var(--color-accent)</code>?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/tipografia-color/",
+      "lesson_label": "S4 · Tipografía y color",
+      "generalfeedback": "<p>Las custom properties participan en la cascada; gana el valor del ancestro más cercano que declara la variable.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/tipografia-color/\" target=\"_blank\" rel=\"noopener noreferrer\">S4 · Tipografía y color</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Rojo; las custom properties participan en la cascada CSS y el valor del ancestro más cercano gana.",
+          "fraction": 100,
+          "feedback": "Correcto. Las custom properties participan en la cascada; gana el valor del ancestro más cercano que declara la variable."
+        },
+        {
+          "text": "Azul; las custom properties definidas en <code>:root</code> son inmutables y no pueden ser sobreescritas por declaraciones en elementos descendientes del árbol DOM del documento.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Las custom properties NO son inmutables; participan en la cascada y se pueden sobreescribir en cualquier nivel."
+        },
+        {
+          "text": "El navegador lanza un error CSS porque dos declaraciones del mismo custom property crean un conflicto que la cascada no puede resolver sin una directiva <code>!important</code> explícita.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay error; la cascada resuelve el conflicto normalmente: el selector más específico o cercano gana."
+        },
+        {
+          "text": "Depende del orden de carga de las hojas de estilo en el <code>&lt;head&gt;</code>; el último <code>&lt;link&gt;</code> o <code>&lt;style&gt;</code> que defina la variable gana independientemente de la jerarquía DOM.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Las custom properties se resuelven por cascada y herencia del DOM, no solo por orden de carga del stylesheet."
+        }
+      ],
+      "category_label": "CSS y JavaScript Core (S1)"
+    },
+    {
+      "id": "q115",
+      "category": "css-js-core",
+      "type": "multichoice",
+      "name": "Delegación y elementos dinámicos",
+      "points": 3,
+      "question": "<p>Un listado de obras de Neoplastix se carga por fetch y se inyecta con\n<code>innerHTML</code>. ¿Por qué la delegación de eventos es preferible\na añadir listeners en cada <code>&lt;li&gt;</code>?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/js-dom-manipulation/",
+      "lesson_label": "S8 · Manipulación del DOM",
+      "generalfeedback": "<p>La delegación funciona con elementos añadidos dinámicamente porque el listener está en el contenedor padre, no en los hijos.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/js-dom-manipulation/\" target=\"_blank\" rel=\"noopener noreferrer\">S8 · Manipulación del DOM</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Los <code>&lt;li&gt;</code> aún no existen al registrar el listener; la delegación en el contenedor captura los clicks futuros por bubbling.",
+          "fraction": 100,
+          "feedback": "Correcto. La delegación funciona con elementos añadidos dinámicamente porque el listener está en el contenedor padre, no en los hijos."
+        },
+        {
+          "text": "innerHTML impide que los elementos inyectados emitan eventos del DOM; solo la delegación puede detectar interacciones dentro de contenido insertado con innerHTML en el navegador.",
+          "fraction": 0,
+          "feedback": "Incorrecto. innerHTML crea elementos DOM normales que emiten eventos; el problema es que los listeners se registraron antes de la inyección."
+        },
+        {
+          "text": "<code>addEventListener</code> está deprecado para elementos creados con <code>innerHTML</code>; la especificación DOM Level 4 recomienda <code>on()</code> como método de registro de eventos para contenido dinámico.",
+          "fraction": 0,
+          "feedback": "Incorrecto. addEventListener no está deprecado; on() en DOM estándar no existe (es una API de jQuery/similares)."
+        },
+        {
+          "text": "La delegación activa automáticamente el modo pasivo (<code>{ passive: true }</code>) para todos los eventos del contenedor, mejorando el rendimiento de scroll en un 60% según las métricas CWV.",
+          "fraction": 0,
+          "feedback": "Incorrecto. La delegación no activa passive automáticamente; ese es un flag manual para scroll/touch listeners."
+        }
+      ],
+      "category_label": "CSS y JavaScript Core (S1)"
+    },
+    {
+      "id": "q116",
+      "category": "css-js-core",
+      "type": "multichoice",
+      "name": "Qué mostrar si fetch falla",
+      "points": 3,
+      "question": "<p>El editor de Neoplastix intenta cargar un preset con fetch pero la\npetición falla (red caída). ¿Cuál es la respuesta correcta de la UI?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/js-intro/",
+      "lesson_label": "S7 · Introducción a JavaScript",
+      "generalfeedback": "<p>El patrón error/loading UI requiere feedback visible: mensaje de error + acción de recuperación (retry).</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/js-intro/\" target=\"_blank\" rel=\"noopener noreferrer\">S7 · Introducción a JavaScript</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Mostrar un mensaje de error claro al usuario con la opción de reintentar la carga del preset.",
+          "fraction": 100,
+          "feedback": "Correcto. El patrón error/loading UI requiere feedback visible: mensaje de error + acción de recuperación (retry)."
+        },
+        {
+          "text": "Redirigir al usuario a la página de inicio del sitio con un código HTTP 302 generado por el service worker, ya que el preset no está disponible y la navegación debe continuar.",
+          "fraction": 0,
+          "feedback": "Incorrecto. El service worker no genera redirecciones HTTP en este contexto; la UI debe informar del error en el mismo componente."
+        },
+        {
+          "text": "Registrar el error en <code>localStorage</code> y continuar la ejecución sin feedback visual, ya que mostrar errores de red al usuario viola las directrices de UX de la asignatura.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No mostrar feedback de error es mala UX; el usuario necesita saber qué ocurrió y poder actuar (reintentar, etc.)."
+        },
+        {
+          "text": "Lanzar una excepción no capturada que el <code>ErrorBoundary</code> global de Astro 7 interceptará automáticamente para renderizar una página de error 500 completa con stack trace para depuración.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Astro estático no tiene ErrorBoundary global en runtime; el error debe gestionarse localmente con try/catch y UI de error."
+        }
+      ],
+      "category_label": "CSS y JavaScript Core (S1)"
+    },
+    {
+      "id": "q117",
+      "category": "accessibility-ethics",
+      "type": "multichoice",
+      "name": "WCAG contraste mínimo",
+      "points": 3,
+      "question": "<p>¿Cuál es la ratio de contraste mínima que WCAG 2.1 nivel AA exige\nentre el texto normal y su fondo?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/pseudo-elementos-y-estilos-de-estado/",
+      "lesson_label": "S6 · Pseudoelementos y estado",
+      "generalfeedback": "<p>WCAG 2.1 AA exige 4.5:1 para texto normal y 3:1 para texto grande.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/pseudo-elementos-y-estilos-de-estado/\" target=\"_blank\" rel=\"noopener noreferrer\">S6 · Pseudoelementos y estado</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "4.5:1 para texto normal; 3:1 para texto grande (&ge; 18 pt o 14 pt bold).",
+          "fraction": 100,
+          "feedback": "Correcto. WCAG 2.1 AA exige 4.5:1 para texto normal y 3:1 para texto grande."
+        },
+        {
+          "text": "2:1 para cualquier tamaño de texto, ya que WCAG prioriza la libertad de diseño sobre la legibilidad para no limitar la creatividad del equipo de front-end del proyecto.",
+          "fraction": 0,
+          "feedback": "Incorrecto. 2:1 es insuficiente; WCAG exige mínimo 4.5:1 para texto normal. La accesibilidad no es negociable."
+        },
+        {
+          "text": "7:1 para texto normal y 5:1 para texto grande; estos son los umbrales del nivel AA estándar que todos los sitios web públicos deben cumplir como requisito legal obligatorio.",
+          "fraction": 0,
+          "feedback": "Incorrecto. 7:1 y 4.5:1 corresponden al nivel AAA (más exigente); el nivel AA estándar es 4.5:1 y 3:1."
+        },
+        {
+          "text": "WCAG 2.1 no especifica ratios numéricas de contraste; solo recomienda que el diseñador use su juicio profesional para evaluar si la combinación de colores es suficientemente legible para el usuario.",
+          "fraction": 0,
+          "feedback": "Incorrecto. WCAG define ratios numéricas específicas (4.5:1 AA, 7:1 AAA); no depende del juicio subjetivo."
+        }
+      ],
+      "category_label": "Accesibilidad y Ética"
+    },
+    {
+      "id": "q118",
+      "category": "accessibility-ethics",
+      "type": "multichoice",
+      "name": "Uso de fotos de museo en el proyecto",
+      "points": 3,
+      "question": "<p>Un estudiante quiere incluir fotos de un museo en la galería de\nNeoplastix. ¿Cuál es la posición correcta según D-32?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/linting-and-formatting/",
+      "lesson_label": "S10 · Linting y formato",
+      "generalfeedback": "<p>El proyecto usa estudios SVG (creación propia medida); las fotos del museo necesitan permisos que el proyecto no tiene.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/linting-and-formatting/\" target=\"_blank\" rel=\"noopener noreferrer\">S10 · Linting y formato</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Los estudios SVG medidos son reinterpretaciones analíticas propias; las fotos del museo tienen derechos de reproducción que requieren licencia del museo.",
+          "fraction": 100,
+          "feedback": "Correcto. El proyecto usa estudios SVG (creación propia medida); las fotos del museo necesitan permisos que el proyecto no tiene."
+        },
+        {
+          "text": "Las fotos de museo son de dominio público automáticamente porque Mondrian falleció en 1944 (más de 70 años); pueden usarse sin restricción ni atribución en cualquier proyecto educativo.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Las obras pueden estar en dominio público, pero las fotos del museo tienen derechos propios de reproducción."
+        },
+        {
+          "text": "El uso educativo (fair use) permite incluir cualquier foto de museo en el proyecto sin limitación, ya que la asignatura tiene fines académicos y no comerciales según la legislación española.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Fair use / uso educativo tiene límites; no es una carta blanca para usar fotos de museos sin permiso."
+        },
+        {
+          "text": "Solo se pueden usar fotos de museos que tengan un endpoint de API con licencia Creative Commons verificable; sin API pública, el museo no autoriza la reproducción digital de las fotografías de sus obras.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Las licencias de uso no dependen de que el museo tenga API; se gestionan caso a caso o según la política de cada institución."
+        }
+      ],
+      "category_label": "Accesibilidad y Ética"
+    },
+    {
+      "id": "q119",
+      "category": "git-ai-process",
+      "type": "multichoice",
+      "name": "Para qué sirven los seats en CODEOWNERS",
+      "points": 3,
+      "question": "<p>El archivo CODEOWNERS del cohort de Neoplastix asigna 7 seats.\n¿Cuál es su función práctica en el flujo de PR?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/primeros-pasos/",
+      "lesson_label": "S2 · Primeros pasos / GitHub Pages",
+      "generalfeedback": "<p>CODEOWNERS mapea rutas a personas; GitHub solicita automáticamente revisión del propietario cuando se abre una PR que toca sus archivos.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/primeros-pasos/\" target=\"_blank\" rel=\"noopener noreferrer\">S2 · Primeros pasos / GitHub Pages</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Cada seat asigna un revisor automático a las PR que modifican las rutas bajo su responsabilidad.",
+          "fraction": 100,
+          "feedback": "Correcto. CODEOWNERS mapea rutas a personas; GitHub solicita automáticamente revisión del propietario cuando se abre una PR que toca sus archivos."
+        },
+        {
+          "text": "Los seats definen cuántas instancias de GitHub Copilot puede usar cada miembro del equipo simultáneamente en la organización del proyecto educativo.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Los seats de CODEOWNERS no tienen relación con licencias de Copilot; asignan responsabilidad de revisión."
+        },
+        {
+          "text": "Cada seat asigna un límite de <code>git push</code> diario por miembro; si un estudiante supera su cuota, GitHub bloquea los push hasta el día siguiente para evitar sobrecarga del repositorio.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay cuotas de push en CODEOWNERS; es un mecanismo de asignación de revisores, no de control de tráfico."
+        },
+        {
+          "text": "Los 7 seats corresponden a los 7 colores del espectro neoplástico (3 primarios + negro + blanco + gris + marco); cada seat posee los archivos del color asignado.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Los seats se asignan por área funcional del código (componentes, estilos, matrix, etc.), no por colores."
+        }
+      ],
+      "category_label": "Git Cohort y Proceso IA"
+    },
+    {
+      "id": "q120",
+      "category": "git-ai-process",
+      "type": "multichoice",
+      "name": "Por qué registrar decisiones IA",
+      "points": 3,
+      "question": "<p>¿Por qué es importante registrar las decisiones ACCEPT/REJECT de las\nsugerencias de IA en el proyecto Neoplastix?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/methodology/es/ai-assisted-development-foundations/",
+      "lesson_label": "Fundamentos de desarrollo asistido por IA",
+      "generalfeedback": "<p>Los logs ACCEPT/REJECT permiten auditar la calidad del proceso de integración de sugerencias de IA.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/methodology/es/ai-assisted-development-foundations/\" target=\"_blank\" rel=\"noopener noreferrer\">Fundamentos de desarrollo asistido por IA</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a> · <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Para mantener un registro auditable de qué sugerencias se integraron, con qué justificación y evidencia, como parte del proceso de calidad del equipo.",
+          "fraction": 100,
+          "feedback": "Correcto. Los logs ACCEPT/REJECT permiten auditar la calidad del proceso de integración de sugerencias de IA."
+        },
+        {
+          "text": "Porque GitHub Actions ejecuta automáticamente los tests solo si el log de ACCEPT está presente en el commit message; sin él, la pipeline de CI omite la fase de testing del código sugerido.",
+          "fraction": 0,
+          "feedback": "Incorrecto. CI ejecuta tests independientemente de los logs de IA; la pipeline no lee commit messages para decidir si testear."
+        },
+        {
+          "text": "Para que el modelo de IA aprenda de las correcciones del equipo mediante un fine-tuning automático local que mejora las sugerencias futuras del asistente en el repositorio del proyecto.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Los modelos de IA no se afinan automáticamente desde logs de un repositorio; los logs sirven para auditoría humana."
+        },
+        {
+          "text": "Porque la GDPR exige un registro de todas las interacciones con modelos de lenguaje; sin el log, el repositorio incumple la normativa de protección de datos de la UE.",
+          "fraction": 0,
+          "feedback": "Incorrecto. La GDPR no exige logs de interacción con IA en repositorios educativos; los logs sirven para calidad de proceso."
+        }
+      ],
+      "category_label": "Git Cohort y Proceso IA"
+    },
+    {
+      "id": "q121",
+      "category": "mondrian-architecture",
+      "type": "truefalse",
+      "name": "Negro, blanco y gris no rotan",
+      "points": 2,
+      "question": "<p>En la armadura de tono de Neoplastix (D-07), los planos cromáticos\n(rojo, amarillo, azul) se pueden rotar por interacción, pero negro, blanco\ny gris permanecen fijos en la composición.</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/tipografia-color/",
+      "lesson_label": "S4 · Tipografía y color",
+      "generalfeedback": "<p>Los acromáticos (negro, blanco, gris) son estructurales y fijos; solo los planos cromáticos rotan.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/tipografia-color/\" target=\"_blank\" rel=\"noopener noreferrer\">S4 · Tipografía y color</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "correct": true,
+      "answers": [
+        {
+          "text": "Verdadero",
+          "fraction": 100,
+          "feedback": "Correcto. Los acromáticos (negro, blanco, gris) son estructurales y fijos; solo los planos cromáticos rotan."
+        },
+        {
+          "text": "Falso",
+          "fraction": 0,
+          "feedback": "Incorrecto. D-07 establece que los acromáticos permanecen fijos; los cromáticos son los que rotan."
+        }
+      ],
+      "category_label": "Arquitectura Mondrian / Neoplastix"
+    },
+    {
+      "id": "q122",
+      "category": "css-js-core",
+      "type": "truefalse",
+      "name": "export default permite múltiples exports",
+      "points": 2,
+      "question": "<p>En ES modules, <code>export default</code> permite exportar múltiples\nvalores con nombre desde un mismo archivo <code>.js</code>, mientras que\n<code>export</code> nombrado solo permite un valor por módulo.</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/js-modules/",
+      "lesson_label": "S9 · Módulos JavaScript",
+      "generalfeedback": "<p>export default exporta un solo valor; export nombrado permite múltiples exportaciones desde el mismo módulo.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/js-modules/\" target=\"_blank\" rel=\"noopener noreferrer\">S9 · Módulos JavaScript</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a></p>",
+      "correct": false,
+      "answers": [
+        {
+          "text": "Verdadero",
+          "fraction": 0,
+          "feedback": "Incorrecto. Es al revés: export default exporta un solo valor por módulo; export nombrado permite exportar múltiples valores."
+        },
+        {
+          "text": "Falso",
+          "fraction": 100,
+          "feedback": "Correcto. export default exporta un solo valor; export nombrado permite múltiples exportaciones desde el mismo módulo."
+        }
+      ],
+      "category_label": "CSS y JavaScript Core (S1)"
+    },
+    {
+      "id": "q123",
+      "category": "svg-geometry",
+      "type": "matching",
+      "name": "Formato chip → descripción",
+      "points": 6,
+      "question": "<p>Empareja cada chip de formato de Neoplastix con su descripción.</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/intrinsic-web-design/",
+      "lesson_label": "S5 · Diseño web intrínseco",
+      "generalfeedback": "<p>Cada premisa se corresponde con la definición del concepto en la lección; revisa el vocabulario del curso antes de reintentar.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/intrinsic-web-design/\" target=\"_blank\" rel=\"noopener noreferrer\">S5 · Diseño web intrínseco</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "subquestions": [
+        {
+          "premise": "original",
+          "answer": "Proporciones medidas de la obra de referencia"
+        },
+        {
+          "premise": "1:1",
+          "answer": "Cuadrado; misma anchura y altura"
+        },
+        {
+          "premise": "16:9",
+          "answer": "Panorámico horizontal (pantalla widescreen)"
+        },
+        {
+          "premise": "9:16",
+          "answer": "Vertical tipo story / móvil"
+        },
+        {
+          "premise": "5:4",
+          "answer": "Ligeramente más ancho que alto (retrato clásico)"
+        },
+        {
+          "premise": "<code>fmt=custom</code>",
+          "answer": "Proporciones libres definidas al arrastrar tirador"
+        }
+      ],
+      "answer_pool": [
+        "Proporciones medidas de la obra de referencia",
+        "Cuadrado; misma anchura y altura",
+        "Panorámico horizontal (pantalla widescreen)",
+        "Vertical tipo story / móvil",
+        "Ligeramente más ancho que alto (retrato clásico)",
+        "Proporciones libres definidas al arrastrar tirador"
+      ],
+      "category_label": "Geometría SVG y Renderizado"
+    },
+    {
+      "id": "p101",
+      "category": "computation-topology",
+      "type": "essay",
+      "name": "Topología de cómputo: tres caminos",
+      "points": 10,
+      "question": "<p>Neoplastix tiene tres acciones de usuario principales:</p>\n<ol>\n  <li>Cargar un preset de la galería.</li>\n  <li>Arrastrar un tirador de esquina del marco.</li>\n  <li>Crear una composición nueva desde <code>/create/</code>.</li>\n</ol>\n<p><strong>Tarea:</strong> Para cada acción, traza la cadena de cómputo:\n¿de dónde salen los datos?, ¿qué función de <code>packages/matrix</code> se\ninvoca?, ¿cuándo interviene Python y cuándo no?, ¿qué ocurre con el\n<code>CompositionState</code>?</p>\n<p><em>Pista: recuerda que Python solo participa en un momento del ciclo de\nvida del sitio, no en la interacción del usuario. Piensa en qué momento\nse generaron los archivos de <code>public/patterns/</code>.</em></p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/js-modules/",
+      "lesson_label": "S9 · Módulos JavaScript",
+      "generalfeedback": "<p>Revisa el concepto en la lección enlazada y vuelve a formular la respuesta con los términos del curso (no genéricos).</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/js-modules/\" target=\"_blank\" rel=\"noopener noreferrer\">S9 · Módulos JavaScript</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a></p>",
+      "response_lines": 25,
+      "category_label": "Topología de Cómputo"
+    },
+    {
+      "id": "p102",
+      "category": "mondrian-architecture",
+      "type": "essay",
+      "name": "Critique de código con errores",
+      "points": 10,
+      "question": "<p>Un compañero modifica el proyecto Neoplastix con estos cambios:</p>\n<p><strong>Cambio 1</strong> — en <code>packages/matrix/index.js</code>:</p>\n<pre><code>import { derived } from 'svelte/store';\nimport { compositionState } from '../../src/stores.js';\n\nexport const renderPlan = derived(compositionState, ($state) =&gt;\n  calculateGrid($state.params)\n);</code></pre>\n<p><strong>Cambio 2</strong> — en <code>src/pages/index.astro</code>\n(homepage del sitio público):</p>\n<pre><code>---\nconst API = 'http://localhost:8000';\nconst featured = await fetch(`${API}/api/featured`).then(r =&gt; r.json());\n---\n&lt;FeaturedGrid items={featured} /&gt;</code></pre>\n<p><strong>Tarea:</strong></p>\n<ul>\n  <li>Identifica los dos errores arquitectónicos.</li>\n  <li>Explica qué rompe cada uno en la arquitectura del proyecto.</li>\n  <li>Propón la corrección para cada error.</li>\n</ul>\n<p><em>Pista: revisa las restricciones de <code>packages/matrix</code>\n(vanilla ESM) y el rol de FastAPI (módulo M5, solo LAN).</em></p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/react/frameworks-comparative/",
+      "lesson_label": "S15 · Fundamentos y comparación de frameworks",
+      "generalfeedback": "<p>Revisa el concepto en la lección enlazada y vuelve a formular la respuesta con los términos del curso (no genéricos).</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/react/frameworks-comparative/\" target=\"_blank\" rel=\"noopener noreferrer\">S15 · Fundamentos y comparación de frameworks</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a> · <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "response_lines": 25,
+      "category_label": "Arquitectura Mondrian / Neoplastix"
+    },
+    {
+      "id": "r101",
+      "category": "computation-topology",
+      "type": "essay",
+      "name": "Recipe URL: por qué no el SVG entero",
+      "points": 10,
+      "question": "<p>Un compañero propone que la Recipe URL de Neoplastix incluya el SVG\ncompleto codificado en Base64 en el query string, en lugar de solo los\nparámetros del grid (~150 B).</p>\n<p><strong>Tarea:</strong></p>\n<ul>\n  <li>Argumenta por qué la estrategia actual (solo parámetros) es superior.</li>\n  <li>Estima el tamaño de una URL con SVG completo en Base64 y explica\n  los problemas prácticos que causaría.</li>\n  <li>Explica cómo la URL compacta permite la permanencia de impresión\n  (print) sin servidor.</li>\n</ul>\n<p><em>Pista: piensa en los límites de longitud de URL de los navegadores\ny en qué necesita <code>deriveRenderPlan</code> para reconstruir la\ncomposición.</em></p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/primeros-pasos/",
+      "lesson_label": "S2 · Primeros pasos / GitHub Pages",
+      "generalfeedback": "<p>Revisa el concepto en la lección enlazada y vuelve a formular la respuesta con los términos del curso (no genéricos).</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/primeros-pasos/\" target=\"_blank\" rel=\"noopener noreferrer\">S2 · Primeros pasos / GitHub Pages</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/fei/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End I · Deck de repaso de conceptos</a></p>",
+      "response_lines": 25,
+      "category_label": "Topología de Cómputo"
+    }
+  ]
+}

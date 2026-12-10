@@ -37,6 +37,8 @@ status: complete
 
 **Study the concepts before an exam:** [Concept review deck]({{ '/tracks/en/feii/concepts-review/' | relative_url }}), eleven concepts in three steps each (concept, key code, open critical query), plus the FE I → FE II boundary.
 
+**Practice with the training exam (web):** [Front-End II training exam]({{ '/exam/feii-training/' | relative_url }}) — study mode with instant feedback, lesson/deck/lab links. The graded exam is not published online.
+
 ---
 
 ## 🎯 Pedagogical Vision
@@ -213,6 +215,7 @@ AI assistance is integrated following the **[AI Practical Guide]({{ '/methodolog
 ## 🔗 Related Resources
 
 - **[Concept review deck]({{ '/tracks/en/feii/concepts-review/' | relative_url }})** — eleven concepts + FE I→FE II boundary: concept → key code → critical query (exam prep)
+- **[Training exam (web)]({{ '/exam/feii-training/' | relative_url }})** — interactive practice; graded exam is delivered separately
 - **[How to Pass Front-End II]({{ '/tracks/en/feii/how-to-pass-this-track/' | relative_url }})** — grading, deliverables, calendar, resubmission
 - **[AI Declaration & Oral Defence Rubric]({{ '/evaluation/shared/ai-declaration-oral-defence-rubric/' | relative_url }})** — Shared rubric for AI use declarations and oral defences
 - **[Front-End I track]({{ '/tracks/en/fei/' | relative_url }})** — the prerequisite course; FE II opens where it closes

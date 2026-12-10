@@ -36,6 +36,8 @@ hero_tagline: 'Critical coding for a better living.'
 
 **Repasa los conceptos antes del examen:** [Presentación de repaso de conceptos]({{ '/tracks/fei/concepts-review/' | relative_url }}), doce conceptos en tres pasos cada uno: concepto, código clave y pregunta crítica abierta.
 
+**Entrena con el examen de práctica (web):** [Examen de entrenamiento — Front-End I]({{ '/exam/fei-training/' | relative_url }}) — modo estudio con feedback inmediato, enlaces a lecciones, deck y laboratorios. El examen calificado no se publica en línea.
+
 > **Nota sobre idioma de las lecciones:** Este índice y la guía de aprobación están en español. Las **Sesiones 1–13** del semestre 1 y la mayoría de lecciones React (S14–S27) están en `/lessons/es/…`. S17, S24, S28–S29 y el resto siguen la biblioteca canónica en inglés hasta traducción.
 
 ---
@@ -223,6 +225,7 @@ La asistencia IA sigue la **[Guía práctica de IA]({{ '/methodology/es/ai-pract
 ## 🔗 Recursos relacionados
 
 - **[Presentación de repaso de conceptos]({{ '/tracks/fei/concepts-review/' | relative_url }})** — doce conceptos: concepto → código clave → pregunta crítica (prep. examen)
+- **[Examen de entrenamiento (web)]({{ '/exam/fei-training/' | relative_url }})** — práctica interactiva; el examen calificado se entrega por separado
 - **[Cómo aprobar Front-End I]({{ '/tracks/fei/how-to-pass-this-track/' | relative_url }})** — calificación, entregables, calendario, recuperación
 - **[Declaración IA y rúbrica de defensa oral]({{ '/evaluation/shared/ai-declaration-oral-defence-rubric/' | relative_url }})** — Rúbrica compartida para declaraciones de uso de IA y defensas orales
 - **[Secuencia docente React]({{ '/lessons/es/react/' | relative_url }})** — Currículo detallado del semestre 2 con grafo de dependencias

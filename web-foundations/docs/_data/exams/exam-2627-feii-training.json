@@ -1,0 +1,903 @@
+{
+  "metadata": {
+    "title": "Examen Final — Front-End II (Entrenamiento)",
+    "course": "26/27-GDMG-FDW-FEII",
+    "duration_minutes": 90,
+    "total_points": 100,
+    "language": "es",
+    "date_created": "2026-12-08",
+    "author": "Rubén Vega Balbás, PhD",
+    "assessment_mode": "concept",
+    "question_count": 26,
+    "category_counts": {
+      "astro-islands": 5,
+      "ssg-ssr": 2,
+      "pwa": 7,
+      "testing": 4,
+      "ai-review": 3,
+      "performance": 2,
+      "r3f-webgl": 2,
+      "websocket": 1
+    },
+    "published_as": "interactive-training"
+  },
+  "categories": [
+    {
+      "id": "astro-islands",
+      "name": "Arquitectura de Islas Astro",
+      "description": "Islands architecture, directivas client:*, océano estático, multi-framework"
+    },
+    {
+      "id": "ssg-ssr",
+      "name": "SSG vs SSR",
+      "description": "Criterios de decisión entre generación estática y renderizado en servidor"
+    },
+    {
+      "id": "pwa",
+      "name": "PWA y Service Workers",
+      "description": "Estrategias de caché, manifest, instalabilidad, ciclo de vida del SW"
+    },
+    {
+      "id": "testing",
+      "name": "Estrategia de Testing",
+      "description": "Vitest, RTL, Playwright, pirámide/trofeo, CI gate"
+    },
+    {
+      "id": "ai-review",
+      "name": "Revisión de Código con IA",
+      "description": "Flujo human-in-the-loop ACCEPT/REJECT con evidencia"
+    },
+    {
+      "id": "performance",
+      "name": "Rendimiento Web",
+      "description": "Core Web Vitals, presupuestos de rendimiento, optimización"
+    },
+    {
+      "id": "r3f-webgl",
+      "name": "R3F y WebGL",
+      "description": "React Three Fiber, KTX2, transferencia del modelo de componentes a WebGL"
+    },
+    {
+      "id": "websocket",
+      "name": "WebSocket vs REST",
+      "description": "Flujos de datos en tiempo real, IoT, streams con estado"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q101",
+      "category": "astro-islands",
+      "type": "multichoice",
+      "name": "Qué es una isla en Astro",
+      "points": 3,
+      "question": "<p>En Astro, ¿qué se entiende por una «isla» (<em>island</em>)?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/",
+      "lesson_label": "FE II · Unidad 2 · Islas y SSR",
+      "generalfeedback": "<p>Una isla es un componente con JavaScript propio que se hidrata individualmente en un océano de HTML estático.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 2 · Islas y SSR</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Un componente interactivo que se hidrata de forma independiente dentro de una página de HTML estático.",
+          "fraction": 100,
+          "feedback": "Correcto. Una isla es un componente con JavaScript propio que se hidrata individualmente en un océano de HTML estático."
+        },
+        {
+          "text": "Un módulo CSS aislado que encapsula estilos dentro de un shadow DOM creado automáticamente por el compilador de Astro para cada componente.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Las islas de Astro son componentes interactivos hidratados, no módulos CSS ni shadow DOM."
+        },
+        {
+          "text": "Un archivo de configuración <code>.island.yml</code> que define las rutas dinámicas y sus parámetros de generación estática durante el proceso de build.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No existe tal archivo; las islas son componentes con directivas client:*."
+        },
+        {
+          "text": "Un Web Worker dedicado que ejecuta la lógica del componente en un hilo secundario para no bloquear el renderizado principal del navegador del usuario.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Las islas se hidratan en el hilo principal; no usan Web Workers."
+        }
+      ],
+      "category_label": "Arquitectura de Islas Astro"
+    },
+    {
+      "id": "q102",
+      "category": "astro-islands",
+      "type": "multichoice",
+      "name": "Directiva para temporizador urgente",
+      "points": 3,
+      "question": "<p>Tienes un componente <code>&lt;CountdownTimer&gt;</code> que muestra una\ncuenta atrás para el cierre de inscripciones. Debe empezar a contar en cuanto\nel usuario carga la página. Consulta la referencia en\n<code>/lessons/en/feii/unit-2-astro-fundamentals/</code>. ¿Qué directiva usarías?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/",
+      "lesson_label": "FE II · Unidad 2 · Islas y SSR",
+      "generalfeedback": "<p>client:load garantiza hidratación inmediata; el temporizador comienza sin esperas.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 2 · Islas y SSR</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "<code>client:load</code> — hidrata el componente inmediatamente al cargar.",
+          "fraction": 100,
+          "feedback": "Correcto. client:load garantiza hidratación inmediata; el temporizador comienza sin esperas."
+        },
+        {
+          "text": "<code>client:idle</code> — hidrata cuando el navegador esté libre, que normalmente es antes de que el usuario pueda percibir un retraso apreciable en la interfaz.",
+          "fraction": 0,
+          "feedback": "Incorrecto. client:idle puede retrasar la hidratación si hay trabajo pendiente en el hilo principal; no garantiza inmediatez."
+        },
+        {
+          "text": "<code>client:visible</code> — hidrata cuando el componente entra en el viewport del navegador, usando IntersectionObserver para detectar la visibilidad del elemento.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Si el timer está en la parte superior ya es visible, pero la hidratación depende del observer; client:load es más directo."
+        },
+        {
+          "text": "<code>client:only=\"preact\"</code> — omite el SSR para renderizar exclusivamente en cliente y evitar así cualquier posible desincronización de la cuenta atrás entre servidor y cliente.",
+          "fraction": 0,
+          "feedback": "Incorrecto. client:only sacrifica el HTML estático (peor SEO/LCP) y la desincronización no es el problema aquí."
+        }
+      ],
+      "category_label": "Arquitectura de Islas Astro"
+    },
+    {
+      "id": "q103",
+      "category": "astro-islands",
+      "type": "multichoice",
+      "name": "JavaScript enviado sin directiva",
+      "points": 3,
+      "question": "<p>¿Cuánto JavaScript de runtime envía Astro al navegador por un componente\n<code>.astro</code> que <strong>no</strong> tiene ninguna directiva\n<code>client:*</code>?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/",
+      "lesson_label": "FE II · Unidad 2 · Islas y SSR",
+      "generalfeedback": "<p>Sin directiva client:*, Astro solo genera HTML estático; no envía ningún JS al navegador.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 2 · Islas y SSR</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Cero bytes de JS de runtime; el componente se renderiza a HTML estático en build.",
+          "fraction": 100,
+          "feedback": "Correcto. Sin directiva client:*, Astro solo genera HTML estático; no envía ningún JS al navegador."
+        },
+        {
+          "text": "Un polyfill mínimo de 2 KB que permite a Astro detectar si el componente necesitará hidratación posterior mediante el IntersectionObserver global del framework.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Astro no inyecta polyfills en componentes estáticos; zero JS es literal."
+        },
+        {
+          "text": "El runtime completo del framework declarado en la configuración de Astro (React, Vue, etc.), aunque el componente no use interactividad del lado del cliente.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Astro solo envía el runtime de frameworks cuyas islas tienen directiva client:*."
+        },
+        {
+          "text": "Un service worker de 500 bytes que precachea el HTML renderizado del componente para servir la página offline automáticamente sin configuración adicional.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Astro no genera service workers automáticamente; eso requiere un plugin PWA dedicado."
+        }
+      ],
+      "category_label": "Arquitectura de Islas Astro"
+    },
+    {
+      "id": "q104",
+      "category": "astro-islands",
+      "type": "multichoice",
+      "name": "Comunicación entre islas multi-framework",
+      "points": 3,
+      "question": "<p>En una página Astro con una isla React y una isla Svelte que necesitan\ncompartir estado, como se estudia en\n<code>/lessons/en/feii/unit-3-astro-advanced/</code>, ¿cuál es el patrón\nrecomendado?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-3-astro-advanced/",
+      "lesson_label": "FE II · Unidad 3 · Astro avanzado",
+      "generalfeedback": "<p>Tras hidratar, las islas no comparten árbol; hace falta un canal agnóstico (CustomEvents o store externo).</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-3-astro-advanced/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 3 · Astro avanzado</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Pasar props directas del componente React al componente Svelte a través del archivo .astro que los importa, usando la sintaxis estándar de binding.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Las islas son independientes tras el render; los props del .astro se evalúan en build/SSR, no reactivamente en cliente."
+        },
+        {
+          "text": "Usar un mecanismo agnóstico al framework (p. ej. CustomEvents del DOM o un store compartido tipo nanostores) entre islas independientes.",
+          "fraction": 100,
+          "feedback": "Correcto. Tras hidratar, las islas no comparten árbol; hace falta un canal agnóstico (CustomEvents o store externo)."
+        },
+        {
+          "text": "Envolver ambos componentes en un React Context.Provider global que Astro inyecta automáticamente en la raíz del documento para compartir estado entre islas.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Astro no inyecta providers globales; cada isla tiene su propio árbol de componentes aislado."
+        },
+        {
+          "text": "Configurar <code>astro.config.mjs</code> con <code>sharedState: true</code> para habilitar un bus de estado interno que el compilador de Astro genera entre las islas.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No existe sharedState en la configuración de Astro; es una opción fabricada."
+        }
+      ],
+      "category_label": "Arquitectura de Islas Astro"
+    },
+    {
+      "id": "q105",
+      "category": "ssg-ssr",
+      "type": "multichoice",
+      "name": "Cuándo SSG es preferible",
+      "points": 3,
+      "question": "<p>¿En cuál de los siguientes escenarios es más adecuado usar\n<strong>SSG</strong> en lugar de <strong>SSR</strong>?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/",
+      "lesson_label": "FE II · Unidad 2 · Islas y SSR",
+      "generalfeedback": "<p>Contenido estático con alta visita = SSG desde CDN; actualización mensual no justifica SSR.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 2 · Islas y SSR</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Un dashboard de ventas que muestra gráficos actualizados al segundo con datos distintos para cada usuario autenticado del equipo comercial de la empresa.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Datos en tiempo real y personalización por usuario requieren SSR."
+        },
+        {
+          "text": "Una landing page de marketing con contenido fijo que se actualiza mensualmente y recibe 100 000 visitas al día desde campañas publicitarias.",
+          "fraction": 100,
+          "feedback": "Correcto. Contenido estático con alta visita = SSG desde CDN; actualización mensual no justifica SSR."
+        },
+        {
+          "text": "Una red social donde cada usuario ve un feed personalizado con contenido generado por otros usuarios en tiempo real desde múltiples fuentes de datos.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Feeds personalizados en tiempo real requieren SSR o CSR con APIs."
+        },
+        {
+          "text": "Un sistema de ticketing donde cada página muestra el estado actual de un ticket que puede cambiar en cualquier momento por acción de los agentes de soporte.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Estado mutable y en tiempo real requiere SSR o CSR, no SSG."
+        }
+      ],
+      "category_label": "SSG vs SSR"
+    },
+    {
+      "id": "q106",
+      "category": "ssg-ssr",
+      "type": "multichoice",
+      "name": "Revalidación ISR y comentarios en blog",
+      "points": 3,
+      "question": "<p>Un blog generado con SSG implementa ISR para mostrar los comentarios de cada artículo. Los comentarios se moderan antes de publicarse (demora media: 2 horas). El equipo configura <code>revalidate: 3600</code> (1 hora). ¿Qué ocurre con la visibilidad de un comentario recién aprobado para los lectores?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/",
+      "lesson_label": "FE II · Unidad 2 · Islas y SSR",
+      "generalfeedback": "<p>ISR sirve HTML stale hasta la siguiente regeneración; con revalidate=3600 el retraso máximo extra es ~1 h.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 2 · Islas y SSR</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Puede tardar hasta 1 hora adicional en aparecer, porque la página regenerada solo se sirve tras expirar el intervalo de revalidación.",
+          "fraction": 100,
+          "feedback": "Correcto. ISR sirve HTML stale hasta la siguiente regeneración; con revalidate=3600 el retraso máximo extra es ~1 h."
+        },
+        {
+          "text": "ISR duplica internamente cada página del blog en memoria para mantener una versión fresca y una stale, lo que dobla el consumo de RAM del servidor de forma permanente.",
+          "fraction": 0,
+          "feedback": "Incorrecto. ISR sirve la página stale desde disco/CDN y regenera en background; no duplica en RAM."
+        },
+        {
+          "text": "Los crawlers de Google indexarán una versión desactualizada de los comentarios en cada visita, penalizando el ranking del blog de forma severa e irreversible.",
+          "fraction": 0,
+          "feedback": "Incorrecto. 1 h de stale es normal para SEO; Google no penaliza contenido que cambia con retraso moderado."
+        },
+        {
+          "text": "El servidor ejecuta la función de regeneración exactamente cada 3600 segundos para todas las páginas del blog simultáneamente, creando un pico de carga predecible y masivo.",
+          "fraction": 0,
+          "feedback": "Incorrecto. ISR regenera por ruta bajo demanda (en la siguiente petición tras expirar), no en batch simultáneo."
+        }
+      ],
+      "category_label": "SSG vs SSR"
+    },
+    {
+      "id": "q107",
+      "category": "pwa",
+      "type": "multichoice",
+      "name": "Network-first para datos frescos",
+      "points": 3,
+      "question": "<p>¿Cuál es la principal ventaja de la estrategia <strong>network-first</strong>\nfrente a <strong>cache-first</strong> para datos que cambian frecuentemente,\ncomo el estado de un pedido?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/",
+      "lesson_label": "FE II · Unidad 4 · PWA y offline",
+      "generalfeedback": "<p>Network-first prioriza la respuesta del servidor; solo usa caché como fallback offline.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 4 · PWA y offline</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Garantiza que el usuario siempre recibe los datos más frescos del servidor cuando hay conexión disponible.",
+          "fraction": 100,
+          "feedback": "Correcto. Network-first prioriza la respuesta del servidor; solo usa caché como fallback offline."
+        },
+        {
+          "text": "Network-first cifra automáticamente las respuestas antes de almacenarlas en Cache API para proteger los datos del pedido en reposo en el navegador del usuario.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Network-first no cifra nada; Cache API almacena respuestas tal cual, sin cifrado propio."
+        },
+        {
+          "text": "Network-first precompila las respuestas JSON a código binario optimizado antes de pasarlas al hilo principal, reduciendo el tiempo de parsing en dispositivos móviles.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No existe tal precompilación; las respuestas JSON se parsean normalmente en el hilo principal."
+        },
+        {
+          "text": "Network-first envía una cabecera <code>X-SW-Strategy: network</code> al servidor para que este priorice la respuesta con menor latencia de procesamiento en el backend.",
+          "fraction": 0,
+          "feedback": "Incorrecto. El service worker no añade cabeceras de estrategia; la decisión es local del SW, invisible al servidor."
+        }
+      ],
+      "category_label": "PWA y Service Workers"
+    },
+    {
+      "id": "q108",
+      "category": "pwa",
+      "type": "multichoice",
+      "name": "Bug en SW stale-while-revalidate",
+      "points": 3,
+      "question": "<p>Observa esta implementación de stale-while-revalidate en un service worker:</p>\n<pre><code>self.addEventListener('fetch', (event) =&gt; {\n  event.respondWith(\n    caches.open('api-v1').then(cache =&gt;\n      cache.match(event.request).then(cached =&gt; {\n        const fetched = fetch(event.request).then(response =&gt; {\n          cache.put(event.request, response);\n          return response;\n        });\n        return cached || fetched;\n      })\n    )\n  );\n});</code></pre>\n<p>¿Cuál es el bug de este código?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/",
+      "lesson_label": "FE II · Unidad 4 · PWA y offline",
+      "generalfeedback": "<p>Clonar antes de cachear: <code>cache.put(req, response.clone())</code> y devolver la response original intacta.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 4 · PWA y offline</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "<code>cache.put()</code> consume el body del stream; al retornar la misma <code>response</code> después, el body ya está consumido (hay que <code>response.clone()</code> antes del put).",
+          "fraction": 100,
+          "feedback": "Correcto. Clonar antes de cachear: <code>cache.put(req, response.clone())</code> y devolver la response original intacta."
+        },
+        {
+          "text": "Falta <code>await</code> antes de <code>caches.open()</code> porque la Cache Storage API es síncrona por defecto y requiere la keyword async para activar el modo asíncrono.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Cache Storage es asíncrona (Promises); aquí <code>.then()</code> ya maneja esa asincronía — no hace falta await obligatorio."
+        },
+        {
+          "text": "El nombre <code>\"api-v1\"</code> es un identificador reservado por la especificación de Cache API que no puede usarse en cachés creadas por service workers.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No existen nombres reservados en Cache API; cualquier string es un nombre válido de caché."
+        },
+        {
+          "text": "<code>event.respondWith()</code> requiere que la Promise se resuelva en menos de 500 ms según la especificación del Service Worker; si excede ese tiempo, el navegador cancela.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No existe un timeout de 500 ms en respondWith(); la Promise se espera hasta que se resuelva o rechace."
+        }
+      ],
+      "category_label": "PWA y Service Workers"
+    },
+    {
+      "id": "q109",
+      "category": "pwa",
+      "type": "multichoice",
+      "name": "Requisito HTTPS para manifest",
+      "points": 3,
+      "question": "<p>¿Cuál de las siguientes condiciones es necesaria para que un navegador\nmuestre el prompt de instalación de una PWA?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/",
+      "lesson_label": "FE II · Unidad 4 · PWA y offline",
+      "generalfeedback": "<p>HTTPS (o localhost) + SW activo + manifest válido son los requisitos técnicos mínimos de instalabilidad; el prompt sigue siendo decisión del navegador.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 4 · PWA y offline</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "El sitio debe servirse bajo HTTPS (o localhost en desarrollo), tener un service worker registrado y activo, y un web app manifest válido.",
+          "fraction": 100,
+          "feedback": "Correcto. HTTPS (o localhost) + SW activo + manifest válido son los requisitos técnicos mínimos de instalabilidad; el prompt sigue siendo decisión del navegador."
+        },
+        {
+          "text": "El manifest debe incluir un campo <code>install_prompt: true</code> que habilita explícitamente el diálogo de instalación del navegador para la aplicación web.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No existe install_prompt en el manifest; el navegador decide automáticamente cuándo mostrar el prompt."
+        },
+        {
+          "text": "La página debe haber sido visitada al menos 5 veces en los últimos 30 días, ya que los navegadores usan un umbral de engagement antes de ofrecer la instalación.",
+          "fraction": 0,
+          "feedback": "Incorrecto. El engagement puede influir en la heurística del navegador para mostrar el prompt, pero no es un requisito técnico de instalabilidad de la especificación."
+        },
+        {
+          "text": "El service worker debe tener un tamaño máximo de 1 MB según la especificación de PWA; scripts mayores desactivan la opción de instalación automáticamente.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No hay límite de 1 MB para service workers en ninguna especificación de PWA."
+        }
+      ],
+      "category_label": "PWA y Service Workers"
+    },
+    {
+      "id": "q110",
+      "category": "pwa",
+      "type": "multichoice",
+      "name": "Evento activate del SW",
+      "points": 3,
+      "question": "<p>¿Para qué se usa típicamente el evento <code>activate</code> en el ciclo\nde vida de un service worker?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/",
+      "lesson_label": "FE II · Unidad 4 · PWA y offline",
+      "generalfeedback": "<p>activate es el momento adecuado para borrar cachés obsoletas y reclamar clientes.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 4 · PWA y offline</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Para limpiar cachés antiguas de versiones previas del service worker que ya no son necesarias para la aplicación.",
+          "fraction": 100,
+          "feedback": "Correcto. activate es el momento adecuado para borrar cachés obsoletas y reclamar clientes."
+        },
+        {
+          "text": "Para registrar las rutas de la aplicación que el service worker debe interceptar, usando un método <code>self.registerRoutes()</code> disponible solo en la fase de activación.",
+          "fraction": 0,
+          "feedback": "Incorrecto. self.registerRoutes() no existe; el SW intercepta todo fetch dentro de su scope por defecto."
+        },
+        {
+          "text": "Para precargar todos los assets de la aplicación en la Cache API antes de que el usuario navegue a cualquier página, garantizando disponibilidad offline inmediata.",
+          "fraction": 0,
+          "feedback": "Incorrecto. El precaching ocurre en el evento install, no en activate."
+        },
+        {
+          "text": "Para negociar con el servidor la versión del protocolo de comunicación que usará el service worker durante su período de vida activo en el navegador del usuario.",
+          "fraction": 0,
+          "feedback": "Incorrecto. El SW no negocia protocolos; usa HTTP estándar mediante fetch."
+        }
+      ],
+      "category_label": "PWA y Service Workers"
+    },
+    {
+      "id": "q111",
+      "category": "testing",
+      "type": "multichoice",
+      "name": "Test de integración con RTL para formulario",
+      "points": 3,
+      "question": "<p>Un formulario de contacto tiene validación en cliente, envía datos a una API\ny muestra un mensaje de confirmación. Según la lección\n<code>/lessons/en/feii/unit-5-testing-strategy/</code>, ¿qué capa de testing\nes más adecuada para verificar este flujo completo dentro del componente?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-5-testing-strategy/",
+      "lesson_label": "FE II · Unit 5 · Testing strategy",
+      "generalfeedback": "<p>RTL permite testear el flujo completo del componente con APIs mockeadas en jsdom.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-5-testing-strategy/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unit 5 · Testing strategy</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Un test unitario con Vitest que valida cada función del formulario de forma aislada: validación, fetch y renderizado del mensaje en funciones separadas.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Tests unitarios aislados no verifican la integración entre validación, envío y feedback visual."
+        },
+        {
+          "text": "Un test de integración con RTL que simula el llenado del formulario, mockea la API y verifica el mensaje de confirmación en el DOM.",
+          "fraction": 100,
+          "feedback": "Correcto. RTL permite testear el flujo completo del componente con APIs mockeadas en jsdom."
+        },
+        {
+          "text": "Un test e2e con Playwright que abre el formulario en un navegador real, escribe datos reales y verifica la respuesta del servidor de producción sin ningún mock.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Playwright con servidor real es un e2e costoso y frágil para un componente; RTL con mock es más eficiente."
+        },
+        {
+          "text": "Un snapshot test que captura el HTML del formulario antes y después del envío, comparando ambos snapshots para detectar cambios en la estructura del DOM completa.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Snapshots no validan comportamiento funcional; solo detectan cambios estructurales del HTML."
+        }
+      ],
+      "category_label": "Estrategia de Testing"
+    },
+    {
+      "id": "q112",
+      "category": "testing",
+      "type": "multichoice",
+      "name": "Vitest vs Playwright en la pirámide",
+      "points": 3,
+      "question": "<p>Según el modelo de la pirámide de testing, ¿por qué deberían existir\n<strong>más</strong> tests de Vitest que de Playwright en un proyecto?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-5-testing-strategy/",
+      "lesson_label": "FE II · Unit 5 · Testing strategy",
+      "generalfeedback": "<p>Tests unitarios son rápidos y baratos; forman la base ancha de la pirámide.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-5-testing-strategy/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unit 5 · Testing strategy</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Vitest ejecuta tests en memoria sin navegador, con ciclos de feedback de milisegundos, lo que permite cubrir más casos con menor coste.",
+          "fraction": 100,
+          "feedback": "Correcto. Tests unitarios son rápidos y baratos; forman la base ancha de la pirámide."
+        },
+        {
+          "text": "Vitest tiene mejor integración con GitHub Actions que Playwright, ya que Playwright requiere una licencia de pago para ejecutarse en entornos de CI/CD en la nube.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Playwright es open-source y gratuito en CI; la razón es el coste de ejecución (tiempo, recursos), no licencias."
+        },
+        {
+          "text": "Playwright no puede ejecutar tests en paralelo, mientras que Vitest usa hilos de worker nativos que permiten distribuir tests entre todos los cores del procesador.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Playwright sí ejecuta tests en paralelo; ambos soportan paralelismo."
+        },
+        {
+          "text": "Los tests de Playwright requieren que el diseñador apruebe manualmente cada snapshot visual antes de integrar el código, lo que ralentiza el flujo de trabajo del equipo.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Playwright no requiere aprobación manual de snapshots; eso es un flujo opcional de visual regression."
+        }
+      ],
+      "category_label": "Estrategia de Testing"
+    },
+    {
+      "id": "q113",
+      "category": "testing",
+      "type": "multichoice",
+      "name": "Playwright como CI gate",
+      "points": 3,
+      "question": "<p>El equipo configura Playwright como <strong>CI gate</strong>: si los tests\ne2e fallan, el merge a <code>main</code> se bloquea. ¿Cuál es el principal\nriesgo de esta decisión?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-5-testing-strategy/",
+      "lesson_label": "FE II · Unit 5 · Testing strategy",
+      "generalfeedback": "<p>Flakiness y lentitud son los riesgos principales de e2e como gate; requieren retries y buena infraestructura.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-5-testing-strategy/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unit 5 · Testing strategy</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Los tests e2e son inherentemente lentos y más propensos a flakiness, lo que puede bloquear merges legítimos por fallos intermitentes.",
+          "fraction": 100,
+          "feedback": "Correcto. Flakiness y lentitud son los riesgos principales de e2e como gate; requieren retries y buena infraestructura."
+        },
+        {
+          "text": "Playwright consume la cuota de API de GitHub Actions más rápido que otros frameworks de testing porque ejecuta un proceso de navegador por cada test individual del suite.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No existe una cuota de API específica por proceso; el coste es en minutos de CI, no en llamadas a API."
+        },
+        {
+          "text": "Los tests de Playwright no pueden ejecutarse en contenedores Docker, lo que obliga al equipo a usar runners dedicados con GPU y sistema de ventanas gráfico completo.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Playwright funciona perfectamente en Docker con modo headless, sin GPU ni display."
+        },
+        {
+          "text": "Playwright modifica el archivo <code>package-lock.json</code> cada vez que se ejecuta, generando conflictos de merge constantes en el repositorio del equipo.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Playwright no modifica lockfiles al ejecutar tests."
+        }
+      ],
+      "category_label": "Estrategia de Testing"
+    },
+    {
+      "id": "q114",
+      "category": "ai-review",
+      "type": "multichoice",
+      "name": "Qué NO es evidencia para ACCEPT",
+      "points": 3,
+      "question": "<p>En el flujo Oliveira de revisión de código con IA, ¿cuál de las siguientes\n<strong>NO</strong> es evidencia válida para justificar un ACCEPT?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-6-ai-code-review/",
+      "lesson_label": "FE II · Unit 6 · AI code review",
+      "generalfeedback": "<p>esto NO es evidencia válida. La percepción subjetiva y las estadísticas del modelo no sustituyen la verificación funcional concreta.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-6-ai-code-review/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unit 6 · AI code review</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "«El código compila, pasa los tests existentes y no introduce dependencias nuevas no aprobadas en el proyecto.»",
+          "fraction": 0,
+          "feedback": "Incorrecto (es evidencia válida). Compilación + tests + auditoría de dependencias es evidencia sólida para ACCEPT."
+        },
+        {
+          "text": "«He verificado manualmente que la sugerencia produce la salida esperada en los tres casos de uso principales del componente.»",
+          "fraction": 0,
+          "feedback": "Incorrecto (es evidencia válida). Verificación manual con casos concretos es evidencia empírica legítima."
+        },
+        {
+          "text": "«El código parece correcto y el modelo de IA tiene una tasa de acierto del 95% según su documentación oficial.»",
+          "fraction": 100,
+          "feedback": "Correcto — esto NO es evidencia válida. La percepción subjetiva y las estadísticas del modelo no sustituyen la verificación funcional concreta."
+        },
+        {
+          "text": "«La sugerencia coincide con el patrón establecido en la guía de estilo del proyecto y no contradice la documentación oficial de la librería utilizada.»",
+          "fraction": 0,
+          "feedback": "Incorrecto (es evidencia válida). Consistencia con guías de estilo y documentación oficial es una verificación legítima."
+        }
+      ],
+      "category_label": "Revisión de Código con IA"
+    },
+    {
+      "id": "q115",
+      "category": "ai-review",
+      "type": "multichoice",
+      "name": "Sugerencia IA — forEach vs map",
+      "points": 3,
+      "question": "<p>Un asistente IA sugiere reemplazar este código en un componente React:</p>\n<pre><code>// Código original\nconst names = users.map(u =&gt; u.name);\n\n// Sugerencia del asistente\nconst names = [];\nusers.forEach(u =&gt; names.push(u.name));</code></pre>\n<p>¿Cuál es la evaluación correcta?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-6-ai-code-review/",
+      "lesson_label": "FE II · Unit 6 · AI code review",
+      "generalfeedback": "<p>map es idiomático, declarativo y no tiene peor rendimiento; reemplazarlo por forEach + push pierde legibilidad sin beneficio.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-6-ai-code-review/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unit 6 · AI code review</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "ACCEPT: forEach con push es más eficiente que map en arrays grandes porque evita la creación de un array intermedio durante la transformación de los datos.",
+          "fraction": 0,
+          "feedback": "Incorrecto. map no crea un array intermedio extra; ambos crean un array resultado. map es más idiomático y legible en contexto funcional."
+        },
+        {
+          "text": "REJECT: introduce mutación innecesaria y pierde la expresividad declarativa de map sin ganancia de rendimiento.",
+          "fraction": 100,
+          "feedback": "Correcto. map es idiomático, declarativo y no tiene peor rendimiento; reemplazarlo por forEach + push pierde legibilidad sin beneficio."
+        },
+        {
+          "text": "ACCEPT: forEach es preferible en React porque map dispara un re-render adicional del componente cada vez que se invoca dentro del ciclo de vida del componente.",
+          "fraction": 0,
+          "feedback": "Incorrecto. map no dispara re-renders; es una operación de transformación de datos pura, sin relación con el ciclo de vida de React."
+        },
+        {
+          "text": "REJECT: forEach es un método deprecado en ES2025 que será eliminado en la próxima versión del estándar ECMAScript a favor de for...of obligatorio.",
+          "fraction": 0,
+          "feedback": "Incorrecto. forEach no está deprecado ni ha sido eliminado; es un método estable de Array.prototype."
+        }
+      ],
+      "category_label": "Revisión de Código con IA"
+    },
+    {
+      "id": "q116",
+      "category": "performance",
+      "type": "multichoice",
+      "name": "Qué mide INP",
+      "points": 3,
+      "question": "<p>¿Qué mide la métrica <strong>Interaction to Next Paint (INP)</strong> de\nCore Web Vitals?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-7-performance/",
+      "lesson_label": "FE II · Unit 7 · Performance",
+      "generalfeedback": "<p>INP mide la latencia de respuesta visual a interacciones del usuario a lo largo de toda la vida de la página.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-7-performance/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unit 7 · Performance</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "El tiempo entre una interacción del usuario (clic, teclado, toque) y la siguiente actualización visual del navegador en pantalla.",
+          "fraction": 100,
+          "feedback": "Correcto. INP mide la latencia de respuesta visual a interacciones del usuario a lo largo de toda la vida de la página."
+        },
+        {
+          "text": "El tiempo desde que el navegador recibe el primer byte HTML hasta que renderiza el primer píxel de contenido significativo en el viewport del usuario.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Eso describe una mezcla de TTFB y FCP, no INP."
+        },
+        {
+          "text": "La diferencia de tiempo entre la primera y la segunda pintura de contenido (First Paint y Second Paint) que el navegador realiza durante la carga inicial de la página.",
+          "fraction": 0,
+          "feedback": "Incorrecto. No existe una métrica \"Second Paint\"; INP mide latencia de interacción, no de pinturas de carga."
+        },
+        {
+          "text": "El número total de repintados (repaints) que el navegador ejecuta durante los primeros 10 segundos después de la carga completa de la página web.",
+          "fraction": 0,
+          "feedback": "Incorrecto. INP no cuenta repaints; mide la latencia de respuesta a interacciones del usuario."
+        }
+      ],
+      "category_label": "Rendimiento Web"
+    },
+    {
+      "id": "q117",
+      "category": "performance",
+      "type": "multichoice",
+      "name": "CLS causado por imagen sin dimensiones",
+      "points": 3,
+      "question": "<p>Una página tiene un CLS de 0.35 (mal). La causa principal es una imagen\nsin atributos <code>width</code> y <code>height</code> que empuja el texto\nhacia abajo al cargarse. ¿Cuál es la solución más directa?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-7-performance/",
+      "lesson_label": "FE II · Unit 7 · Performance",
+      "generalfeedback": "<p>Con width/height explícitos, el navegador calcula el aspect ratio y reserva espacio, eliminando el layout shift.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-7-performance/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unit 7 · Performance</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Añadir <code>loading=\"lazy\"</code> a la imagen para que el navegador reserve el espacio antes de descargarla desde el servidor remoto.",
+          "fraction": 0,
+          "feedback": "Incorrecto. lazy loading no reserva espacio; retrasa la descarga. Sin dimensiones explícitas, el shift seguirá ocurriendo."
+        },
+        {
+          "text": "Incluir los atributos <code>width</code> y <code>height</code> en el <code>&lt;img&gt;</code> para que el navegador reserve el espacio antes de la descarga.",
+          "fraction": 100,
+          "feedback": "Correcto. Con width/height explícitos, el navegador calcula el aspect ratio y reserva espacio, eliminando el layout shift."
+        },
+        {
+          "text": "Mover la imagen a un Web Worker con <code>createImageBitmap()</code> para decodificarla fuera del hilo principal y evitar que bloquee el cálculo del layout.",
+          "fraction": 0,
+          "feedback": "Incorrecto. El problema es la falta de dimensiones, no la decodificación; Web Workers no solucionan CLS."
+        },
+        {
+          "text": "Configurar <code>content-visibility: auto</code> en el CSS del contenedor de la imagen para que el navegador omita el renderizado del área hasta que sea visible.",
+          "fraction": 0,
+          "feedback": "Incorrecto. content-visibility: auto puede causar aún más CLS si no se combina con contain-intrinsic-size; no resuelve la causa raíz."
+        }
+      ],
+      "category_label": "Rendimiento Web"
+    },
+    {
+      "id": "q118",
+      "category": "r3f-webgl",
+      "type": "multichoice",
+      "name": "Componente Canvas en R3F",
+      "points": 3,
+      "question": "<p>En React Three Fiber, ¿cuál es la función del componente\n<code>&lt;Canvas&gt;</code>?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-8-r3f-fundamentals/",
+      "lesson_label": "FE II · Unit 8 · React Three Fiber",
+      "generalfeedback": "<p><Canvas> inicializa Three.js (renderer, scene, camera) y conecta el fiber reconciler de React al scene graph.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-8-r3f-fundamentals/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unit 8 · React Three Fiber</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a> · <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Crea un contexto WebGL, un scene graph y un render loop, integrándolos en el reconciler de React como raíz del árbol 3D.",
+          "fraction": 100,
+          "feedback": "Correcto. <Canvas> inicializa Three.js (renderer, scene, camera) y conecta el fiber reconciler de React al scene graph."
+        },
+        {
+          "text": "Renderiza un elemento <code>&lt;canvas&gt;</code> HTML estándar con API Canvas 2D que R3F extiende mediante un polyfill para simular operaciones WebGL en navegadores antiguos.",
+          "fraction": 0,
+          "feedback": "Incorrecto. R3F usa WebGL nativo (WebGLRenderer de Three.js), no Canvas 2D ni polyfills."
+        },
+        {
+          "text": "Genera un <code>&lt;iframe&gt;</code> aislado donde Three.js se ejecuta en un contexto separado para evitar conflictos de estilos CSS y estado global con React.",
+          "fraction": 0,
+          "feedback": "Incorrecto. <Canvas> no usa iframes; renderiza directamente un <canvas> WebGL en el DOM."
+        },
+        {
+          "text": "Compila los componentes JSX declarativos del árbol 3D a llamadas imperativas de Three.js en tiempo de build, generando un bundle optimizado sin overhead de React en producción.",
+          "fraction": 0,
+          "feedback": "Incorrecto. R3F reconcilia en runtime (como React DOM), no en build time; los componentes JSX se interpretan en cada render."
+        }
+      ],
+      "category_label": "R3F y WebGL"
+    },
+    {
+      "id": "q119",
+      "category": "r3f-webgl",
+      "type": "multichoice",
+      "name": "UASTC vs ETC1S — cuándo UASTC",
+      "points": 3,
+      "question": "<p>Según la lección <code>/lessons/en/feii/ktx2-basis/</code>, ¿en qué\nescenario es preferible usar <strong>UASTC</strong> sobre ETC1S para una\ntextura KTX2?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/ktx2-basis/",
+      "lesson_label": "FE II · KTX2/Basis",
+      "generalfeedback": "<p>UASTC preserva calidad para texturas detalladas; archivos mayores pero transcodificación GPU rápida y alta fidelidad.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/ktx2-basis/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · KTX2/Basis</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "Cuando se distribuyen miles de texturas de baja resolución por red móvil 3G, priorizando el menor tamaño de descarga posible sobre la calidad final.",
+          "fraction": 0,
+          "feedback": "Incorrecto. Para mínimo tamaño de descarga, ETC1S es la mejor opción."
+        },
+        {
+          "text": "Cuando la textura requiere alta fidelidad visual (normal maps, materiales PBR detallados) y el tamaño de archivo es secundario.",
+          "fraction": 100,
+          "feedback": "Correcto. UASTC preserva calidad para texturas detalladas; archivos mayores pero transcodificación GPU rápida y alta fidelidad."
+        },
+        {
+          "text": "Cuando el navegador del usuario no soporta WebGL2 y necesita un formato compatible con la API Canvas 2D como fallback automático de renderizado.",
+          "fraction": 0,
+          "feedback": "Incorrecto. UASTC no es un fallback para Canvas 2D; requiere WebGL para transcodificarse a formatos GPU nativos."
+        },
+        {
+          "text": "Cuando se necesita animar la textura frame a frame, ya que UASTC incluye un codec de video integrado que permite reproducir secuencias de texturas a 60 fps.",
+          "fraction": 0,
+          "feedback": "Incorrecto. UASTC es un formato de textura estática; no incluye un codec de video ni animación de frames."
+        }
+      ],
+      "category_label": "R3F y WebGL"
+    },
+    {
+      "id": "q120",
+      "category": "websocket",
+      "type": "multichoice",
+      "name": "Ventaja de WebSocket sobre polling REST",
+      "points": 3,
+      "question": "<p>Un panel IoT muestra lecturas de sensores usando el endpoint\n<code>ws://localhost:8000/device-stream</code> con esquema\n<code>{ deviceId, sensorType, value, timestamp }</code>. ¿Cuál es la ventaja\nprincipal de WebSocket sobre polling REST cada segundo para este caso?</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-10-iot-python-backend/",
+      "lesson_label": "FE II · Unit 10 · IoT / WebSocket",
+      "generalfeedback": "<p>Una conexión persistente evita el handshake HTTP repetido y permite push del servidor en tiempo real.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-10-iot-python-backend/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unit 10 · IoT / WebSocket</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Visualizador 3D Rust/Wasm · en vivo</a> · <a href=\"https://github.com/ruvebal/rust-wasm-music-visualizer\" target=\"_blank\" rel=\"noopener noreferrer\">rust-wasm-music-visualizer · GitHub</a> · <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/en/udit/rust-wasm-music-visualizer/\" target=\"_blank\" rel=\"noopener noreferrer\">Ruta de estudio · Visualizador musical Rust/Wasm</a></p>",
+      "single": true,
+      "answers": [
+        {
+          "text": "WebSocket mantiene una conexión persistente bidireccional que elimina el overhead de establecer una nueva conexión HTTP por cada lectura.",
+          "fraction": 100,
+          "feedback": "Correcto. Una conexión persistente evita el handshake HTTP repetido y permite push del servidor en tiempo real."
+        },
+        {
+          "text": "WebSocket cifra los datos automáticamente con TLS 1.3 sin necesidad de configurar HTTPS, ya que el protocolo incluye cifrado nativo en la especificación base.",
+          "fraction": 0,
+          "feedback": "Incorrecto. ws:// no es cifrado; wss:// usa TLS, igual que HTTPS. No hay cifrado nativo extra."
+        },
+        {
+          "text": "WebSocket comprime los mensajes JSON a formato binario MessagePack de forma automática, reduciendo el ancho de banda utilizado por cada lectura del sensor IoT.",
+          "fraction": 0,
+          "feedback": "Incorrecto. WebSocket no convierte JSON a MessagePack automáticamente; la compresión per-message (permessage-deflate) es una extensión opcional."
+        },
+        {
+          "text": "WebSocket permite al navegador priorizar los mensajes de sensores sobre otras peticiones HTTP de la página mediante un mecanismo de QoS integrado en el protocolo.",
+          "fraction": 0,
+          "feedback": "Incorrecto. WebSocket no tiene QoS integrado; la priorización de tráfico depende del sistema operativo y la red."
+        }
+      ],
+      "category_label": "WebSocket vs REST"
+    },
+    {
+      "id": "q121",
+      "category": "testing",
+      "type": "truefalse",
+      "name": "RTL usa jsdom, no navegador real",
+      "points": 2,
+      "question": "<p>React Testing Library ejecuta los tests en <code>jsdom</code>, un entorno\nsimulado de DOM, y <strong>no</strong> en un navegador real con motor de\nrenderizado completo.</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-5-testing-strategy/",
+      "lesson_label": "FE II · Unit 5 · Testing strategy",
+      "generalfeedback": "<p>RTL renderiza en jsdom (o happy-dom), que simula el DOM del navegador sin motor de rendering completo.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-5-testing-strategy/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unit 5 · Testing strategy</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "correct": true,
+      "answers": [
+        {
+          "text": "Verdadero",
+          "fraction": 100,
+          "feedback": "Correcto. RTL renderiza en jsdom (o happy-dom), que simula el DOM del navegador sin motor de rendering completo."
+        },
+        {
+          "text": "Falso",
+          "fraction": 0,
+          "feedback": "Incorrecto. RTL sí usa jsdom, no un navegador real; esa es la diferencia clave con Playwright."
+        }
+      ],
+      "category_label": "Estrategia de Testing"
+    },
+    {
+      "id": "q122",
+      "category": "pwa",
+      "type": "truefalse",
+      "name": "PWA requiere HTTPS para instalabilidad",
+      "points": 2,
+      "question": "<p>Para que una PWA sea instalable, el sitio debe servirse bajo HTTPS;\nla única excepción es <code>localhost</code> durante el desarrollo local.</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/",
+      "lesson_label": "FE II · Unidad 4 · PWA y offline",
+      "generalfeedback": "<p>Los navegadores exigen HTTPS para service workers y por tanto para instalabilidad; localhost es la excepción de desarrollo.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 4 · PWA y offline</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "correct": true,
+      "answers": [
+        {
+          "text": "Verdadero",
+          "fraction": 100,
+          "feedback": "Correcto. Los navegadores exigen HTTPS para service workers y por tanto para instalabilidad; localhost es la excepción de desarrollo."
+        },
+        {
+          "text": "Falso",
+          "fraction": 0,
+          "feedback": "Incorrecto. HTTPS es obligatorio para service workers y PWA instalables; localhost es la única excepción aceptada."
+        }
+      ],
+      "category_label": "PWA y Service Workers"
+    },
+    {
+      "id": "q123",
+      "category": "pwa",
+      "type": "matching",
+      "name": "Patrones de Service Worker → recurso",
+      "points": 6,
+      "question": "<p>Empareja cada patrón de fetch del service worker con el tipo de recurso más adecuado.</p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/",
+      "lesson_label": "FE II · Unidad 4 · PWA y offline",
+      "generalfeedback": "<p>Cada premisa se corresponde con la definición del concepto en la lección; revisa el vocabulario del curso antes de reintentar.</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 4 · PWA y offline</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "subquestions": [
+        {
+          "premise": "Fuentes tipográficas versionadas que rara vez cambian",
+          "answer": "Cache-first"
+        },
+        {
+          "premise": "Datos de un API de cotizaciones bursátiles en tiempo real",
+          "answer": "Network-first"
+        },
+        {
+          "premise": "Avatar del usuario que puede actualizarse ocasionalmente",
+          "answer": "Stale-while-revalidate"
+        },
+        {
+          "premise": "Script de analytics de terceros cargado desde CDN externa",
+          "answer": "Network-only"
+        },
+        {
+          "premise": "HTML de la app shell para funcionamiento offline",
+          "answer": "Precache (install event)"
+        },
+        {
+          "premise": "Respuesta personalizada cuando todo falla (offline page)",
+          "answer": "Fallback offline"
+        }
+      ],
+      "answer_pool": [
+        "Cache-first",
+        "Network-first",
+        "Stale-while-revalidate",
+        "Network-only",
+        "Precache (install event)",
+        "Fallback offline"
+      ],
+      "category_label": "PWA y Service Workers"
+    },
+    {
+      "id": "p101",
+      "category": "astro-islands",
+      "type": "essay",
+      "name": "Isla vs estático en blog con comentarios",
+      "points": 10,
+      "question": "<p>Estás construyendo un blog con Astro que tiene los siguientes elementos\nen cada página de artículo:</p>\n<ul>\n  <li>El cuerpo del artículo (Markdown renderizado a HTML).</li>\n  <li>Un componente <code>&lt;TableOfContents&gt;</code> que resalta la sección\n  actual al hacer scroll.</li>\n  <li>Un formulario de comentarios con validación en cliente.</li>\n  <li>Un sidebar con enlaces a artículos relacionados (contenido estático).</li>\n</ul>\n<p><strong>Tarea:</strong> Para cada elemento, decide si debe ser una isla o\nquedarse como HTML estático. Indica la directiva <code>client:*</code> si aplica,\njustifica la elección y muestra un fragmento de código <code>.astro</code>\ncon la composición de la página.</p>\n<p><em>Pista: piensa en cuándo necesita el usuario la interactividad de cada\nelemento.</em></p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/",
+      "lesson_label": "FE II · Unidad 2 · Islas y SSR",
+      "generalfeedback": "<p>Revisa el concepto en la lección enlazada y vuelve a formular la respuesta con los términos del curso (no genéricos).</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-2-astro-fundamentals/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 2 · Islas y SSR</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>\n<p>Práctica: <a href=\"https://ruvebal.github.io/feii-album-covers/\" target=\"_blank\" rel=\"noopener noreferrer\">Portadas FE II · en vivo</a> · <a href=\"https://github.com/ruvebal/feii-album-covers\" target=\"_blank\" rel=\"noopener noreferrer\">feii-album-covers · GitHub</a></p>",
+      "response_lines": 25,
+      "category_label": "Arquitectura de Islas Astro"
+    },
+    {
+      "id": "p102",
+      "category": "pwa",
+      "type": "essay",
+      "name": "Caché para app de noticias offline",
+      "points": 10,
+      "question": "<p>Tu PWA es una aplicación de noticias que permite lectura offline. Los\nrequisitos son:</p>\n<ul>\n  <li>Los artículos ya leídos deben estar disponibles offline.</li>\n  <li>La portada con los titulares debe mostrar contenido reciente cuando hay red.</li>\n  <li>Las imágenes de los artículos deben cargarse rápido en visitas repetidas.</li>\n</ul>\n<p><strong>Tarea:</strong></p>\n<ul>\n  <li>Asigna una estrategia de caché (cache-first, network-first,\n  stale-while-revalidate) a cada tipo de recurso y justifícala.</li>\n  <li>Explica cómo gestionarías el límite de almacenamiento: ¿qué ocurre cuando\n  la caché se llena?</li>\n  <li>Describe qué feedback visual ofreces al usuario cuando está offline y\n  navega a un artículo no cacheado.</li>\n</ul>\n<p><em>Pista: recuerda que la portada necesita frescura mientras que los\nartículos leídos priorizan disponibilidad.</em></p>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/",
+      "lesson_label": "FE II · Unidad 4 · PWA y offline",
+      "generalfeedback": "<p>Revisa el concepto en la lección enlazada y vuelve a formular la respuesta con los términos del curso (no genéricos).</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/es/feii/unit-4-pwa-offline/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unidad 4 · PWA y offline</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "response_lines": 25,
+      "category_label": "PWA y Service Workers"
+    },
+    {
+      "id": "r101",
+      "category": "ai-review",
+      "type": "essay",
+      "name": "Critique de sugerencia IA — async/await",
+      "points": 10,
+      "question": "<p>Un asistente IA sugiere el siguiente cambio en una función de un servicio\nde datos:</p>\n<pre><code>// Sugerencia del asistente IA:\n// \"Puedes mejorar el rendimiento haciendo las llamadas\n//  en paralelo con Promise.all, ya que await secuencial\n//  es siempre más lento.\"\n\n// Código original\nasync function loadDashboard(userId) {\n  const profile = await fetchProfile(userId);\n  const orders = await fetchOrders(profile.accountId);\n  const recs = await fetchRecommendations(profile.preferences);\n  return { profile, orders, recs };\n}\n\n// Código sugerido\nasync function loadDashboard(userId) {\n  const [profile, orders, recs] = await Promise.all([\n    fetchProfile(userId),\n    fetchOrders(userId),\n    fetchRecommendations(userId),\n  ]);\n  return { profile, orders, recs };\n}</code></pre>\n<p><strong>Tarea:</strong></p>\n<ul>\n  <li>Evalúa la sugerencia: ¿ACCEPT o REJECT? Justifica tu decisión.</li>\n  <li>Identifica los errores que introduce el código sugerido.</li>\n  <li>Si REJECT, propón una versión corregida que aproveche la paralelización\n  donde sea seguro hacerlo.</li>\n</ul>",
+      "lesson_ref": "https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-6-ai-code-review/",
+      "lesson_label": "FE II · Unit 6 · AI code review",
+      "generalfeedback": "<p>Revisa el concepto en la lección enlazada y vuelve a formular la respuesta con los términos del curso (no genéricos).</p>\n<p>Lección: <a href=\"https://ruvebal.github.io/web-atelier-udit/lessons/en/feii/unit-6-ai-code-review/\" target=\"_blank\" rel=\"noopener noreferrer\">FE II · Unit 6 · AI code review</a></p>\n<p>Deck de repaso: <a href=\"https://ruvebal.github.io/web-atelier-udit/tracks/feii/concepts-review/\" target=\"_blank\" rel=\"noopener noreferrer\">Front-End II · Deck de repaso de conceptos</a></p>",
+      "response_lines": 25,
+      "category_label": "Revisión de Código con IA"
+    }
+  ]
+}
