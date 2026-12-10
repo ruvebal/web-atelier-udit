@@ -394,6 +394,17 @@ body.cr-deck--feii .cr-steps i {
 	margin-top: 0.25em;
 }
 
+.cr-deck .reveal .cr-source--practice {
+	margin-top: 0.75rem;
+}
+
+.cr-deck .reveal .cr-practice-labs h3 {
+	margin: 1rem 0 0.35rem;
+	color: rgb(var(--cr-concept));
+	font-size: 0.78em;
+	font-weight: 700;
+}
+
 /* Background-only mode: forged art fills the viewport; B toggles chrome back. */
 .cr-bg-toggle {
 	position: fixed;
