@@ -19,6 +19,9 @@ export const LOOP_PERIOD: f64 = 9.0;
 export const FACET_STAGGER: f64 = 0.5;
 export const SEPARATION_DIST: f64 = 0.1;
 export const SELECT_OFFSET_Z: f64 = 0.08;
+// Rest-plane stack (≥ 1 SVG px in model space: viewBox max 1024 → 1/1024).
+// Applied outside extrusion collapse so fronts never share one Z cota.
+export const FACET_STACK_Z: f64 = 1.0 / 1024.0;
 export const EXTRUDE_START: f64 = 0.1;
 export const EXTRUDE_SPAN: f64 = 0.32;
 // Keep the frontal view until the last staggered facet reaches full depth.
@@ -306,10 +309,11 @@ export function computeCamera(
     }
     let halfHeight: f64 = Math.max(maxVY, maxVX / aspect) * FIT_MARGIN;
     // The near margin must clear every toward-camera displacement the scene
-    // can apply on top of the raw bounds: the selection pop (SELECT_OFFSET_Z)
-    // plus the separation drift (SEPARATION_DIST). A 0.05 margin clipped
+    // can apply on top of the raw bounds: the selection pop (SELECT_OFFSET_Z),
+    // the separation drift (SEPARATION_DIST), and the rest-plane stack for
+    // the largest supported selection word set. A 0.05 margin clipped
     // selected facets against both the GPU near plane and the picker window.
-    let nearMargin: f64 = SELECT_OFFSET_Z + SEPARATION_DIST + 0.02;
+    let nearMargin: f64 = SELECT_OFFSET_Z + SEPARATION_DIST + FACET_STACK_Z * <f64>MAX_SELECT_FACETS + 0.02;
     let nearZ: f64 = Math.max(-maxVZ - nearMargin, 0.01);
     let farZ: f64 = -minVZ + 0.05;
     frame.halfHeight = halfHeight;

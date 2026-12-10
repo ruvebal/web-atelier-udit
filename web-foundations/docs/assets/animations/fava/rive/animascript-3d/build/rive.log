@@ -5104,3 +5104,72 @@
 [15:47:03.371] rive  wrote /Users/ruvebal/.copilot/session-state/624beb35-25af-4eb7-ae9f-715aa1b07a6b/files/x11-probes/p64.png
 [15:47:03.378] rive  wrote /Users/ruvebal/.copilot/session-state/624beb35-25af-4eb7-ae9f-715aa1b07a6b/files/x11-probes/p68.png
 [15:47:03.386] rive  wrote /Users/ruvebal/.copilot/session-state/624beb35-25af-4eb7-ae9f-715aa1b07a6b/files/x11-probes/p72.png
+[09:53:41.787] rive  built (755274 bytes, 115ms, 0 errors, 0 warnings)
+[09:53:41.792] rive  loop phase
+[09:53:41.792] rive    PASS phase wraps at the loop period
+[09:53:41.792] rive    PASS extrusion is 0 at rest and 1 through inspect
+[09:53:41.792] rive    PASS extrude staggers facet 0 ahead of the last facet
+[09:53:41.792] rive    PASS early staggered extrusion keeps the camera exactly frontal
+[09:53:41.792] rive    PASS retract runs in reverse facet order
+[09:53:41.792] rive    PASS separation peaks mid-inspect and is 0 at rest
+[09:53:41.792] rive  quaternion camera
+[09:53:41.792] rive    PASS identity orientation looks down -z
+[09:53:41.792] rive    PASS 90 degree yaw rotates forward to -x
+[09:53:41.792] rive    PASS slerp midpoint of identity and 90deg is 45deg
+[09:53:41.792] rive    PASS near-identical quaternions slerp stably
+[09:53:41.792] rive  frame-rate independent damping
+[09:53:41.792] rive    PASS equal elapsed time converges identically at 30/60/144Hz
+[09:53:41.792] rive    PASS advance clamps the damping step to 0.5s on long frames
+[09:53:41.792] rive  hashDir
+[09:53:41.792] rive    PASS deterministic and unit length
+[09:53:41.792] rive    PASS distinct facets get distinct directions
+[09:53:41.792] rive  picker on synthetic meshes
+[09:53:41.792] rive    PASS single front facet picks at centre, misses at corner
+[09:53:41.792] rive    FAIL 1e-6 view-z separation keeps the nearer facet
+[09:53:41.792] rive      1.0 is not equal to 0.0 (line 248)
+[09:53:41.792] rive    PASS equal depth resolves to later source-order facet
+[09:53:41.792] rive    PASS rest-plane stack keeps collapsed fronts off one Z
+[09:53:41.792] rive    PASS nearest positive hit wins over source order
+[09:53:41.792] rive    PASS selected offset toward camera can win a depth contest
+[09:53:41.792] rive    PASS collapsed backs are invisible at rest, visible when extruded
+[09:53:41.792] rive    PASS narrow and wide aspects still map the centre ray
+[09:53:41.792] rive  picker on the real blobs
+[09:53:41.792] rive    PASS rest centre pick lands on a generated facet
+[09:53:41.792] rive    PASS empty corner pick returns -1
+[09:53:41.792] rive  23/24 passed
+[09:53:53.181] rive  built (755312 bytes, 112ms, 0 errors, 0 warnings)
+[09:53:53.185] rive  loop phase
+[09:53:53.185] rive    PASS phase wraps at the loop period
+[09:53:53.185] rive    PASS extrusion is 0 at rest and 1 through inspect
+[09:53:53.185] rive    PASS extrude staggers facet 0 ahead of the last facet
+[09:53:53.185] rive    PASS early staggered extrusion keeps the camera exactly frontal
+[09:53:53.185] rive    PASS retract runs in reverse facet order
+[09:53:53.185] rive    PASS separation peaks mid-inspect and is 0 at rest
+[09:53:53.185] rive  quaternion camera
+[09:53:53.185] rive    PASS identity orientation looks down -z
+[09:53:53.185] rive    PASS 90 degree yaw rotates forward to -x
+[09:53:53.185] rive    PASS slerp midpoint of identity and 90deg is 45deg
+[09:53:53.185] rive    PASS near-identical quaternions slerp stably
+[09:53:53.185] rive  frame-rate independent damping
+[09:53:53.185] rive    PASS equal elapsed time converges identically at 30/60/144Hz
+[09:53:53.185] rive    PASS advance clamps the damping step to 0.5s on long frames
+[09:53:53.185] rive  hashDir
+[09:53:53.185] rive    PASS deterministic and unit length
+[09:53:53.185] rive    PASS distinct facets get distinct directions
+[09:53:53.185] rive  picker on synthetic meshes
+[09:53:53.185] rive    PASS single front facet picks at centre, misses at corner
+[09:53:53.185] rive    PASS 1e-6 view-z separation keeps the nearer facet
+[09:53:53.185] rive    PASS equal depth resolves to later source-order facet
+[09:53:53.185] rive    PASS rest-plane stack keeps collapsed fronts off one Z
+[09:53:53.185] rive    PASS nearest positive hit wins over source order
+[09:53:53.185] rive    PASS selected offset toward camera can win a depth contest
+[09:53:53.185] rive    PASS collapsed backs are invisible at rest, visible when extruded
+[09:53:53.185] rive    PASS narrow and wide aspects still map the centre ray
+[09:53:53.185] rive  picker on the real blobs
+[09:53:53.185] rive    PASS rest centre pick lands on a generated facet
+[09:53:53.185] rive    PASS empty corner pick returns -1
+[09:53:53.185] rive  24/24 passed
+[10:08:43.475] rive  signing 1 scripts…
+[10:08:45.602] rive  signed 1 scripts
+[10:08:45.622] rive  watermarked: ruvebal is on a plan with the Rive splash screen. Upgrade to publish without it: https://rive.app/pricing?utm_source=cli&utm_medium=watermark&utm_campaign=cli-upgrade
+[10:08:45.630] rive  published build/fava_prismatic_3d.riv (700949 bytes, 3154ms, 0 errors, 0 warnings)

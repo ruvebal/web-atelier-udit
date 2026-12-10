@@ -16,7 +16,7 @@ struct Frame {
   c0: vec4<f32>,           // phase, elapsed, facetCount, facetStagger
   c1: vec4<f32>,           // extrudeStart, extrudeSpan, retractStart, retractSpan
   c2: vec4<f32>,           // sepRiseStart, sepSpan, sepFallEnd, selectOffsetZ
-  c3: vec4<f32>,           // separationDist, discardE, spare, spare
+  c3: vec4<f32>,           // separationDist, discardE, facetStackZ, spare
   highlight: vec4<f32>,    // selection highlight rgb, spare
   camDir: vec4<f32>,       // xyz: unit vector toward the camera, w spare
   selection: array<vec4<u32>, 2>,// 256-bit selection bitmask, source-order facets
@@ -96,10 +96,13 @@ fn vertexMain(
   // Selection pops toward the camera along camDir, matching the picker.
   let selVec = frame.camDir.xyz * (f32(selBit) * frame.c2.w);
 
+  // Source-order rest-plane stack (≥ 1 SVG px) sits outside *e so collapsed
+  // fronts never share one Z and z-fight at abutting edges.
+  let stack = f32(f) * frame.c3.z;
   var pos = position;
   pos.x += dir.x + selVec.x;
   pos.y += dir.y + selVec.y;
-  pos.z = position.z * e + dir.z + selVec.z;
+  pos.z = position.z * e + dir.z + selVec.z + stack;
   output.position = frame.mvp * vec4<f32>(pos, 1.0);
   output.normal = normal;
   output.colour = select(colour, frame.highlight.rgb, selBit == 1u);

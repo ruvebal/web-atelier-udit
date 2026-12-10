@@ -125,17 +125,18 @@ export function pickFacet(
         let selY = frame.towardY * selK;
         let selZ = frame.towardZ * selK;
         let e = facetE;
+        let stackZ = <f64>facet * choreo.FACET_STACK_Z;
 
         // Animated positions for the three corners.
         let ax = vertF32(verts, i0, 0) + sepX + selX;
         let ay = vertF32(verts, i0, 1) + sepY + selY;
-        let az = vertF32(verts, i0, 2) * e + sepZ + selZ;
+        let az = vertF32(verts, i0, 2) * e + sepZ + selZ + stackZ;
         let bx = vertF32(verts, i1, 0) + sepX + selX;
         let by = vertF32(verts, i1, 1) + sepY + selY;
-        let bz = vertF32(verts, i1, 2) * e + sepZ + selZ;
+        let bz = vertF32(verts, i1, 2) * e + sepZ + selZ + stackZ;
         let cx = vertF32(verts, i2, 0) + sepX + selX;
         let cy = vertF32(verts, i2, 1) + sepY + selY;
-        let cz = vertF32(verts, i2, 2) * e + sepZ + selZ;
+        let cz = vertF32(verts, i2, 2) * e + sepZ + selZ + stackZ;
 
         let hit = rayTri(ox, oy, oz, dx, dy, dz, ax, ay, az, bx, by, bz, cx, cy, cz);
         if (hit < 0) continue;

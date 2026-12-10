@@ -52,6 +52,8 @@ const C = {
 	FACET_STAGGER: 0.5,
 	SEPARATION_DIST: 0.1,
 	SELECT_OFFSET_Z: 0.08,
+	FACET_STACK_Z: 1.0 / 1024.0,
+	MAX_SELECT_FACETS: 256,
 	EXTRUDE_START: 0.1,
 	EXTRUDE_SPAN: 0.32,
 	INSPECT_SPAN: 0.25,
@@ -206,7 +208,9 @@ function computeCam(phase, elapsed, userYaw, userPitch, aspect, nearMarginOverri
 				maxVZ = Math.max(maxVZ, v[2]);
 			}
 	const halfH = Math.max(maxVY, maxVX / aspect) * C.FIT_MARGIN;
-	const nearMargin = nearMarginOverride ?? C.SELECT_OFFSET_Z + C.SEPARATION_DIST + 0.02;
+	const nearMargin =
+		nearMarginOverride ??
+		C.SELECT_OFFSET_Z + C.SEPARATION_DIST + C.FACET_STACK_Z * C.MAX_SELECT_FACETS + 0.02;
 	const near = Math.max(-maxVZ - nearMargin, 0.01);
 	const far = -minVZ + 0.05;
 	return {
@@ -237,9 +241,10 @@ function animatedTri(t, frame, selWords, cache) {
 	const out = [];
 	for (let k = 0; k < 3; k++) {
 		const vi = iblob.readUInt16LE(t * 6 + k * 2);
+		const stackZ = facet * C.FACET_STACK_Z;
 		const x = vpos(vi, 0) + dir[0] * sepBase + frame.toward[0] * selK;
 		const y = vpos(vi, 1) + dir[1] * sepBase + frame.toward[1] * selK;
-		const z = vpos(vi, 2) * e + dir[2] * sepBase + frame.toward[2] * selK;
+		const z = vpos(vi, 2) * e + dir[2] * sepBase + frame.toward[2] * selK + stackZ;
 		out.push([x, y, z]);
 	}
 	return { facet, e, nz: triNz[t], verts: out };
@@ -323,10 +328,11 @@ function aPos(frame, vi, facet, selSet) {
 	const sepBase = frame.sep * C.SEPARATION_DIST;
 	const dir = hashDir3(facet);
 	const selK = selSet.has(facet) ? C.SELECT_OFFSET_Z : 0;
+	const stackZ = facet * C.FACET_STACK_Z;
 	return [
 		vpos(vi, 0) + dir[0] * sepBase + frame.toward[0] * selK,
 		vpos(vi, 1) + dir[1] * sepBase + frame.toward[1] * selK,
-		vpos(vi, 2) * e + dir[2] * sepBase + frame.toward[2] * selK,
+		vpos(vi, 2) * e + dir[2] * sepBase + frame.toward[2] * selK + stackZ,
 	];
 }
 
@@ -1195,7 +1201,7 @@ function checkA11() {
 
 function checkA12() {
 	// Near-margin regression (X4 cold review F1): the ortho near margin must
-	// contain SELECT_OFFSET_Z + SEPARATION_DIST, not the old fixed 0.05. Two
+	// contain SELECT_OFFSET_Z + SEPARATION_DIST + FACET_STACK_Z×N, not the old fixed 0.05. Two
 	// `pointer click`s from scene start put the select pick on frame 3
 	// (phase 3/540) and the probe on frame 6 (phase 6/540). With facet-01
 	// selected, its +0.08 pop carries the front surface inside the old

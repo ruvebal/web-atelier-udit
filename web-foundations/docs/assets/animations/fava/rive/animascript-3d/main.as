@@ -105,8 +105,8 @@ export class Main extends Layout {
         colour.format = <TextureFormat>canvas.format;
         let depthState = new GPUDepthStencilDesc();
         depthState.format = TextureFormat.depth32float;
-        // Coplanar front facets resolve in source order like SVG painter
-        // order: equal depth must pass so later facets win.
+        // Rest-plane stack keeps fronts off one Z; lessEqual still matches
+        // SVG painter order when depths round equal.
         depthState.compare = CompareFunction.lessEqual;
         depthState.write = true;
 
@@ -217,7 +217,7 @@ export class Main extends Layout {
         store<f32>(address + 108, <f32>choreo.SELECT_OFFSET_Z);
         store<f32>(address + 112, <f32>choreo.SEPARATION_DIST);
         store<f32>(address + 116, <f32>choreo.DISCARD_E);
-        store<f32>(address + 120, 0);
+        store<f32>(address + 120, <f32>choreo.FACET_STACK_Z);
         store<f32>(address + 124, 0);
         store<f32>(address + 128, 0.95);
         store<f32>(address + 132, 0.6);
