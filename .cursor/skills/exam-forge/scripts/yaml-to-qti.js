@@ -21,6 +21,7 @@ const path = require('path');
 const yaml = require('js-yaml');
 const { resolveInputPath } = require('./resolve-path');
 const { formatQtiMaxScore } = require('./grade-utils');
+const { resolveGeneralFeedback } = require('./feedback-utils');
 
 const QTI_NAMESPACE = 'http://www.imsglobal.org/xsd/imsqti_v2p1';
 const QTI_SCHEMA =
@@ -75,6 +76,17 @@ function bbOutcomes(maxScore) {
   return `<outcomeDeclaration identifier="SCORE" cardinality="single" baseType="float"><defaultValue><value>0</value></defaultValue></outcomeDeclaration><outcomeDeclaration identifier="FEEDBACKBASIC" cardinality="single" baseType="identifier"/><outcomeDeclaration identifier="MAXSCORE" cardinality="single" baseType="float"><defaultValue><value>${points}</value></defaultValue></outcomeDeclaration>`;
 }
 
+/** After-response feedback (same explanation + lesson link for correct and incorrect). */
+function bbModalFeedback(q) {
+  const html = resolveGeneralFeedback(q);
+  if (!html) return '';
+  const body = `<div>\n ${html} \n</div>`;
+  return (
+    `<modalFeedback outcomeIdentifier="FEEDBACKBASIC" identifier="correct_fb" showHide="show">${body}</modalFeedback>` +
+    `<modalFeedback outcomeIdentifier="FEEDBACKBASIC" identifier="incorrect_fb" showHide="show">${body}</modalFeedback>`
+  );
+}
+
 function logWarn(msg) {
   console.warn(`⚠️  ${msg}`);
 }
@@ -87,8 +99,10 @@ function buildEssayItem(q, itemIdentifier) {
       '<p><em>Nota: Esta pregunta se ha convertido a respuesta abierta para el paquete QTI.</em></p>';
   }
   const prompt = wrapBbPrompt(`${q.question || ''}${note ? `\n${note}` : ''}`);
+  const essayProcessing =
+    `<responseProcessing><responseCondition><responseIf><isNull><variable identifier="RESPONSE"/></isNull><setOutcomeValue identifier="FEEDBACKBASIC"><baseValue baseType="identifier">incorrect_fb</baseValue></setOutcomeValue></responseIf><responseElse><setOutcomeValue identifier="FEEDBACKBASIC"><baseValue baseType="identifier">correct_fb</baseValue></setOutcomeValue></responseElse></responseCondition></responseProcessing>`;
   return `<?xml version="1.0" encoding="UTF-8"?>
-<assessmentItem xmlns="${QTI_NAMESPACE}" xmlns:ns9="http://www.imsglobal.org/xsd/apip/apipv1p0/imsapip_qtiv1p0" xmlns:ns8="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="${QTI_SCHEMA}" adaptive="false" timeDependent="false" identifier="${escapeAttr(itemIdentifier)}" title="${escapeAttr(q.name)}"><responseDeclaration cardinality="single" baseType="string" identifier="RESPONSE"/>${bbOutcomes(q.points)}<itemBody>${prompt}<extendedTextInteraction responseIdentifier="RESPONSE" expectedLines="${lines}"/></itemBody></assessmentItem>`;
+<assessmentItem xmlns="${QTI_NAMESPACE}" xmlns:ns9="http://www.imsglobal.org/xsd/apip/apipv1p0/imsapip_qtiv1p0" xmlns:ns8="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="${QTI_SCHEMA}" adaptive="false" timeDependent="false" identifier="${escapeAttr(itemIdentifier)}" title="${escapeAttr(q.name)}"><responseDeclaration cardinality="single" baseType="string" identifier="RESPONSE"/>${bbOutcomes(q.points)}<itemBody>${prompt}<extendedTextInteraction responseIdentifier="RESPONSE" expectedLines="${lines}"/></itemBody>${essayProcessing}${bbModalFeedback(q)}</assessmentItem>`;
 }
 
 function buildChoiceItem(q, itemIdentifier) {
@@ -118,7 +132,7 @@ function buildChoiceItem(q, itemIdentifier) {
     .join('');
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<assessmentItem xmlns="${QTI_NAMESPACE}" xmlns:ns9="http://www.imsglobal.org/xsd/apip/apipv1p0/imsapip_qtiv1p0" xmlns:ns8="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="${QTI_SCHEMA}" adaptive="false" timeDependent="false" identifier="${escapeAttr(itemIdentifier)}" title="${escapeAttr(q.name)}"><responseDeclaration cardinality="multiple" baseType="identifier" identifier="RESPONSE"><correctResponse>${correctValues}</correctResponse></responseDeclaration>${bbOutcomes(q.points)}<itemBody>${wrapBbPrompt(q.question || '')}<choiceInteraction responseIdentifier="RESPONSE" maxChoices="${maxChoices}" shuffle="false">${choiceXml}</choiceInteraction></itemBody>${BB_RESPONSE_PROCESSING}</assessmentItem>`;
+<assessmentItem xmlns="${QTI_NAMESPACE}" xmlns:ns9="http://www.imsglobal.org/xsd/apip/apipv1p0/imsapip_qtiv1p0" xmlns:ns8="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="${QTI_SCHEMA}" adaptive="false" timeDependent="false" identifier="${escapeAttr(itemIdentifier)}" title="${escapeAttr(q.name)}"><responseDeclaration cardinality="multiple" baseType="identifier" identifier="RESPONSE"><correctResponse>${correctValues}</correctResponse></responseDeclaration>${bbOutcomes(q.points)}<itemBody>${wrapBbPrompt(q.question || '')}<choiceInteraction responseIdentifier="RESPONSE" maxChoices="${maxChoices}" shuffle="false">${choiceXml}</choiceInteraction></itemBody>${BB_RESPONSE_PROCESSING}${bbModalFeedback(q)}</assessmentItem>`;
 }
 
 function buildMatchingItem(q, itemIdentifier) {
@@ -139,7 +153,7 @@ function buildMatchingItem(q, itemIdentifier) {
       (c) =>
         `<simpleAssociableChoice identifier="${c.id}" matchMax="1"><div>${escapeHtmlForBbDiv(c.text)}</div></simpleAssociableChoice>`
     )
-    .join('')}</simpleMatchSet></matchInteraction></itemBody>${BB_RESPONSE_PROCESSING}</assessmentItem>`;
+    .join('')}</simpleMatchSet></matchInteraction></itemBody>${BB_RESPONSE_PROCESSING}${bbModalFeedback(q)}</assessmentItem>`;
 }
 
 function buildItem(q, itemIdentifier) {

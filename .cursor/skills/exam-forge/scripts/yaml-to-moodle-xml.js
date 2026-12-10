@@ -26,6 +26,7 @@ const path = require('path');
 const yaml = require('js-yaml');
 const { resolveInputPath, resolveOutputPath } = require('./resolve-path');
 const { formatMoodleDefaultGrade } = require('./grade-utils');
+const { resolveGeneralFeedback } = require('./feedback-utils');
 
 const DEFAULT_INPUT_FILE = 'exam-portfolio-self-assessment.yml';
 const DEFAULT_OUTPUT_FILE = 'exam-portfolio-self-assessment-moodle.xml';
@@ -107,7 +108,7 @@ function generateEssayQuestion(q) {
       ${wrapContent(q.question)}
     </questiontext>
     <generalfeedback format="html">
-      <text></text>
+      ${wrapContent(resolveGeneralFeedback(q))}
     </generalfeedback>
     <defaultgrade>${formatMoodleDefaultGrade(q.points)}</defaultgrade>
     <penalty>0.0000000</penalty>
@@ -155,7 +156,7 @@ function generateMultichoiceQuestion(q) {
       ${wrapContent(q.question)}
     </questiontext>
     <generalfeedback format="html">
-      <text></text>
+      ${wrapContent(resolveGeneralFeedback(q))}
     </generalfeedback>
     <defaultgrade>${formatMoodleDefaultGrade(q.points)}</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -195,7 +196,7 @@ function generateTrueFalseQuestion(q) {
       ${wrapContent(q.question)}
     </questiontext>
     <generalfeedback format="html">
-      <text></text>
+      ${wrapContent(resolveGeneralFeedback(q))}
     </generalfeedback>
     <defaultgrade>${formatMoodleDefaultGrade(q.points)}</defaultgrade>
     <penalty>1.0000000</penalty>
@@ -243,7 +244,7 @@ function generateMatchingQuestion(q) {
       ${wrapContent(q.question)}
     </questiontext>
     <generalfeedback format="html">
-      <text></text>
+      ${wrapContent(resolveGeneralFeedback(q))}
     </generalfeedback>
     <defaultgrade>${formatMoodleDefaultGrade(q.points)}</defaultgrade>
     <penalty>0.3333333</penalty>
@@ -293,7 +294,7 @@ function generateGapSelectQuestion(q) {
       ${wrapContent(q.question)}
     </questiontext>
     <generalfeedback format="html">
-      <text></text>
+      ${wrapContent(resolveGeneralFeedback(q))}
     </generalfeedback>
     <defaultgrade>${formatMoodleDefaultGrade(q.points)}</defaultgrade>
     <penalty>0.3333333</penalty>
