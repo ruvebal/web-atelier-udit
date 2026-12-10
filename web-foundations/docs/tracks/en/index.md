@@ -15,14 +15,14 @@ Thematic learning paths that group canonical lessons into complete, structured e
 
 Taught in the **Grado en Desarrollo Full-Stack** and the **Grado en Ciencia de Datos e IA**.
 
-### Exam prep decks
+### Exam prep
 
-Open these before a midterm or final — forged art, concept → key code → critical query.
+Open these before a midterm or final: concept deck, interactive training exam, and how-to-pass guide.
 
-| Course | Concept review | How to pass |
-| --- | --- | --- |
-| **Front-End I** | [Concept review deck →]({{ '/tracks/en/fei/concepts-review/' | relative_url }}) | [How to pass →]({{ '/tracks/en/fei/how-to-pass-this-track/' | relative_url }}) |
-| **Front-End II** | [Concept review deck →]({{ '/tracks/en/feii/concepts-review/' | relative_url }}) | [How to pass →]({{ '/tracks/en/feii/how-to-pass-this-track/' | relative_url }}) |
+| Course | Concept review | Training exam | How to pass |
+| --- | --- | --- | --- |
+| **Front-End I** | [Concept review →]({{ '/tracks/en/fei/concepts-review/' | relative_url }}) | [Training exam →]({{ '/exam/fei-training/' | relative_url }}) | [How to pass →]({{ '/tracks/en/fei/how-to-pass-this-track/' | relative_url }}) |
+| **Front-End II** | [Concept review →]({{ '/tracks/en/feii/concepts-review/' | relative_url }}) | [Training exam →]({{ '/exam/feii-training/' | relative_url }}) | [How to pass →]({{ '/tracks/en/feii/how-to-pass-this-track/' | relative_url }}) |
 
 ### Studio pilot: Rust/Wasm Music Visualizer
 
@@ -38,6 +38,7 @@ Front-end fundamentals as the human-facing interaction layer: semantic structure
 
 - [View track →]({{ '/tracks/en/fei/' | relative_url }})
 - [**Concept review** →]({{ '/tracks/en/fei/concepts-review/' | relative_url }})
+- [**Training exam** →]({{ '/exam/fei-training/' | relative_url }})
 - [How to pass it →]({{ '/tracks/en/fei/how-to-pass-this-track/' | relative_url }})
 - [React sequence →]({{ '/lessons/en/react/' | relative_url }})
 - [Índice ES →]({{ '/tracks/fei/' | relative_url }})
@@ -54,6 +55,7 @@ Where Front-End I closes. Meta-framework architecture (Astro islands), PWA/offli
 
 - [View track →]({{ '/tracks/en/feii/' | relative_url }})
 - [**Concept review** →]({{ '/tracks/en/feii/concepts-review/' | relative_url }})
+- [**Training exam** →]({{ '/exam/feii-training/' | relative_url }})
 - [How to pass it →]({{ '/tracks/en/feii/how-to-pass-this-track/' | relative_url }})
 - [12-unit sequence →]({{ '/lessons/en/feii/' | relative_url }})
 - [Índice ES →]({{ '/tracks/feii/' | relative_url }})

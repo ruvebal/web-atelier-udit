@@ -31,7 +31,7 @@
 			"calendar_note": true
 		},
 		{
-			"content": "<h2>Test 2: Final Examination</h2><table><tr><th>Name</th><td>Final Written Test</td></tr><tr><th>Description</th><td>Theory and practical skills covering full curriculum (3D, IoT, capstone concepts)</td></tr><tr><th>Indicative Date</th><td class=\"deadline\">Final exam period (14-22 December 2026)</td></tr><tr><th>% Evaluation</th><td class=\"weight-highlight\">15%</td></tr><tr><th>Requirements</th><td class=\"requirement\">Must present Deliverables 1, 2, and 3 previously</td></tr></table>",
+			"content": "<h2>Test 2: Final Examination</h2><table><tr><th>Name</th><td>Final Written Test</td></tr><tr><th>Description</th><td>Theory and practical skills covering full curriculum (3D, IoT, capstone concepts)</td></tr><tr><th>Indicative Date</th><td class=\"deadline\">Final exam period (14-22 December 2026)</td></tr><tr><th>% Evaluation</th><td class=\"weight-highlight\">15%</td></tr><tr><th>Requirements</th><td class=\"requirement\">Must present Deliverables 1, 2, and 3 previously</td></tr></table><p><strong>Practice:</strong> interactive <a href=\"{{ '/exam/feii-training/' | relative_url }}\" target=\"_blank\" rel=\"noopener noreferrer\">training exam (web)</a> — not the graded paper.</p>",
 			"calendar_note": true
 		},
 		{

@@ -24,16 +24,69 @@ FRONTMATTER = "---\n# Frontmatter present so Jekyll/Liquid resolves relative_url
 
 CHROME = {
     "en": {"concept": "Concept", "code": "Key code", "query": "Critical query", "excerpt": "Excerpt",
-           "template": "Template", "source": "Taught in", "thread": "Board thread", "q": ("“", "”")},
+           "template": "Template", "source": "Taught in", "practice": "Code into practice",
+           "thread": "Board thread", "q": ("“", "”")},
     "es": {"concept": "Concepto", "code": "Código clave", "query": "Pregunta crítica", "excerpt": "Extracto",
-           "template": "Plantilla", "source": "Se enseña en", "thread": "Hilo en la pizarra", "q": ("«", "»")},
+           "template": "Plantilla", "source": "Se enseña en", "practice": "Código en la práctica",
+           "thread": "Hilo en la pizarra", "q": ("«", "»")},
+}
+
+# Experiment repos that turn course concepts into runnable practice (external + track pages).
+PRACTICE = {
+    "vinyl": {
+        "links": [
+            {"href": "https://ruvebal.github.io/feii-album-covers/", "external": True,
+             "text": "FE II album covers · live", "text_es": "Portadas FE II · en vivo"},
+            {"href": "https://github.com/ruvebal/feii-album-covers", "external": True,
+             "text": "feii-album-covers · GitHub", "text_es": "feii-album-covers · GitHub"},
+            {"href": "https://ruvebal.github.io/feii-album-covers/covers/_studio", "external": True,
+             "text": "Instructor _studio sleeve (reference, not the answer)",
+             "text_es": "Manga _studio del instructor (referencia, no la respuesta)"},
+        ],
+    },
+    "rust": {
+        "links": [
+            {"href": "https://ruvebal.github.io/rust-wasm-music-visualizer/", "external": True,
+             "text": "Rust/Wasm 3D music visualizer · live",
+             "text_es": "Visualizador 3D Rust/Wasm · en vivo"},
+            {"href": "https://github.com/ruvebal/rust-wasm-music-visualizer", "external": True,
+             "text": "rust-wasm-music-visualizer · GitHub",
+             "text_es": "rust-wasm-music-visualizer · GitHub"},
+            {"href": "/tracks/en/udit/rust-wasm-music-visualizer/", "external": False,
+             "text": "Studio track · Rust/Wasm music visualizer",
+             "text_es": "Ruta de estudio · Visualizador musical Rust/Wasm"},
+        ],
+    },
+}
+
+PRACTICE_SLIDE = {
+    "en": {
+        "h2": "Code into practice",
+        "lede": (
+            "<p>Two experiment repositories take the course models out of the slide and into a "
+            "deployed artefact. Open them in a new tab while you study — they are the place to "
+            "rehearse decisions, not to copy a finished answer.</p>"
+        ),
+        "vinyl_h": "FE II · Album covers (R3F / KTX2)",
+        "rust_h": "Studio · Rust/Wasm 3D music visualizer",
+    },
+    "es": {
+        "h2": "Código en la práctica",
+        "lede": (
+            "<p>Dos repositorios experimentales sacan los modelos del curso de la diapositiva "
+            "y los llevan a un artefacto desplegado. Ábrelos en otra pestaña mientras estudias: "
+            "sirven para ensayar decisiones, no para copiar una respuesta terminada.</p>"
+        ),
+        "vinyl_h": "FE II · Portadas (R3F / KTX2)",
+        "rust_h": "Estudio · Visualizador 3D Rust/Wasm",
+    },
 }
 
 TRANSLATABLE = {
     "deck_title", "kicker", "subtitle", "lede", "h2", "intro", "concept", "code", "query", "outro",
     "movement", "concept_title", "concept_body", "code_title", "label", "code_after", "scenario",
-    "question", "source_text", "green", "yellow", "red", "note", "finale", "link_text", "outro_h2",
-    "thread",
+    "question", "source_text", "green", "yellow", "red", "note", "finale", "link_text", "exam_text",
+    "outro_h2", "thread",
 }
 
 
@@ -79,7 +132,8 @@ FEI = {
             "code_title": "Load a preset, no backend",
             "blocks": [ex("packages/editor (conceptual)", "js", "const res = await fetch(`/patterns/${workId}.json`);\nconst work = await res.json();\nconst plan = deriveRenderPlan(work, compositionState);\npaintSvg(plan); // live SVG, not CSS Grid editor")],
             "scenario": "A teammate wires every format-chip click to <code>POST https://api.studio.local/patterns/calculate</code> from the Pages deploy.",
-            "question": "What breaks, and which decision (D-23) did they violate?"}},
+            "question": "What breaks, and which decision (D-23) did they violate?",
+            "practices": ["rust"]}},
         {"trio": {
             "num": 2, "concept_title": "Island boundary (D-21)",
             "concept_body": "<ul><li><strong>Astro 7</strong> owns the MPA routes, the content and the zero-JS shell</li><li>A <strong>Svelte 5</strong> island only on <code>/create/</code> and <code>/kiosk/</code>, with <code>client:load</code></li><li><strong><code>packages/matrix</code></strong> stays <strong>vanilla ESM</strong>: no Svelte, no Astro imports</li></ul><p>FE I competence: the matrix reads as plain modules.</p>",
@@ -90,7 +144,8 @@ FEI = {
             "code_title": "Astro island directive",
             "blocks": [ex("/create/ page shell", "astro", "---\nimport Editor from '@mondrian/editor/Editor.svelte';\n---\n<Editor client:load workId={Astro.params.work} />")],
             "code_after": "<p>Gallery and About remain mostly static HTML.</p>",
-            "question": "Why is importing Svelte inside <code>packages/matrix</code> a <strong>worse</strong> smell than putting a second island on <code>/gallery/</code>?"}},
+            "question": "Why is importing Svelte inside <code>packages/matrix</code> a <strong>worse</strong> smell than putting a second island on <code>/gallery/</code>?",
+            "practices": ["rust", "vinyl"]}},
         {"trio": {
             "num": 3, "concept_title": "Work, CompositionState, Recipe",
             "concept_body": "<ul><li><strong>Work</strong>: the measured, immutable source (schema + rights)</li><li><strong>CompositionState</strong>: the visitor’s frame, format and variations</li><li><strong>Recipe</strong>: a compact query (~150 B) for share, QR and print return</li></ul><p>Never put the full SVG or <code>work.json</code> in the URL.</p>",
@@ -134,7 +189,8 @@ FEI = {
             "code_title": "Plan → two renderers",
             "blocks": [ex("packages/matrix", "js", "export function deriveRenderPlan(work, state) {\n  return { tracks, planes, lines, frame };\n}\n// SVG uses <rect>/<line>; Grid uses fr tracks — same numbers")],
             "scenario": "Gallery screenshots are hand-exported PNGs that no longer match <code>deriveRenderPlan</code>.",
-            "question": "Which gate fails, and who reviews the PR (seat / CODEOWNERS)?"}},
+            "question": "Which gate fails, and who reviews the PR (seat / CODEOWNERS)?",
+            "practices": ["vinyl"]}},
         {"trio": {
             "num": 7, "concept_title": "Schema and honesty (D-05 / D-32)",
             "concept_body": "<ul><li><code>work.schema.json</code> is authoritative, with planes and lines modelled separately</li><li>The public artefact is a <strong>measured SVG study</strong>, not a museum photograph</li><li>Rights, uncertainty and peer review on the M8 measurements</li></ul>",
@@ -164,7 +220,8 @@ FEI = {
             ],
             "code_title": "About story only",
             "blocks": [ex("/about/ story", "js", "gsap.registerPlugin(ScrollTrigger);\ngsap.to('.parallax-layer', {\n  yPercent: 20,\n  scrollTrigger: { trigger: '#about-story', scrub: true },\n});")],
-            "question": "Why is “reuse the About parallax on the editor hero” a performance <em>and</em> product-risk decision, not a taste decision?"}},
+            "question": "Why is “reuse the About parallax on the editor hero” a performance <em>and</em> product-risk decision, not a taste decision?",
+            "practices": ["rust"]}},
         {"trio": {
             "num": 10, "concept_title": "CSS durable core",
             "concept_body": "<ul><li><strong>Flex</strong> = one dimension; <strong>Grid</strong> = two</li><li>Custom properties take part in the <strong>cascade</strong> (computed where used)</li><li><code>:focus</code> stays visible; <code>rem</code> respects the user’s font settings</li><li>Accessibility is ethics from Module 1, not a final checklist</li></ul>",
@@ -199,13 +256,18 @@ FEI = {
             "code_title": "Evidence habit",
             "blocks": [ex("AI-use entry; replace each … with your own case", "md", "<!-- docs/plans/<handle>/… + declaration -->\n### AI use\n- Tool: …\n- Contribution: …\n- Verification: …\n- Decision: REJECT — invented FastAPI call on Pages", kind="template")],
             "scenario": "You cannot explain why <code>Σ plane areas = bbox</code> holds after liquid-fill.",
-            "question": "What do you study before the defence: the demo script, or the plan math?"}},
+            "question": "What do you study before the defence: the demo script, or the plan math?",
+            "practices": ["rust", "vinyl"]}},
     ],
     "close": {"h2": "Exam stance", **LIGHTS,
               "note": "If a test-wise guesser could pass without Mondrian practice, the item would have failed. Ours are built not to.",
               "finale": "Study the stack. Trace one click through the topology. Defend one number.",
               "link_text": "How to pass Front-End I",
-              "link_href": {"en": "/tracks/en/fei/how-to-pass-this-track/", "es": "/tracks/fei/how-to-pass-this-track/"}},
+              "link_href": {"en": "/tracks/en/fei/how-to-pass-this-track/", "es": "/tracks/fei/how-to-pass-this-track/"},
+              "exam_text": "Training exam (web)",
+              "exam_text_es": "Examen de entrenamiento (web)",
+              "exam_href": "/exam/fei-training/",
+              "practices": ["rust", "vinyl"]},
 }
 
 FEII = {
@@ -226,7 +288,8 @@ FEII = {
             "code_title": "Static by default",
             "blocks": [ex("Unit 2", "astro", "---\nimport Counter from '../components/Counter.jsx';\n---\n<article>\n  <h1>Static by default</h1>\n  <Counter client:visible />\n</article>")],
             "scenario": "A marketing page hydrates three below-the-fold carousels with <code>client:load</code>.",
-            "question": "Which Vital likely suffers first, and which directive would you try before deleting features?"}},
+            "question": "Which Vital likely suffers first, and which directive would you try before deleting features?",
+            "practices": ["vinyl"]}},
         {"trio": {
             "num": 2, "concept_title": "SSG vs SSR",
             "concept_body": "<ul><li><strong>SSG</strong>: build-time HTML; great for stable content</li><li><strong>SSR</strong>: request-time HTML; needed for per-user, fresh or gated content</li><li>Hybrid is a product decision, not a default “SSR because modern”</li></ul>",
@@ -273,7 +336,8 @@ FEII = {
             "source_href": "/lessons/en/feii/unit-7-performance/", "source_text": "Unit 7 · Performance engineering", "source_text_es": "Unidad 7 · Ingeniería de rendimiento",
             "code_title": "Budget gate mindset",
             "blocks": [ex("CI budget gate", "js", "// fail CI if main bundle > budget OR LCP regresses > threshold")],
-            "question": "Why make the performance budget a <strong>mandatory</strong> CI gate from Unit 7 onward, instead of an end-of-term audit? What behaviour does each design invite?"}},
+            "question": "Why make the performance budget a <strong>mandatory</strong> CI gate from Unit 7 onward, instead of an end-of-term audit? What behaviour does each design invite?",
+            "practices": ["vinyl"]}},
         {"epigraph": {"movement": "Movement III · Same model, new surfaces", "quote": ["arch-004", "arch-065"]}},
         {"trio": {
             "num": 8, "concept_title": "R3F transfer",
@@ -282,7 +346,8 @@ FEII = {
             "code_title": "A clickable mesh",
             "blocks": [ex("Unit 8", "jsx", "<Canvas>\n  <mesh onClick={() => setActive((v) => !v)}>\n    <boxGeometry />\n    <meshStandardMaterial color={active ? 'red' : 'blue'} />\n  </mesh>\n</Canvas>")],
             "scenario": "A teammate rewrites state into imperative Three.js outside React “because R3F is slow.”",
-            "question": "What transferable skill did they throw away, and when is an escape hatch justified?"}},
+            "question": "What transferable skill did they throw away, and when is an escape hatch justified?",
+            "practices": ["vinyl", "rust"]}},
         {"trio": {
             "num": 9, "concept_title": "KTX2 literacy",
             "concept_body": "<p>ETC1S vs UASTC: <strong>file size ≠ GPU memory at runtime</strong>.</p><p>Choose with a reason tied to the cover shader and the album brief, not a default “compress harder”.</p>",
@@ -290,14 +355,16 @@ FEII = {
             "code_title": "Two packings, one decision",
             "blocks": [ex("texture pipeline", "text", "source PNG/EXR\n  → KTX2 ETC1S  (smaller file, different quality profile)\n  → KTX2 UASTC  (often heavier file / different GPU tradeoff)\nDocument why this cover uses which.")],
             "scenario": "Shipping the smallest file still runs a mid-tier phone out of memory at runtime.",
-            "question": "Which misconception about KTX2 does the student still hold?"}},
+            "question": "Which misconception about KTX2 does the student still hold?",
+            "practices": ["vinyl"]}},
         {"trio": {
             "num": 10, "concept_title": "Stateful streams",
             "concept_body": "<p>WebSocket: a bidirectional, stateful connection. REST and GraphQL: request/response, largely stateless.</p><p>Placeholder teaching endpoint: <code>ws://localhost:8000/device-stream</code> sending <code>{ deviceId, sensorType, value, timestamp }</code>, honest about being a placeholder until the BE II synergy lands.</p>",
             "source_href": "/lessons/en/feii/unit-10-iot-python-backend/", "source_text": "Unit 10 · IoT control panel", "source_text_es": "Unidad 10 · Panel IoT",
             "code_title": "One socket, same component model",
             "blocks": [ex("device stream", "js", "const ws = new WebSocket('ws://localhost:8000/device-stream');\nws.onmessage = (ev) => {\n  const reading = JSON.parse(ev.data);\n  setLatest(reading); // component model unchanged\n};")],
-            "question": "Polling REST every 50 ms “to feel realtime” vs one WebSocket: compare battery, server sockets, and failure UX when the lab API is down."}},
+            "question": "Polling REST every 50 ms “to feel realtime” vs one WebSocket: compare battery, server sockets, and failure UX when the lab API is down.",
+            "practices": ["rust"]}},
         {"epigraph": {"movement": "Movement IV · Defend the diff", "quote": ["wis-005", "wis-031"]}},
         {"trio": {
             "num": 11, "concept_title": "Capstone evidence",
@@ -306,17 +373,23 @@ FEII = {
             "code_title": "Defence prep",
             "blocks": [ex("rehearse it on one of your own commits", "text", "Pick one commit.\nExplain: intent → alternative rejected → how you proved it.\nModify live if asked.", kind="template")],
             "scenario": "You cannot explain why you chose network-first for <code>/api/sensors</code> but cache-first for <code>/</code>.",
-            "question": "Are you ready for the oral, yes or no, and what do you review tonight?"}},
+            "question": "Are you ready for the oral, yes or no, and what do you review tonight?",
+            "practices": ["vinyl", "rust"]}},
         {"trio": {
             "num": 12, "concept_title": "FE I → FE II boundary",
             "concept_body": "<p>FE I: <em>can I build and ship this?</em></p><p>FE II: <em>should it be this way, and can I prove it?</em></p><p>Do not re-litigate hooks and router basics in the exam: apply them inside islands, PWA, 3D and streams.</p>",
-            "source_href": "/lessons/en/feii/unit-1-kickoff/", "source_text": "Unit 1 · From FE I React to production architecture", "source_text_es": "Unidad 1 · De React en FE I a arquitectura de producción", }},
+            "source_href": "/lessons/en/feii/unit-1-kickoff/", "source_text": "Unit 1 · From FE I React to production architecture", "source_text_es": "Unidad 1 · De React en FE I a arquitectura de producción",
+            "practices": ["vinyl", "rust"]}},
     ],
     "close": {"h2": "Exam stance", **LIGHTS,
               "note": "Green, yellow and red light questions all appear. Red light means the answer is <strong>not</strong> already memorized: you construct it from course models.",
               "finale": "Decide the boundary. Measure the cost. Defend the diff.",
               "link_text": "How to pass Front-End II",
-              "link_href": {"en": "/tracks/en/feii/how-to-pass-this-track/", "es": "/tracks/feii/how-to-pass-this-track/"}},
+              "link_href": {"en": "/tracks/en/feii/how-to-pass-this-track/", "es": "/tracks/feii/how-to-pass-this-track/"},
+              "exam_text": "Training exam (web)",
+              "exam_text_es": "Examen de entrenamiento (web)",
+              "exam_href": "/exam/feii-training/",
+              "practices": ["vinyl", "rust"]},
 }
 
 # Board threads (merged onto trios by num). Keep the spoken arc short; bullets are the non-negotiables.
@@ -535,8 +608,62 @@ def _resolve_lesson(lang, href, text_en, text_es=None):
     )
 
 
+def _practice_link(lang, item):
+    label = item["text_es"] if lang == "es" and item.get("text_es") else item["text"]
+    href = item["href"]
+    if item.get("external"):
+        return (
+            f'<a href="{html.escape(href, quote=True)}" target="_blank" rel="noopener noreferrer">'
+            f'{html.escape(label)}</a>'
+        )
+    # Site-relative track/lesson pages via Liquid; keep EN track when no ES twin.
+    if lang == "es" and href.startswith("/tracks/en/"):
+        rel = href.removeprefix("/tracks/en/")
+        twin_md = TRACKS / "es" / rel / "index.md"
+        twin_html = TRACKS / "es" / rel / "index.html"
+        if twin_md.exists() or twin_html.exists():
+            # ES track permalinks drop the /en/ segment when published that way.
+            candidate = f"/tracks/{rel}"
+            href = candidate
+        else:
+            label = f"{label} (EN)"
+    return (
+        f'<a href="{liquid_url(href)}" target="_blank" rel="noopener noreferrer">'
+        f'{label}</a>'
+    )
+
+
+def practice_items(lang, keys):
+    items = []
+    for key in keys or []:
+        for link in PRACTICE[key]["links"]:
+            items.append(f"<li>{_practice_link(lang, link)}</li>")
+    return "".join(items)
+
+
+def practice_block(lang, keys):
+    items = practice_items(lang, keys)
+    if not items:
+        return ""
+    return (
+        f'<p class="cr-source cr-source--practice">{CHROME[lang]["practice"]}</p>'
+        f'<ul class="cr-refs cr-refs--practice">{items}</ul>'
+    )
+
+
+def practice_slide(lang):
+    copy = PRACTICE_SLIDE[lang]
+    vinyl = practice_items(lang, ["vinyl"])
+    rust = practice_items(lang, ["rust"])
+    return (
+        f'<div class="cr cr-howto cr-practice-labs"><h2>{copy["h2"]}</h2>{copy["lede"]}'
+        f'<h3>{copy["vinyl_h"]}</h3><ul class="cr-refs cr-refs--practice">{vinyl}</ul>'
+        f'<h3>{copy["rust_h"]}</h3><ul class="cr-refs cr-refs--practice">{rust}</ul></div>'
+    )
+
+
 def source_block(lang, trio):
-    """Lesson references on every trio slide: one link or a short list, always target=_blank."""
+    """Lesson + experiment practice links on every trio slide; always target=_blank."""
     sources = trio.get("sources")
     if not sources and trio.get("source_href"):
         sources = [{
@@ -544,18 +671,19 @@ def source_block(lang, trio):
             "text": trio.get("source_text", ""),
             "text_es": trio.get("source_text_es"),
         }]
-    if not sources:
-        return ""
-    links = [
-        _resolve_lesson(lang, item["href"], item["text"], item.get("text_es"))
-        for item in sources
-    ]
-    # Always a list (even for one lesson) so every triad has a stable refs block + target=_blank.
-    items = "".join(f"<li>{link}</li>" for link in links)
-    return (
-        f'<p class="cr-source">{CHROME[lang]["source"]}</p>'
-        f'<ul class="cr-refs">{items}</ul>'
-    )
+    parts = []
+    if sources:
+        links = [
+            _resolve_lesson(lang, item["href"], item["text"], item.get("text_es"))
+            for item in sources
+        ]
+        items = "".join(f"<li>{link}</li>" for link in links)
+        parts.append(
+            f'<p class="cr-source">{CHROME[lang]["source"]}</p>'
+            f'<ul class="cr-refs">{items}</ul>'
+        )
+    parts.append(practice_block(lang, trio.get("practices")))
+    return "".join(parts)
 
 
 def code_blocks(lang, blocks):
@@ -591,6 +719,7 @@ def build_slides(deck, lang):
     ]
     if h.get("outro_h2"):
         slides.append(f'<div class="cr cr-howto"><h2>{h["outro_h2"]}</h2>{h["outro"]}</div>')
+    slides.append(practice_slide(lang))
     quotes = []
     for item in d["flow"]:
         if "epigraph" in item:
@@ -610,11 +739,20 @@ def build_slides(deck, lang):
             scenario = f'<p class="cr-scenario">{trio["scenario"]}</p>' if trio.get("scenario") else ""
             slides.append(f'<div class="cr cr--query">{kicker(lang, trio["num"], "query", trio["concept_title"])}{scenario}'
                           f'<h2 class="cr-query">{trio["question"]}</h2>{thread}{refs}</div>')
+    close_practice = practice_block(lang, c.get("practices"))
+    exam_label = c.get("exam_text_es") if lang == "es" and c.get("exam_text_es") else c.get("exam_text")
+    exam_link = ""
+    if c.get("exam_href") and exam_label:
+        exam_link = (
+            f'<p class="cr-source"><a href="{liquid_url(c["exam_href"])}" target="_blank" '
+            f'rel="noopener noreferrer">{exam_label} →</a></p>'
+        )
     slides.append(
         f'<div class="cr cr-close"><h2>{c["h2"]}</h2><ul class="cr-lights">'
         f'<li class="cr-light cr-light--green">{c["green"]}</li><li class="cr-light cr-light--yellow">{c["yellow"]}</li>'
         f'<li class="cr-light cr-light--red">{c["red"]}</li></ul><p>{c["note"]}</p><p class="cr-finale">{c["finale"]}</p>'
-        f'<p class="cr-source"><a href="{liquid_url(c["link_href"][lang])}" target="_blank" rel="noopener noreferrer">{c["link_text"]} →</a></p></div>')
+        f'<p class="cr-source"><a href="{liquid_url(c["link_href"][lang])}" target="_blank" rel="noopener noreferrer">{c["link_text"]} →</a></p>'
+        f'{exam_link}{close_practice}</div>')
     return {"title": d["deck_title"], "slides": [{"content": s} for s in slides]}, quotes
 
 

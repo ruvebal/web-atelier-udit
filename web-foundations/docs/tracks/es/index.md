@@ -12,14 +12,14 @@ Bienvenido a los cursos de WEB ATELIER. Aquí encontrarás rutas de aprendizaje 
 
 ## 📚 Cursos Disponibles
 
-### Presentaciones de repaso (examen)
+### Prep. de examen
 
-Ábrelas antes de un parcial o final: concepto → código clave → pregunta crítica.
+Ábrelas antes de un parcial o final: deck de conceptos, examen de entrenamiento (web) y guía de aprobación.
 
-| Asignatura | Repaso de conceptos | Cómo aprobar |
-| --- | --- | --- |
-| **Front-End I** | [Repaso de conceptos →]({{ '/tracks/fei/concepts-review/' | relative_url }}) | [Cómo aprobar →]({{ '/tracks/fei/how-to-pass-this-track/' | relative_url }}) |
-| **Front-End II** | [Repaso de conceptos →]({{ '/tracks/feii/concepts-review/' | relative_url }}) | [Cómo aprobar →]({{ '/tracks/feii/how-to-pass-this-track/' | relative_url }}) |
+| Asignatura | Repaso de conceptos | Examen de entrenamiento | Cómo aprobar |
+| --- | --- | --- | --- |
+| **Front-End I** | [Repaso →]({{ '/tracks/fei/concepts-review/' | relative_url }}) | [Entrenamiento →]({{ '/exam/fei-training/' | relative_url }}) | [Cómo aprobar →]({{ '/tracks/fei/how-to-pass-this-track/' | relative_url }}) |
+| **Front-End II** | [Repaso →]({{ '/tracks/feii/concepts-review/' | relative_url }}) | [Entrenamiento →]({{ '/exam/feii-training/' | relative_url }}) | [Cómo aprobar →]({{ '/tracks/feii/how-to-pass-this-track/' | relative_url }}) |
 
 ### Desarrollo Web: Front-End I
 
@@ -29,6 +29,7 @@ Bienvenido a los cursos de WEB ATELIER. Aquí encontrarás rutas de aprendizaje 
 
 - [Ver track →]({{ '/tracks/fei/' | relative_url }})
 - [**Repaso de conceptos** →]({{ '/tracks/fei/concepts-review/' | relative_url }})
+- [**Examen de entrenamiento** →]({{ '/exam/fei-training/' | relative_url }})
 - [Cómo aprobar →]({{ '/tracks/fei/how-to-pass-this-track/' | relative_url }})
 - [EN →]({{ '/tracks/en/fei/' | relative_url }})
 
@@ -42,6 +43,7 @@ Bienvenido a los cursos de WEB ATELIER. Aquí encontrarás rutas de aprendizaje 
 
 - [Ver track →]({{ '/tracks/feii/' | relative_url }})
 - [**Repaso de conceptos** →]({{ '/tracks/feii/concepts-review/' | relative_url }})
+- [**Examen de entrenamiento** →]({{ '/exam/feii-training/' | relative_url }})
 - [Cómo aprobar →]({{ '/tracks/feii/how-to-pass-this-track/' | relative_url }})
 - [EN →]({{ '/tracks/en/feii/' | relative_url }})
 

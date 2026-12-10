@@ -39,7 +39,7 @@
 			"calendar_note": true
 		},
 		{
-			"content": "<h2>Prueba 2: Examen final</h2><table><tr><th>Nombre</th><td>Prueba escrita final</td></tr><tr><th>Descripción</th><td>Teoría y práctica de todo el curso anual (enfoque React)</td></tr><tr><th>Fecha indicativa</th><td class=\"deadline\">Periodo de exámenes finales (3-13 mayo 2027)</td></tr><tr><th>% Evaluación</th><td class=\"weight-highlight\">15%</td></tr><tr><th>Requisitos</th><td class=\"requirement\">Deben estar presentados previamente los Entregables 1, 2 y 3</td></tr></table>",
+			"content": "<h2>Prueba 2: Examen final</h2><table><tr><th>Nombre</th><td>Prueba escrita final</td></tr><tr><th>Descripción</th><td>Teoría y práctica de todo el curso anual (enfoque React)</td></tr><tr><th>Fecha indicativa</th><td class=\"deadline\">Periodo de exámenes finales (3-13 mayo 2027)</td></tr><tr><th>% Evaluación</th><td class=\"weight-highlight\">15%</td></tr><tr><th>Requisitos</th><td class=\"requirement\">Deben estar presentados previamente los Entregables 1, 2 y 3</td></tr></table><p><strong>Práctica:</strong> <a href=\"{{ '/exam/fei-training/' | relative_url }}\" target=\"_blank\" rel=\"noopener noreferrer\">examen de entrenamiento (web)</a> — no es el examen calificado.</p>",
 			"calendar_note": true
 		},
 		{

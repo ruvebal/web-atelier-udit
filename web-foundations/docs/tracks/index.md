@@ -26,6 +26,15 @@ This hub centralizes **thematic learning paths** that group canonical lessons in
 
 Both are taught in the **Grado en Desarrollo Full-Stack** and the **Grado en Ciencia de Datos e IA**.
 
+### Exam prep
+
+| Course | Training exam | Concept review | How to pass |
+| ------ | ------------- | -------------- | ----------- |
+| **Front-End I** | [Training →]({{ '/exam/fei-training/' | relative_url }}) | [ES]({{ '/tracks/fei/concepts-review/' | relative_url }}) · [EN]({{ '/tracks/en/fei/concepts-review/' | relative_url }}) | [ES]({{ '/tracks/fei/how-to-pass-this-track/' | relative_url }}) · [EN]({{ '/tracks/en/fei/how-to-pass-this-track/' | relative_url }}) |
+| **Front-End II** | [Training →]({{ '/exam/feii-training/' | relative_url }}) | [ES]({{ '/tracks/feii/concepts-review/' | relative_url }}) · [EN]({{ '/tracks/en/feii/concepts-review/' | relative_url }}) | [ES]({{ '/tracks/feii/how-to-pass-this-track/' | relative_url }}) · [EN]({{ '/tracks/en/feii/how-to-pass-this-track/' | relative_url }}) |
+
+Hub: [Exámenes de entrenamiento]({{ '/exam/' | relative_url }}). Graded papers are not published online.
+
 ## What are Learning Tracks?
 
 **Learning tracks** (or **cursos de aprendizaje**) are thematic learning paths that:
