@@ -14,6 +14,7 @@
  * Usage:
  *   node yaml-to-qti.js --input=exam.yml --outdir=exam-qti
  *   node yaml-to-qti.js --input=exam.yml --outdir=exam-qti --split-by-points
+ *   node yaml-to-qti.js --input=exam.yml --outdir=exam-qti --split-by-value   # one ZIP per point value
  */
 
 const fs = require('fs');
@@ -38,6 +39,7 @@ function parseArgs(argv = []) {
     if (arg.startsWith('--input=')) acc.input = arg.split('=').slice(1).join('=');
     else if (arg.startsWith('--outdir=')) acc.outdir = arg.split('=').slice(1).join('=');
     else if (arg === '--split-by-points') acc.splitByPoints = true;
+    else if (arg === '--split-by-value') acc.splitByValue = true;
     return acc;
   }, {});
 }
@@ -65,6 +67,35 @@ function wrapBbPrompt(questionHtml = '') {
   if (!text) return '<div><div></div></div>';
   const inner = /^<(p|ul|ol|div|h[1-6]|blockquote|pre)[\s>]/i.test(text) ? text : `<p>${text}</p>`;
   return `<div><div> \n ${inner} \n</div></div>`;
+}
+
+/**
+ * Deterministic option order. The Ultra profile emits shuffle="false" (mirrors
+ * Blackboard's own export), so source order is what students see unless the
+ * test's "randomize answers" setting is on. Banks are usually authored with the
+ * key first; permute here, seeded by question id, so the order is stable across
+ * re-exports but not keyed to position. `shuffleanswers: false` opts out.
+ */
+function seededPermutation(length, seedText) {
+  // FNV-1a hash of the seed → mulberry32 PRNG → Fisher–Yates.
+  let seed = 2166136261;
+  for (const ch of String(seedText)) {
+    seed ^= ch.codePointAt(0);
+    seed = Math.imul(seed, 16777619) >>> 0;
+  }
+  const rand = () => {
+    seed = (seed + 0x6d2b79f5) >>> 0;
+    let t = seed;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  const order = Array.from({ length }, (_, i) => i);
+  for (let i = length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  return order;
 }
 
 function padItemRef(index) {
@@ -108,7 +139,11 @@ function buildEssayItem(q, itemIdentifier) {
 function buildChoiceItem(q, itemIdentifier) {
   const single = q.single !== false;
   const maxChoices = single ? 1 : q.answers.filter((a) => Number(a.fraction) > 0).length || 1;
-  const choices = q.answers.map((answer, idx) => ({
+  const ordered =
+    q.shuffleanswers === false || q.type === 'truefalse'
+      ? q.answers
+      : seededPermutation(q.answers.length, q.id).map((i) => q.answers[i]);
+  const choices = ordered.map((answer, idx) => ({
     id: `answer_${idx + 1}`,
     text: answer.text || '',
     correct: Number(answer.fraction) > 0,
@@ -137,7 +172,11 @@ function buildChoiceItem(q, itemIdentifier) {
 
 function buildMatchingItem(q, itemIdentifier) {
   const leftChoices = q.subquestions.map((sq, idx) => ({ id: `L${idx + 1}`, text: sq.premise }));
-  const rightChoices = q.subquestions.map((sq, idx) => ({ id: `R${idx + 1}`, text: sq.answer }));
+  // Right column in a seeded order so answers never sit level with their premise.
+  const rightChoices = seededPermutation(q.subquestions.length, `${q.id}:match`).map((i) => ({
+    id: `R${i + 1}`,
+    text: q.subquestions[i].answer,
+  }));
   const correctPairs = q.subquestions
     .map((sq, idx) => `<value>${`L${idx + 1}`} ${`R${idx + 1}`}</value>`)
     .join('');
@@ -165,6 +204,7 @@ function buildItem(q, itemIdentifier) {
     case 'truefalse':
       return buildChoiceItem({
         ...q,
+        type: 'truefalse',
         single: true,
         answers: [
           { text: 'Verdadero', fraction: q.correct ? 100 : 0 },
@@ -255,6 +295,27 @@ function exportQti(inputPath, outDir, options = {}) {
     throw new Error('El banco YAML no contiene preguntas.');
   }
 
+  if (options.splitByValue) {
+    // One package per distinct point value: Ultra imports every item at a default
+    // score, so each ZIP maps to a single "set N pt" step when added to the test.
+    const tiers = new Map();
+    for (const q of exam.questions) {
+      const key = formatQtiMaxScore(q.points);
+      if (!tiers.has(key)) tiers.set(key, []);
+      tiers.get(key).push(q);
+    }
+    const base = outDir.replace(/-qti$/, '');
+    const dirs = [];
+    console.log(`\n✅ Split export (one package per point value):`);
+    for (const [pts, qs] of [...tiers.entries()].sort((a, b) => Number(a[0]) - Number(b[0]))) {
+      const dir = `${base}-${String(pts).replace('.', '_')}pt-qti`;
+      exportQtiPackage({ ...exam, questions: qs }, dir);
+      dirs.push({ dir, points: pts, count: qs.length });
+      console.log(`   ${qs.length} item(s) × ${pts} pt → ${dir}`);
+    }
+    return { tiers: dirs };
+  }
+
   if (options.splitByPoints) {
     const essays = exam.questions.filter((q) => !isAutoGraded(q));
     const auto = exam.questions.filter((q) => isAutoGraded(q));
@@ -290,7 +351,10 @@ const outDir = path.isAbsolute(outDirName)
   : path.resolve(process.cwd(), outDirName);
 
 try {
-  exportQti(inputPath, outDir, { splitByPoints: Boolean(args.splitByPoints) });
+  exportQti(inputPath, outDir, {
+    splitByPoints: Boolean(args.splitByPoints),
+    splitByValue: Boolean(args.splitByValue),
+  });
 } catch (error) {
   console.error('❌ Error generando QTI:', error.message);
   process.exit(1);

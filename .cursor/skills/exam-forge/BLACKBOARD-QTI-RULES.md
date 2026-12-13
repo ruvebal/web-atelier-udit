@@ -242,6 +242,16 @@ Genera dos ZIP:
 
 Total: 10×0,5 + 20×0,25 = **10 puntos**.
 
+**Bancos con más de dos niveles de puntos** (p. ej. FE 26/27: MC 3 · VF 2 · emparejar 6 · ensayo 10):
+
+```bash
+node yaml-to-qti.js --input=exam.yml --outdir=exam-qti --split-by-value
+# o: export-exam.sh exam.yml --bb-split-value
+```
+
+Genera un ZIP por valor (`*-3pt-qti.zip`, `*-2pt-qti.zip`, `*-6pt-qti.zip`, `*-10pt-qti.zip`):
+al añadir cada uno al test, asigna los puntos que indica su nombre. Comprueba el total (100) en la vista previa.
+
 ### Moodle (cursos diseño)
 
 Usar **Moodle XML** (`*-moodle.xml`), no QTI. `<defaultgrade>0.5000000</defaultgrade>` (punto decimal; ver `grade-utils.js`).
@@ -262,6 +272,35 @@ se embeben directamente en el XML del item sin ninguna capa de escaping adiciona
 question: |
   <p>¿Cuál es la forma correcta de añadir un elemento con <code>useState</code>?</p>
 ```
+
+---
+
+## REGLA 11 — Orden de opciones: el exporter baraja, porque el paquete dice `shuffle="false"`
+
+El perfil Ultra copia el `shuffle="false"` del export propio de Blackboard, así que el
+alumno ve el **orden del paquete** salvo que actives *Aleatorizar respuestas* en el test.
+Los bancos suelen escribirse con la clave en la opción A: sin barajar, un examen entero
+puede quedar con todas las claves en A, y en emparejar cada respuesta queda a la altura
+de su premisa.
+
+- `yaml-to-qti.js` permuta las opciones de MC y la columna derecha de emparejar con una
+  semilla derivada del `id` (estable entre re-exportaciones). VF no se baraja.
+- `shuffleanswers: false` en una pregunta conserva el orden del YAML (p. ej. «Todas las anteriores»).
+- Aun así, activa *Aleatorizar respuestas* en el test de Ultra si quieres un orden distinto por alumno.
+- `validate-exam.js` avisa de concentración de claves en una posición y del sesgo
+  «la correcta es la más corta» (rellenar distractores también es una pista).
+
+---
+
+## REGLA 12 — Feedback también es XML: elementos vacíos autocerrados y etiquetas literales escapadas
+
+`generalfeedback`, `feedback` de cada opción y `feedback_true/false` se incrustan tal cual en
+`modalFeedback`. Un `<img>` escrito como texto («el navegador descarga el <img> tarde»)
+o un `<Canvas>` de JSX sin escapar rompe el XML del item y **Blackboard rechaza el ZIP entero**.
+
+- En prosa: `&lt;img&gt;`, `&lt;Canvas&gt;`. Como marcado: `<br/>`, `<img src="…"/>`.
+- `validate-exam.js` revisa todos esos campos (no solo el enunciado) y falla si algo no anida.
+- `export-exam.sh` pasa `xmllint` por cada item antes de comprimir y se detiene si alguno falla.
 
 ---
 
