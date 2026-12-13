@@ -2,7 +2,7 @@
 name: exam-forge
 description: >-
   Generate LMS-ready exam banks from YAML sources with dual export to Moodle
-  (XML + GIFT) and Blackboard (QTI 2.1 + tab-delimited TXT). Includes anti-AI
+  (XML + GIFT), Blackboard (QTI 2.1 + tab-delimited TXT) and Canvas (QTI 1.2 zip). Includes anti-AI
   question design patterns that defeat ChatGPT and penalize longest-answer bias.
   Use when creating exams, quiz banks, question pools, MCQ, true/false, matching,
   essay, or gapselect questions for any course.
@@ -11,7 +11,7 @@ description: >-
 # Exam Forge — LMS Exam Generation Skill
 
 Generate rigorous, AI-resistant exam banks that export to **Moodle** and
-**Blackboard Ultra** from a single YAML source of truth.
+**Blackboard Ultra** and **Canvas** from a single YAML source of truth.
 
 > **Portability:** To use this pack in another course repo, read `PORTABILITY.md`.
 > **Git:** Author banks in `private/exams/`; write exports to `private/exams-out/`
@@ -150,6 +150,15 @@ See `BLACKBOARD-QTI-RULES.md`. Import via: *Course Content → Import Content �
 One question per line. Supports MC, MA, TF, ESS, MAT. Max 500 questions per file.
 Import via: *Tests, Surveys, and Pools → Pools → Upload Questions*.
 
+### 5. Canvas QTI 1.2 (`yaml-to-canvas-qti.js`)
+
+Canvas-flavoured QTI 1.2 zip (the shape Canvas exports itself) with points and
+types in item metadata. All five types, `gapselect` as a native multiple-dropdowns
+question. Also reads Digital Creativity `dc-question-bank/v1` banks. Essay rubrics go
+to a private `*-grader-notes.md`, never into the zip. Check with
+`validate-canvas-qti.py`. Import via: *Settings → Import Course Content → QTI .zip file*.
+See `CANVAS-QTI-RULES.md`.
+
 ---
 
 ## Anti-AI Question Design
@@ -234,6 +243,8 @@ exam-forge/
 ├── reference.md
 ├── anti-ai-playbook.md
 ├── BLACKBOARD-QTI-RULES.md
+├── CANVAS-QTI-RULES.md
+├── samples/                ← public demo banks + generated Canvas zips
 ├── templates/
 │   ├── gitignore-snippet.txt
 │   └── README.md
@@ -247,7 +258,9 @@ exam-forge/
     ├── yaml-to-moodle-xml.js
     ├── yaml-to-gift.js
     ├── yaml-to-qti.js
-    └── yaml-to-bb-txt.js
+    ├── yaml-to-bb-txt.js
+    ├── yaml-to-canvas-qti.js
+    └── validate-canvas-qti.py
 ```
 
 ---
@@ -258,6 +271,7 @@ exam-forge/
 |------|---------|
 | `reference.md` | Complete format specs: YAML schema, Moodle XML, GIFT, Blackboard TXT, QTI 2.1 |
 | `anti-ai-playbook.md` | Detailed anti-AI techniques, honeypot design, statistical fingerprinting |
+| `CANVAS-QTI-RULES.md` | Canvas QTI 1.2 package rules, type mapping, validation, import steps |
 | `PORTABILITY.md` | Copy this pack to another course repo |
 | `templates/gitignore-snippet.txt` | Lines to add to `.gitignore` |
 | `scripts/validate-exam.js` | Schema, points, XHTML, bias, and anti-AI linter |

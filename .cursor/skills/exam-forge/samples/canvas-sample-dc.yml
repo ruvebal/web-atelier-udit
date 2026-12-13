@@ -1,0 +1,63 @@
+# Sample bank for the Canvas QTI exporter — Digital Creativity (UEM).
+# PUBLIC FIXTURE in the dc-question-bank/v1 shape used by
+# digital-creativity-uem/digital-creativity-pedagogy/excellence/assessment/question-bank.yml.
+# Invented demo items, not taken from the private bank. Not a real exam.
+#
+#   node ../scripts/yaml-to-canvas-qti.js --input=canvas-sample-dc.yml \
+#     --outdir=out/canvas-sample-dc-canvas-qti --zip=out/canvas-sample-dc-canvas-qti.zip \
+#     --lesson-base=https://ruvebal.github.io/digital-creativity-uem
+schema: dc-question-bank/v1
+phase: SAMPLE
+status: sample
+units:
+  I1:
+    slug: i-1-digital-images
+    lesson: /lessons/en/digital-creativity-i/i-1-digital-images/
+  I3:
+    slug: i-3-color-bitmaps
+    lesson: /lessons/en/digital-creativity-i/i-3-color-bitmaps/
+questions:
+  - id: S-01
+    unit: I3
+    ra: LO2
+    type: mcq
+    bloom: understand
+    stem: A lookbook image is 3000 × 2000 px. Printed at 300 ppi, how wide is it?
+    answer: 10 inches (25.4 cm).
+    distractors:
+      - 30 inches, because ppi does not affect print size.
+      - 3 inches, because each inch holds 1000 pixels.
+      - It depends only on the JPEG quality setting.
+    where: Lab, "Resolution and output"
+  - id: S-02
+    unit: I3
+    ra: LO2
+    type: mcq
+    bloom: understand
+    stem: Why does a saturated RGB fuchsia often look duller in a CMYK proof?
+    answer: It lies outside the CMYK gamut, so it is mapped to the nearest printable colour.
+    distractors:
+      - CMYK files store fewer pixels than RGB files.
+      - Printers add black to every colour on purpose.
+      - Screens always display colours darker than paper.
+    where: Masterclass, "Colour spaces"
+  - id: S-03
+    unit: I1
+    ra: LO5
+    type: short
+    bloom: remember
+    stem: Name one difference between a raster and a vector fashion illustration.
+    answer: Raster stores pixels and loses quality when enlarged; vector stores paths and scales without loss.
+    where: Masterclass, "Image types"
+  - id: S-04
+    unit: I1
+    ra: LO5
+    type: case
+    bloom: apply
+    stem: >-
+      A brand sends you a 72 ppi web banner and asks for it on a 2 m shop-window vinyl.
+      Write two sentences: what you tell the client, and what you ask them for instead.
+    answer: >-
+      Upscaling the banner will blur at that size; ask for the vector logo and high-resolution
+      source photography, or plan a re-shoot sized for print.
+    where: Lab Exercise 2
