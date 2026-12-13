@@ -36,6 +36,7 @@ Modes:
   --bb-txt-only       validate + Blackboard TXT
   --canvas-only       validate + Canvas QTI 1.2 ZIP (+ zip check)
   --bb-split          QTI export + split essay/auto ZIPs for /10 scoring
+  --bb-split-value    QTI export + one ZIP per point value (e.g. 3/2/6/10 pt)
   --validate-only     validate only, no export
   --skip-validation   export without validation
 
@@ -126,9 +127,31 @@ export_gift() {
     --output="${GIFT_OUT}"
 }
 
+# Blackboard rejects the whole package if one item is malformed XML (RULE 8).
+check_qti_xml() {
+  local dir="$1"
+  if ! command -v xmllint >/dev/null 2>&1; then
+    echo "⚠️  xmllint not found — skipping XML well-formedness check for ${dir}" >&2
+    return 0
+  fi
+  local bad=0
+  while IFS= read -r -d '' f; do
+    if ! xmllint --noout "$f" 2>/dev/null; then
+      echo "❌ Malformed XML: $f" >&2
+      xmllint --noout "$f" 2>&1 | head -2 >&2
+      bad=1
+    fi
+  done < <(find "${dir}" -name '*.xml' -print0)
+  if [[ ${bad} -ne 0 ]]; then
+    echo "❌ ${dir}: fix the YAML (escape literal tags as &lt;tag&gt;) and re-export — Blackboard would reject this ZIP." >&2
+    return 1
+  fi
+}
+
 zip_qti_dir() {
   local dir="$1"
   local zip_path="$2"
+  check_qti_xml "${dir}" || exit 1
   rm -f "${zip_path}"
   (cd "${dir}" && zip -r "${zip_path}" . -x "*.DS_Store") >/dev/null
 }
@@ -155,6 +178,22 @@ export_qti() {
     zip_qti_dir "${AUTO_QTI}" "${OUT_DIR_ABS}/${BASE}-auto-qti.zip"
     echo "Essay pool ZIP (set 0.5 pt when adding): ${OUT_DIR_ABS}/${BASE}-essays-qti.zip"
     echo "Auto pool ZIP (set 0.25 pt when adding): ${OUT_DIR_ABS}/${BASE}-auto-qti.zip"
+  fi
+
+  if [[ "${MODE}" == "--bb-split-value" ]]; then
+    echo "━━━ Blackboard split banks (one per point value) ━━━"
+    # Drop tiers from earlier runs so a changed point value can't ship stale items.
+    rm -rf "${OUT_DIR}/${BASE}"-*pt-qti "${OUT_DIR_ABS}/${BASE}"-*pt-qti.zip
+    node "${SCRIPT_DIR}/yaml-to-qti.js" \
+      --input="${INPUT}" \
+      --outdir="${QTI_OUT}" \
+      --split-by-value
+    for tier_dir in "${OUT_DIR}/${BASE}"-*pt-qti; do
+      [[ -d "${tier_dir}" ]] || continue
+      tier_zip="${OUT_DIR_ABS}/$(basename "${tier_dir}").zip"
+      zip_qti_dir "${tier_dir}" "${tier_zip}"
+      echo "Tier ZIP: ${tier_zip}  (set the points shown in its name when adding)"
+    done
   fi
 }
 
@@ -201,6 +240,9 @@ case "${MODE}" in
     ;;
   --bb-split)
     run_validation; BB_SPLIT_POINTS=1 export_qti
+    ;;
+  --bb-split-value)
+    run_validation; export_qti
     ;;
   --bb-txt-only)
     run_validation; export_bb_txt

@@ -14,16 +14,20 @@
  *   - answers[] required for multichoice / truefalse
  *   - subquestions[] required for matching
  *   - groups[] required for gapselect
- *   - XHTML validity of question stems (well-formed tags)
+ *   - XHTML well-formedness of every raw-markup field (stem, generalfeedback,
+ *     answer feedback, feedback_true/false): nesting, self-closed void elements,
+ *     escaped & and <  — QTI embeds these verbatim, one bad item rejects the ZIP
  *   - Fraction values: at least one answer with fraction > 0 for MCQ
  *
  * Checks (warnings):
  *   - metadata.total_points vs actual sum
  *   - MCQ longest-answer bias (correct answer is longest)
+ *   - MCQ shortest-answer bias (correct answer is shortest in > 50% of MCQs)
+ *   - Key-position concentration (> 50% of keys at one source position)
  *   - Anti-AI local-anchor coverage (< 20%)
  *   - Anti-AI honeypot coverage heuristic (informational)
  *   - Missing feedback on MCQ answers
- *   - Essay without grader_info
+ *   - Essay without a rubric (grader_info empty, whitespace or comment-only)
  */
 
 const fs = require('fs');
@@ -57,20 +61,57 @@ function parseArgs(argv) {
   return args;
 }
 
+const VOID_ELEMENTS = new Set(['br', 'hr', 'img', 'input', 'meta', 'link', 'area', 'base', 'col', 'embed', 'source', 'track', 'wbr']);
+
+/**
+ * Stack-based XHTML check. QTI embeds these fields verbatim as XML, so HTML
+ * leniency does not apply: void elements must self-close (<br/>, <img .../>),
+ * tags must nest, and a literal "<img>" in prose must be written &lt;img&gt;.
+ * Returns null when well-formed, otherwise a short reason.
+ */
+function xhtmlProblem(html) {
+  if (!html || typeof html !== 'string') return null;
+  // CDATA is opaque to XML: drop it before scanning for tags and entities.
+  const text = html.trim().replace(/<!\[CDATA\[[\s\S]*?\]\]>/g, '');
+  if (!text.includes('<') && !text.includes('&')) return null;
+  const unescapedAmp = text.match(/&(?!amp;|lt;|gt;|quot;|apos;|#39;|#\d+;|#x[0-9a-fA-F]+;)/);
+  if (unescapedAmp) return 'unescaped & (write &amp;)';
+  const stack = [];
+  const tagRe = /<(\/?)([a-zA-Z][a-zA-Z0-9-]*)\b((?:"[^"]*"|'[^']*'|[^>"'])*)>|<!--[\s\S]*?-->/g;
+  let m;
+  while ((m = tagRe.exec(text)) !== null) {
+    if (m[0].startsWith('<!--')) continue;
+    const closing = m[1] === '/';
+    const name = m[2]; // XML is case-sensitive: <P>…</p> must fail
+    const selfClosing = /\/\s*$/.test(m[3]);
+    if (closing) {
+      const top = stack.pop();
+      if (top !== name) return `</${name}> closes <${top || 'nothing'}>`;
+    } else if (selfClosing) {
+      continue;
+    } else if (VOID_ELEMENTS.has(name.toLowerCase())) {
+      return `<${name}> must self-close as <${name}/> (or escape it as &lt;${name}&gt; if it is prose)`;
+    } else {
+      stack.push(name);
+    }
+  }
+  if (stack.length) return `unclosed <${stack[stack.length - 1]}>`;
+  if (/<(?![a-zA-Z\/!])/.test(text)) return 'bare < (write &lt;)';
+  return null;
+}
+
 function isWellFormedXhtml(html) {
-  if (!html || typeof html !== 'string') return true;
-  const trimmed = html.trim();
-  if (!trimmed.includes('<')) return true;
-  const openTags = (trimmed.match(/<([a-zA-Z][a-zA-Z0-9]*)\b[^>]*(?<!\/)>/g) || [])
-    .map(t => t.match(/<([a-zA-Z][a-zA-Z0-9]*)/)[1].toLowerCase());
-  const closeTags = (trimmed.match(/<\/([a-zA-Z][a-zA-Z0-9]*)>/g) || [])
-    .map(t => t.match(/<\/([a-zA-Z][a-zA-Z0-9]*)/)[1].toLowerCase());
-  const voidElements = new Set(['br', 'hr', 'img', 'input', 'meta', 'link', 'area', 'base', 'col', 'embed', 'source', 'track', 'wbr']);
-  const nonVoidOpen = openTags.filter(t => !voidElements.has(t));
-  if (nonVoidOpen.length !== closeTags.length) return false;
-  const unescapedAmpersands = trimmed.match(/&(?!amp;|lt;|gt;|quot;|#39;|#\d+;|#x[0-9a-fA-F]+;)/g);
-  if (unescapedAmpersands) return false;
-  return true;
+  return xhtmlProblem(html) === null;
+}
+
+/** Fields the QTI/Moodle exporters embed as raw markup (answers[].text is escaped by exporters). */
+function rawHtmlFields(q) {
+  const fields = [['question stem', q.question], ['generalfeedback', q.generalfeedback]];
+  if (Array.isArray(q.answers)) {
+    q.answers.forEach((a, i) => fields.push([`answers[${i}].feedback`, a && a.feedback]));
+  }
+  fields.push(['feedback_true', q.feedback_true], ['feedback_false', q.feedback_false]);
+  return fields.filter(([, v]) => typeof v === 'string' && v.trim());
 }
 
 function hasLocalAnchor(questionText, graderInfo, lessonRef) {
@@ -131,6 +172,8 @@ function validate(inputPath) {
   let actualPoints = 0;
   let mcqCount = 0;
   let longestBiasCount = 0;
+  let shortestKeyCount = 0;
+  const keyPositions = [];
   let localAnchorCount = 0;
   let totalObjective = 0;
 
@@ -163,9 +206,10 @@ function validate(inputPath) {
     const pts = Number(q.points) || 0;
     actualPoints += pts;
 
-    // XHTML check
-    if (q.question && !isWellFormedXhtml(q.question)) {
-      errors.push(`${label}: question stem has malformed XHTML (unclosed tags or unescaped &)`);
+    // XHTML check — every field exporters embed as raw markup
+    for (const [field, html] of rawHtmlFields(q)) {
+      const problem = xhtmlProblem(html);
+      if (problem) errors.push(`${label}: ${field} has malformed XHTML — ${problem}`);
     }
 
     // Local anchor detection (question, grader_info, lesson_ref)
@@ -207,6 +251,10 @@ function validate(inputPath) {
       const allAnswerLengths = q.answers.map(a => (a.text || '').length);
       const maxLen = Math.max(...allAnswerLengths);
 
+      const minLen = Math.min(...allAnswerLengths);
+      if (correctAnswers.length === 1 && (correctAnswers[0].text || '').length === minLen) shortestKeyCount++;
+      if (correctAnswers.length === 1) keyPositions.push(q.answers.indexOf(correctAnswers[0]));
+
       for (const ca of correctAnswers) {
         const correctLen = (ca.text || '').length;
         if (correctLen === maxLen && correctLen > 0) {
@@ -237,8 +285,8 @@ function validate(inputPath) {
     }
 
     if (q.type === 'essay') {
-      if (!q.grader_info) {
-        warnings.push(`${label}: essay without grader_info — consider adding a rubric`);
+      if (!String(q.grader_info || '').replace(/<!--[\s\S]*?-->/g, '').trim()) {
+        warnings.push(`${label}: essay without a rubric in grader_info (empty or comment-only) — markers will grade inconsistently`);
       }
     }
   }
@@ -271,6 +319,19 @@ function validate(inputPath) {
     }
     if (mcqCount > 0 && longestBiasCount > 0) {
       warnings.push(`Longest-answer bias: ${longestBiasCount}/${mcqCount} MCQs have correct answer as longest option`);
+    }
+    // Inverse cue: padding distractors makes "pick the shortest" a winning strategy.
+    if (mcqCount >= 5 && shortestKeyCount / mcqCount > 0.5) {
+      warnings.push(`Shortest-answer bias: ${shortestKeyCount}/${mcqCount} MCQs have the correct answer as the SHORTEST option — trim distractors or lengthen keys`);
+    }
+    // Key-position concentration: harmless only if the LMS shuffles; exporters may not.
+    if (keyPositions.length >= 5) {
+      const counts = {};
+      for (const p of keyPositions) counts[p] = (counts[p] || 0) + 1;
+      const [pos, n] = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
+      if (n / keyPositions.length > 0.5) {
+        warnings.push(`Key-position concentration: ${n}/${keyPositions.length} single-answer MCQs keyed at option ${String.fromCharCode(65 + Number(pos))} in source order — make sure the export or LMS shuffles`);
+      }
     }
   }
 
