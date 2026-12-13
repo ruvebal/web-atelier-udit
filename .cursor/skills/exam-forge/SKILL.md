@@ -154,7 +154,7 @@ Import via: *Tests, Surveys, and Pools → Pools → Upload Questions*.
 
 Canvas-flavoured QTI 1.2 zip (the shape Canvas exports itself) with points and
 types in item metadata. All five types, `gapselect` as a native multiple-dropdowns
-question. Also reads Digital Creativity `dc-question-bank/v1` banks. Essay rubrics go
+question. Also reads the UEM course banks `dc-question-bank/v1` (Digital Creativity) and `ct-question-bank/v1` (Creativity Techniques). Essay rubrics go
 to a private `*-grader-notes.md`, never into the zip. Check with
 `validate-canvas-qti.py`. Import via: *Settings → Import Course Content → QTI .zip file*.
 See `CANVAS-QTI-RULES.md`.

@@ -88,8 +88,8 @@ BB_TXT_OUT="${OUT_DIR}/${BASE}-bb-pool.txt"
 CANVAS_OUT="${OUT_DIR}/${BASE}-canvas-qti"
 CANVAS_ZIP="${OUT_DIR_ABS}/${BASE}-canvas-qti.zip"
 
-# dc-question-bank/v1 sources (Digital Creativity) only go through the Canvas path.
-is_dc_bank() { grep -q '^schema: *dc-question-bank/' "${INPUT}"; }
+# dc-/ct-question-bank/v1 sources (UEM: Digital Creativity, Creativity Techniques) only go through the Canvas path.
+is_dc_bank() { grep -Eq '^schema: *(dc|ct)-question-bank/' "${INPUT}"; }
 
 # --- Validation gate ---
 run_validation() {
