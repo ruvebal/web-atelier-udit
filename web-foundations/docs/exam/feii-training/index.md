@@ -6,5 +6,6 @@ lang: es
 permalink: /exam/feii-training/
 exam_data: exam-2627-feii-training
 exam_storage_key: exam-feii-training-v2
+review_deck: /tracks/feii/concepts-review/
 robots: noindex
 ---

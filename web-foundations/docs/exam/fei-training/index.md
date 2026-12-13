@@ -6,5 +6,6 @@ lang: es
 permalink: /exam/fei-training/
 exam_data: exam-2627-fei-training
 exam_storage_key: exam-fei-training-v2
+review_deck: /tracks/fei/concepts-review/
 robots: noindex
 ---

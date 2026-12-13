@@ -88,7 +88,8 @@ function registerExamApp() {
 		},
 
 		setMode(mode) {
-			if (mode === 'review' && !this.submitted) return;
+			// Review is open any time except in the middle of a timed attempt.
+			if (mode === 'review' && this.mode === 'exam' && !this.submitted) return;
 			if (mode === 'exam' && this.submitted) return;
 			this.mode = mode;
 			window.location.hash = `mode=${mode}`;

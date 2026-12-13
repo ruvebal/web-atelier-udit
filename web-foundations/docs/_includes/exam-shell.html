@@ -25,13 +25,17 @@
 					<span class="exam-meta-item" x-text="totalPoints + ' pts'"></span>
 					<span class="exam-meta-sep" x-show="mode === 'exam'">·</span>
 					<span class="exam-timer" x-show="mode === 'exam'" x-text="timerDisplay"></span>
+					{%- if page.review_deck %}
+					<span class="exam-meta-sep">·</span>
+					<a class="exam-meta-item exam-deck-link" href="{{ page.review_deck | relative_url }}">Deck de repaso →</a>
+					{%- endif %}
 				</div>
 			</div>
 
 			<div class="exam-mode-bar" role="group" aria-label="Modo de examen">
 				<button type="button" class="exam-mode-btn" :class="{ 'active': mode === 'study' }" @click="setMode('study')">Estudio</button>
 				<button type="button" class="exam-mode-btn" :class="{ 'active': mode === 'exam' }" @click="setMode('exam')">Simulacro</button>
-				<button type="button" class="exam-mode-btn" :class="{ 'active': mode === 'review' }" @click="setMode('review')" :disabled="!submitted">Repaso</button>
+				<button type="button" class="exam-mode-btn" :class="{ 'active': mode === 'review' }" @click="setMode('review')" :disabled="mode === 'exam' && !submitted" :title="mode === 'exam' && !submitted ? 'Disponible al entregar el simulacro' : 'Ver todas las respuestas correctas y el feedback'">Repaso</button>
 			</div>
 
 			<div class="exam-progress-bar" role="progressbar"
@@ -180,7 +184,7 @@
 					x-show="mode === 'exam' && !submitted"
 					@click="submitExam()"
 					:disabled="answeredCount < totalQuestions">Enviar simulacro</button>
-			<div class="exam-score" x-show="submitted || mode === 'review'">
+			<div class="exam-score" x-show="submitted">
 				<span class="exam-score-label">Puntuación auto:</span>
 				<span class="exam-score-value" x-text="score + '/' + scorablePoints + ' pts'"></span>
 				<span class="exam-score-pct" x-text="'(' + scorePct + '%)'"></span>
