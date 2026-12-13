@@ -38,7 +38,7 @@ function registerExamApp() {
 			slides.forEach((slide) => {
 				const id = slide.dataset.qId || slide.id.replace('slide-', '');
 				const type = slide.dataset.qType || 'multichoice';
-				const pts = parseInt(slide.dataset.qPoints, 10);
+				const pts = parseFloat(slide.dataset.qPoints); // decimals: 0.12, 2.5 …
 				this.questions.push({ id, type });
 				this.questionTypes[id] = type;
 				this.questionPoints[id] = Number.isFinite(pts) ? pts : 0;
@@ -61,7 +61,8 @@ function registerExamApp() {
 			});
 
 			this.totalQuestions = this.questions.length;
-			this.totalPoints = Object.values(this.questionPoints).reduce((a, b) => a + b, 0);
+			this.totalPoints = Math.round(Object.values(this.questionPoints).reduce((a, b) => a + b, 0) * 100) / 100;
+			this.scorablePoints = Math.round(this.scorablePoints * 100) / 100;
 
 			const hash = window.location.hash;
 			if (hash.includes('mode=exam')) this.setMode('exam');
@@ -241,7 +242,7 @@ function registerExamApp() {
 				if (q.type === 'essay') continue;
 				if (this.isCorrect(q.id)) total += this.questionPoints[q.id] || 0;
 			}
-			this.score = total;
+			this.score = Math.round(total * 100) / 100;
 		},
 
 		startTimer() {

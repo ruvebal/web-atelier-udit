@@ -5,6 +5,6 @@ layout: exam
 lang: es
 permalink: /exam/fei-training/
 exam_data: exam-2627-fei-training
-exam_storage_key: exam-fei-training-v1
+exam_storage_key: exam-fei-training-v2
 robots: noindex
 ---

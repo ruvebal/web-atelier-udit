@@ -5,6 +5,6 @@ layout: exam
 lang: es
 permalink: /exam/feii-training/
 exam_data: exam-2627-feii-training
-exam_storage_key: exam-feii-training-v1
+exam_storage_key: exam-feii-training-v2
 robots: noindex
 ---
