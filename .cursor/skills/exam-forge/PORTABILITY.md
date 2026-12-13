@@ -23,6 +23,7 @@ exam-forge/
 ├── reference.md
 ├── anti-ai-playbook.md
 ├── BLACKBOARD-QTI-RULES.md
+├── CANVAS-QTI-RULES.md
 ├── templates/
 │   └── gitignore-snippet.txt
 └── scripts/
@@ -34,7 +35,9 @@ exam-forge/
     ├── yaml-to-moodle-xml.js
     ├── yaml-to-gift.js
     ├── yaml-to-qti.js
-    └── yaml-to-bb-txt.js
+    ├── yaml-to-bb-txt.js
+    ├── yaml-to-canvas-qti.js
+    └── validate-canvas-qti.py
 ```
 
 ---

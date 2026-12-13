@@ -2,7 +2,7 @@
 # Export a YAML exam bank to all supported LMS formats.
 #
 # 1. Validates the bank (schema, points, XHTML, bias checks).
-# 2. Exports to Moodle XML, Moodle GIFT, Blackboard QTI 2.1, Blackboard TXT.
+# 2. Exports to Moodle XML, Moodle GIFT, Blackboard QTI 2.1, Blackboard TXT, Canvas QTI 1.2.
 # 3. Creates a ready-to-upload ZIP for Blackboard (imsmanifest.xml at root).
 #
 # Portability: see ../PORTABILITY.md
@@ -14,6 +14,7 @@
 #   ./export-exam.sh my-exam.yml --qti-only
 #   ./export-exam.sh my-exam.yml --gift-only
 #   ./export-exam.sh my-exam.yml --bb-txt-only
+#   ./export-exam.sh my-exam.yml --canvas-only
 #   ./export-exam.sh my-exam.yml --validate-only
 #   ./export-exam.sh my-exam.yml --skip-validation
 #   EXAM_FORGE_OUT=private/exams-out ./export-exam.sh private/exams/my-exam.yml
@@ -33,6 +34,7 @@ Modes:
   --gift-only         validate + Moodle GIFT
   --qti-only          validate + Blackboard QTI + ZIP
   --bb-txt-only       validate + Blackboard TXT
+  --canvas-only       validate + Canvas QTI 1.2 ZIP (+ zip check)
   --bb-split          QTI export + split essay/auto ZIPs for /10 scoring
   --validate-only     validate only, no export
   --skip-validation   export without validation
@@ -83,9 +85,18 @@ MOODLE_OUT="${OUT_DIR}/${BASE}-moodle.xml"
 GIFT_OUT="${OUT_DIR}/${BASE}.gift.txt"
 QTI_OUT="${OUT_DIR}/${BASE}-qti"
 BB_TXT_OUT="${OUT_DIR}/${BASE}-bb-pool.txt"
+CANVAS_OUT="${OUT_DIR}/${BASE}-canvas-qti"
+CANVAS_ZIP="${OUT_DIR_ABS}/${BASE}-canvas-qti.zip"
+
+# dc-question-bank/v1 sources (Digital Creativity) only go through the Canvas path.
+is_dc_bank() { grep -q '^schema: *dc-question-bank/' "${INPUT}"; }
 
 # --- Validation gate ---
 run_validation() {
+  if is_dc_bank; then
+    echo "━━━ dc-question-bank source: exam-forge schema validation skipped (checked on the Canvas zip) ━━━"
+    return
+  fi
   echo "━━━ Validating bank ━━━"
   if node "${SCRIPT_DIR}/validate-exam.js" --input="${INPUT}"; then
     echo ""
@@ -154,6 +165,20 @@ export_bb_txt() {
     --output="${BB_TXT_OUT}"
 }
 
+export_canvas() {
+  echo "━━━ Canvas QTI 1.2 (Classic Quizzes / New Quizzes import) ━━━"
+  node "${SCRIPT_DIR}/yaml-to-canvas-qti.js" \
+    --input="${INPUT}" \
+    --outdir="${CANVAS_OUT}" \
+    --zip="${CANVAS_ZIP}" \
+    ${CANVAS_ARGS:-}
+  if command -v python3 >/dev/null 2>&1; then
+    python3 "${SCRIPT_DIR}/validate-canvas-qti.py" "${CANVAS_ZIP}" ${CANVAS_DTD:+--dtd="${CANVAS_DTD}"}
+  else
+    echo "python3 not found: skipped validate-canvas-qti.py"
+  fi
+}
+
 # --- Main ---
 echo "Output directory: ${OUT_DIR}"
 echo ""
@@ -163,7 +188,7 @@ case "${MODE}" in
     run_validation
     ;;
   --skip-validation)
-    export_moodle; echo ""; export_gift; echo ""; export_qti; echo ""; export_bb_txt
+    export_moodle; echo ""; export_gift; echo ""; export_qti; echo ""; export_bb_txt; echo ""; export_canvas
     ;;
   --moodle-only)
     run_validation; export_moodle
@@ -180,17 +205,27 @@ case "${MODE}" in
   --bb-txt-only)
     run_validation; export_bb_txt
     ;;
+  --canvas-only)
+    run_validation; export_canvas
+    ;;
   all|*)
     run_validation
+    if is_dc_bank; then
+      export_canvas
+      exit 0
+    fi
     export_moodle; echo ""
     export_gift; echo ""
     export_qti; echo ""
     export_bb_txt
+    echo ""
+    export_canvas
     echo ""
     echo "━━━ Summary ━━━"
     echo "  Moodle XML:     ${MOODLE_OUT}"
     echo "  Moodle GIFT:    ${GIFT_OUT}"
     echo "  Blackboard QTI: ${OUT_DIR}/${BASE}-qti.zip"
     echo "  Blackboard TXT: ${BB_TXT_OUT}"
+    echo "  Canvas QTI:     ${CANVAS_ZIP}"
     ;;
 esac

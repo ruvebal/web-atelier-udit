@@ -1,0 +1,3 @@
+out/*-canvas-qti/
+# Sample Canvas zips are committed on purpose (root .gitignore ignores *.zip)
+!out/*-canvas-qti.zip

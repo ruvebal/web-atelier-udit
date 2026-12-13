@@ -7,3 +7,4 @@ private/exams-out/
 *-moodle.xml
 *-qti/
 *-qti.zip
+*-grader-notes.md

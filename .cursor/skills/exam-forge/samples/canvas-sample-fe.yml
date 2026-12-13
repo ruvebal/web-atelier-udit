@@ -1,0 +1,123 @@
+# Sample bank for the Canvas QTI exporter — Front-End (FE-I / FE-II).
+# PUBLIC FIXTURE: invented demo items that exercise every exam-forge question type.
+# Not a real exam. Real banks live in private/exams/ (gitignored).
+#
+#   node ../scripts/yaml-to-canvas-qti.js --input=canvas-sample-fe.yml \
+#     --outdir=out/canvas-sample-fe-canvas-qti --zip=out/canvas-sample-fe-canvas-qti.zip
+metadata:
+  title: 'Front-End — examen de muestra (Canvas)'
+  course: 'FE-I / FE-II — muestra'
+  duration_minutes: 20
+  total_points: 10
+  language: es
+  date_created: '2026-12-13'
+  author: 'Rubén Vega Balbás, PhD'
+
+categories:
+  - id: html-css
+    name: 'HTML y CSS'
+    description: 'Semántica, cascada y layout'
+  - id: js
+    name: 'JavaScript'
+    description: 'DOM, eventos y asincronía'
+
+questions:
+  - id: q001
+    category: html-css
+    type: multichoice
+    name: 'Elemento semántico para navegación'
+    points: 1
+    single: true
+    question: |
+      <p>¿Qué elemento agrupa los enlaces principales de navegación de un sitio?</p>
+    answers:
+      - text: '<section role="menu">'
+        fraction: 0
+        feedback: '<code>section</code> agrupa contenido temático; <code>role="menu"</code> es para menús de aplicación.'
+      - text: '<nav>'
+        fraction: 100
+        feedback: '<code>nav</code> expone un landmark de navegación a los lectores de pantalla.'
+      - text: '<header> con una lista <ul>'
+        fraction: 0
+        feedback: 'Un header puede contener la navegación, pero no la declara como landmark.'
+      - text: '<menu> dentro de <aside>'
+        fraction: 0
+        feedback: '<code>menu</code> es una lista de comandos, no navegación del sitio.'
+    lesson_ref: 'https://ruvebal.github.io/web-atelier-udit/'
+    lesson_label: 'Web Atelier — HTML semántico'
+
+  - id: q002
+    category: html-css
+    type: multichoice
+    name: 'Propiedades que crean contexto de apilamiento'
+    points: 2
+    single: false
+    question: |
+      <p>Marca <strong>todas</strong> las declaraciones que crean un nuevo contexto de apilamiento en un elemento <code>position: static</code>.</p>
+    answers:
+      - text: 'opacity: 0.9'
+        fraction: 50
+        feedback: 'Cualquier opacidad menor que 1 crea contexto de apilamiento.'
+      - text: 'transform: scale(1)'
+        fraction: 50
+        feedback: 'Todo transform distinto de none lo crea, aunque no cambie nada visualmente.'
+      - text: 'margin-inline: 2rem auto'
+        fraction: 0
+        feedback: 'Los márgenes no afectan al apilamiento.'
+      - text: 'display: inline-block'
+        fraction: 0
+        feedback: 'Cambiar el tipo de caja no crea contexto de apilamiento.'
+    generalfeedback: '<p>Opacidad menor que 1 y cualquier <code>transform</code> distinto de <code>none</code> crean contexto de apilamiento.</p>'
+
+  - id: q003
+    category: js
+    type: truefalse
+    name: 'await fuera de async'
+    points: 1
+    correct: false
+    question: |
+      <p>En un script clásico (no módulo), <code>await</code> puede usarse en el nivel superior.</p>
+    generalfeedback: '<p>El <em>top-level await</em> solo está disponible en módulos ES (<code>type="module"</code>).</p>'
+
+  - id: q004
+    category: html-css
+    type: matching
+    name: 'Unidades CSS'
+    points: 2
+    question: |
+      <p>Relaciona cada unidad con aquello a lo que es relativa.</p>
+    subquestions:
+      - premise: 'rem'
+        answer: 'Tamaño de fuente del elemento raíz'
+      - premise: 'vw'
+        answer: 'Ancho del viewport'
+      - premise: 'em'
+        answer: 'Tamaño de fuente del propio elemento'
+      - premise: 'cqi'
+        answer: 'Tamaño inline del contenedor de consulta'
+
+  - id: q005
+    category: js
+    type: gapselect
+    name: 'Eventos del DOM'
+    points: 1
+    question: |
+      <p>Para reaccionar a un clic usamos [[1]], y para evitar el envío de un formulario llamamos a [[3]].</p>
+    groups:
+      - group: 1
+        options: ['addEventListener', 'attachEvent']
+      - group: 2
+        options: ['event.preventDefault()', 'event.stopPropagation()']
+    generalfeedback: '<p><code>attachEvent</code> es la API heredada de IE; <code>stopPropagation</code> no cancela la acción por defecto.</p>'
+
+  - id: p001
+    category: js
+    type: essay
+    name: 'Explica tu decisión de layout'
+    points: 3
+    response_lines: 10
+    question: |
+      <p>En tu proyecto final, ¿por qué elegiste Grid o Flexbox para la cabecera? Cita el selector concreto y una alternativa que descartaste.</p>
+    grader_info: |
+      <p>3 pt: nombra el selector, justifica con el eje (1D/2D) y descarta una alternativa con motivo.</p>
+      <p>1–2 pt: justificación genérica sin referencia al propio código.</p>
