@@ -65,7 +65,8 @@ Question and feedback HTML goes in `<mattext texttype="text/html">`, XML-escaped
 | `gapselect` | `multiple_dropdowns_question` | **native** in Canvas (Blackboard degrades it to essay). `[[n]]` follows Moodle semantics: option *n* counted across all groups is the key, and the dropdown lists every option in its group. The stem gets `[gap1]`, `[gap2]`… |
 | `essay` | `essay_question` | manually graded |
 
-`dc-question-bank/v1` (Digital Creativity) maps `mcq` → `multiple_choice_question`
+`dc-question-bank/v1` (Digital Creativity) and `ct-question-bank/v1` (Creativity Techniques,
+same shape) map `mcq` → `multiple_choice_question`
 (the key is placed at a stable pseudo-random position, and Canvas shuffle is on) and
 `short` / `case` → `essay_question`. Points default to `mcq:1, short:1, case:2`;
 override with `--points=mcq:1,short:2,case:3`. Filter with `--units=I1,I3` or

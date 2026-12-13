@@ -66,7 +66,7 @@ python3 validate-canvas-qti.py exam-canvas-qti.zip
 | `yaml-to-gift.js` | Moodle GIFT plain text |
 | `yaml-to-qti.js` | IMS QTI 2.1 package |
 | `yaml-to-bb-txt.js` | Blackboard tab-delimited pool |
-| `yaml-to-canvas-qti.js` | Canvas QTI 1.2 package + zip (also reads `dc-question-bank/v1`) |
+| `yaml-to-canvas-qti.js` | Canvas QTI 1.2 package + zip (also reads `dc-question-bank/v1` and `ct-question-bank/v1`) |
 | `validate-canvas-qti.py` | Canvas zip checker (structure, cross-refs, points; optional DTD / QTIMigrationTool) |
 | `export-exam.sh` | All of the above + Blackboard ZIP |
 | `resolve-path.js` | Shared cwd-first path resolution |
@@ -76,7 +76,7 @@ Canvas packaging rules: `../CANVAS-QTI-RULES.md` · samples: `../samples/`
 
 ## Digital Creativity banks
 
-`export-exam.sh` detects `schema: dc-question-bank/v1` and only builds the Canvas zip:
+`export-exam.sh` detects `schema: dc-question-bank/v1` or `ct-question-bank/v1` and only builds the Canvas zip:
 
 ```bash
 CANVAS_ARGS="--units=I1,I3 --points=mcq:1,short:1,case:2 --lesson-base=https://ruvebal.github.io/digital-creativity-uem" \

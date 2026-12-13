@@ -19,6 +19,7 @@
  * Accepted sources (auto-detected):
  *   - exam-forge YAML  (metadata / categories / questions)      → FE-I, FE-II, any course
  *   - dc-question-bank/v1 YAML (schema: dc-question-bank/v1)     → Digital Creativity (UEM)
+ *   - ct-question-bank/v1 YAML (schema: ct-question-bank/v1)     → Creativity Techniques (UEM), same shape
  *
  * Type mapping (exam-forge → Canvas):
  *   multichoice single:true  → multiple_choice_question
@@ -162,8 +163,21 @@ function generalFbCondition(hasGeneral) {
 // Normalized question: { id, type (exam-forge type), name, points, question (HTML),
 //   answers?, single?, subquestions?, groups?, generalFeedback, graderNotes }
 
+// UEM course banks share one shape: dc-question-bank/v1 (Digital Creativity) and
+// ct-question-bank/v1 (Creativity Techniques): units{} + questions[] of mcq/short/case.
+const UEM_BANK_COURSES = {
+  'dc-question-bank/': 'Digital Creativity',
+  'ct-question-bank/': 'Creativity Techniques',
+};
+
+function uemBankCourse(doc) {
+  if (typeof doc?.schema !== 'string') return null;
+  const prefix = Object.keys(UEM_BANK_COURSES).find((p) => doc.schema.startsWith(p));
+  return prefix ? UEM_BANK_COURSES[prefix] : null;
+}
+
 function isDcBank(doc) {
-  return typeof doc?.schema === 'string' && doc.schema.startsWith('dc-question-bank/');
+  return uemBankCourse(doc) !== null;
 }
 
 const DC_DEFAULT_POINTS = { mcq: 1, short: 1, case: 2 };
@@ -223,7 +237,7 @@ function adaptDcBank(doc, opts) {
   const status = doc.status || 'unknown';
   return {
     language: 'en',
-    title: opts.title || `Digital Creativity — knowledge test (${doc.phase || 'bank'})`,
+    title: opts.title || `${uemBankCourse(doc)} — knowledge test (${doc.phase || 'bank'})`,
     description: `Generated from ${doc.schema} (status: ${status}).`,
     status,
     questions,
