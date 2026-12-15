@@ -45,10 +45,11 @@ body.cr-deck {
 		sans-serif;
 }
 
-/* Fixed px: Reveal already scales the 1280×720 canvas, so a vw size would scale twice. */
+/* Fixed px: Reveal already scales the 1280×720 canvas, so a vw size would scale twice.
+ * 20px (was 24) keeps dense triad slides (table + thread + taught-in) inside the card. */
 .cr-deck .reveal {
 	color: rgb(var(--foreground));
-	font-size: 24px;
+	font-size: 20px;
 }
 
 .cr-deck .reveal .slides {
@@ -65,18 +66,18 @@ body.cr-deck {
 }
 
 .cr-deck .reveal h1 {
-	margin: 0.2rem 0 0.4rem;
-	font-size: clamp(2rem, 6.4vw, 3rem);
+	margin: 0.15rem 0 0.35rem;
+	font-size: clamp(1.7rem, 5.4vw, 2.55rem);
 }
 
 .cr-deck .reveal h2 {
-	margin: 0 0 0.75rem;
-	font-size: clamp(1.35rem, 4.8vw, 2rem);
+	margin: 0 0 0.55rem;
+	font-size: clamp(1.15rem, 4vw, 1.7rem);
 }
 
 .cr-deck .reveal p {
-	margin: 0 0 0.7rem;
-	line-height: 1.45;
+	margin: 0 0 0.55rem;
+	line-height: 1.4;
 }
 
 .cr-deck .reveal .slides > section {
@@ -84,7 +85,7 @@ body.cr-deck {
 	width: 62%;
 	max-height: calc(100vh - 5.25rem);
 	margin-top: 1.5rem;
-	padding: 2rem 2rem 1.6rem;
+	padding: 1.55rem 1.7rem 1.3rem;
 	overflow-y: auto;
 	scrollbar-gutter: stable;
 	border: 1px solid rgb(var(--foreground) / 0.16);
@@ -284,8 +285,8 @@ body.cr-deck--feii .cr-steps i {
 .cr-deck .reveal h2.cr-query {
 	padding-left: 0.9rem;
 	border-left: 4px solid rgb(var(--cr-query));
-	font-size: clamp(1.25rem, 4.2vw, 1.8rem);
-	line-height: 1.3;
+	font-size: clamp(1.1rem, 3.6vw, 1.55rem);
+	line-height: 1.28;
 }
 
 .cr-deck .reveal .cr-movement {
@@ -349,8 +350,8 @@ body.cr-deck--feii .cr-steps i {
 
 /* Board thread: spoken arc + non-negotiable bullets while presenting. */
 .cr-deck .reveal .cr-thread {
-	margin: 0.85rem 0 0;
-	padding: 0.55rem 0.7rem;
+	margin: 0.65rem 0 0;
+	padding: 0.45rem 0.65rem;
 	border-left: 3px solid rgb(var(--cr-concept));
 	background: rgb(var(--card) / 0.72);
 	border-radius: 0 0.35rem 0.35rem 0;
