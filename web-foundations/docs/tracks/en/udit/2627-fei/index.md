@@ -70,7 +70,7 @@ This is why performance and accessibility are taught here as **ethics rather tha
 
 **Front-End I** is UDIT's annual 6-ECTS course (150h total, 30h lab) for the Full-Stack and Data-Science & AI degrees. The track spans two semesters with a clear progression:
 
-- **Semester 1** — Vanilla JavaScript and CSS without frameworks. Students build a portfolio template through three grade levels (vanilla, Bootstrap+GSAP, Tailwind+Vite).
+- **Semester 1** — Vanilla JavaScript and CSS without frameworks. Graded project work is **SOW** plus the **Neoplastix / Mondrian** cohort integrator.
 - **Semester 2** — Modern React with AI-assisted development. Students complete 14 taught sessions from philosophy through deployment, then an individual React capstone project and final presentation.
 
 ### Annual Arc
@@ -115,7 +115,7 @@ The official 150-hour workload is **10 h lección magistral + 30 h laboratory + 
 | S10 | [Linting & Formatting: Professional Standards]({{ '/lessons/en/linting-and-formatting/'              | relative_url }}) | 1.5h      | 0.5h        | Prettier, ESLint, Stylelint, HTMLHint configuration               |
 | S11 | [GSAP: Typography & SVG Animation]({{ '/lessons/en/gsap/overview/'                                   | relative_url }}) · [SVG Technique Master Session]({{ '/lessons/en/web-animations/svg-master-session/' | relative_url }}) | 3h        | 1.5h        | Fair same-motion comparison plus best-in-show strengths; evaluate Lottie/Rive pipelines |
 | S12 | [Modern Web Design Trends]({{ '/lessons/en/modern-web-design-trends/'                                | relative_url }}) | 2h        | 1h          | Parallax, glassmorphism, neumorphism, dark mode demos             |
-| S13 | [Portfolio Template Brief (Semester 1 Project)]({{ '/lessons/en/portfolio-template-brief/challenge/' | relative_url }}) | 4h        | 1.5h        | Semester integrator: portfolio template in three levels           |
+| S13 | [Neoplastix / Mondrian (Semester 1 Project)]({{ '/lessons/en/assignments/neoplastix/' | relative_url }}) | 4h        | 1.5h        | Semester integrator: Neoplastix seats + live product brief           |
 {: .track-session-table}
 
 ### Semester 2 — React Modern (14 taught sessions + project + final)
@@ -151,7 +151,7 @@ By completing this track, students will be able to:
 - **Apply scalable architecture patterns** — From local state management to Context/Redux and server-side rendering
 - **Integrate real-world systems** — Public APIs, secure authentication, internationalization, and CI/CD deployment
 - **Practice agentic, AI-assisted development** — Docs-first methodology with architectural contracts, MCP tool boundaries (e.g. Astro Docs MCP in FE II, shadcn MCP in React), agent rules/skills, and critical validation — not prompt magic
-- **Ship professional applications** — From portfolio templates to data-driven dashboards with performance optimization
+- **Ship professional applications** — From the Neoplastix cohort product and SOW analysis to data-driven dashboards with performance optimization
 
 ---
 
@@ -159,14 +159,8 @@ By completing this track, students will be able to:
 
 ### Semester 1 Deliverables
 
-- **Portfolio Template Project** — Three-level progressive implementation:
-  - Grade 1 (Vanilla): HTML, CSS, JS fundamentals via CDN
-  - Grade 2 (Bootstrap+GSAP): Bootstrap 5 + GSAP animations via CDN, intermediate JS
-  - Grade 3 (Tailwind+Vite): Node/Vite setup, Tailwind, SPA with vanilla JS routing
 - **[Outstanding Websites Analysis (SOW)]({{ '/lessons/en/web-analysis/practice/' | relative_url }})** — Critical analysis of at least four award-winning sites (`/sow/` page, ATELIER methodology, ~10-minute pitch)
-- **[404 Hackathon: "404s to Mars"]({{ '/lessons/en/404/hackathon/' | relative_url }})** — Team sprint: custom Mars-themed 404 page, deployed via GitHub Pages (2h in class + refinement window)
-- **GitHub Repository** — Clean commit history, meaningful messages, README with live link
-- **Evidence per Session** — Commits, ATELIER reflections, and concept demonstrations
+- **[Neoplastix / Mondrian]({{ '/lessons/en/assignments/neoplastix/' | relative_url }})** — Semester-1 integrator: cohort seats on [neoplastix.crea-comm.net](https://neoplastix.crea-comm.net/); briefs and acceptance live on the product and in the `mondrian-project` repo
 
 ### Semester 2 Deliverables
 
@@ -188,7 +182,7 @@ By completing this track, students will be able to:
 | Component                                    | %   | Description                                                           |
 | -------------------------------------------- | --- | --------------------------------------------------------------------- |
 | Pruebas (Tests)                              | 30% | Written examinations covering theory and practical skills             |
-| Trabajos, entregables y proyectos (Projects) | 60% | Portfolio template (semester 1) + Individual React Capstone (semester 2) |
+| Trabajos, entregables y proyectos (Projects) | 60% | SOW + Neoplastix (semester 1) + Individual React Capstone (semester 2) |
 | Portafolio (Problem-solving portfolio)       | 10% | Resolution of problems, exercises, and reflections                    |
 {: .track-evaluation-table}
 
@@ -238,8 +232,8 @@ All studio assignments: [Assignments hub]({{ '/lessons/en/assignments/' | relati
 - **[AI Declaration & Oral Defence Rubric]({{ '/evaluation/shared/ai-declaration-oral-defence-rubric/' | relative_url }})** — Shared rubric for AI use declarations and oral defences
 - **[React Teaching Sequence]({{ '/lessons/en/react/' | relative_url }})** — Detailed semester 2 curriculum with dependency graph
 - **[Astro Teaching Sequence]({{ '/lessons/en/astro/' | relative_url }})** — FE II continuation: islands, SSR, Astro Docs MCP (preview for annual-track students)
-- **[Portfolio Template Brief]({{ '/lessons/en/portfolio-template-brief/plan/' | relative_url }})** — Semester 1 project specifications
-- **[Neoplastix assignment]({{ '/lessons/en/assignments/neoplastix/' | relative_url }})** — Mondrian / Neoplastix integrator (seat briefs on the live product)
+- **[Neoplastix assignment]({{ '/lessons/en/assignments/neoplastix/' | relative_url }})** — Semester 1 integrator (seat briefs on the live product)
+- **[SOW practice]({{ '/lessons/en/web-analysis/practice/' | relative_url }})** — Outstanding websites analysis (Semester 1)
 - **[Individual React Capstone Project]({{ '/lessons/en/react/geophysical-aggregator-project/' | relative_url }})** — Semester 2 individual project brief
 - **[Front-End II track]({{ '/tracks/en/feii/' | relative_url }})** — where this course continues in year 3
 - **[AI Practical Guide]({{ '/methodology/en/ai-practical-guide/' | relative_url }})** — when to plan, how to disclose, what you must defend

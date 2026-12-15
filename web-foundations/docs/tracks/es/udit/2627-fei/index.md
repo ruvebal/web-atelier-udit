@@ -71,7 +71,7 @@ Por eso rendimiento y accesibilidad se enseñan aquí como **ética, no como opt
 
 **Front-End I** es la asignatura anual de 6 ECTS (150 h totales, 30 h de laboratorio) de UDIT para los grados Full-Stack y Ciencia de Datos e IA. El track abarca dos semestres con una progresión clara:
 
-- **Semestre 1** — JavaScript y CSS vanilla sin frameworks. Los estudiantes construyen una plantilla de portfolio en tres niveles (vanilla, Bootstrap+GSAP, Tailwind+Vite).
+- **Semestre 1** — JavaScript y CSS vanilla sin frameworks. Los entregables calificados son el **SOW** y el integrador de cohort **Neoplastix / Mondrian**.
 - **Semestre 2** — React moderno con desarrollo asistido por IA. Catorce sesiones desde filosofía hasta despliegue, proyecto individual capstone en React y presentación final.
 
 ### Arco anual
@@ -116,7 +116,7 @@ La carga oficial de 150 h es **10 h lección magistral + 30 h laboratorio + 14 h
 | S10 | [Linting y formateo: estándares profesionales]({{ '/lessons/es/linting-and-formatting/'              | relative_url }}) | 1,5 h      | 0,5 h        | Prettier, ESLint, Stylelint, HTMLHint configuration               |
 | S11 | [GSAP: animación tipográfica y SVG]({{ '/lessons/es/gsap/overview/'                                   | relative_url }}) · [Sesión maestra: técnicas SVG]({{ '/lessons/es/web-animations/svg-master-session/' | relative_url }}) | 3 h        | 1,5 h        | Comparación con el mismo movimiento y ronda de especialidades; análisis de Lottie/Rive |
 | S12 | [Tendencias de diseño web moderno]({{ '/lessons/es/modern-web-design-trends/'                                | relative_url }}) | 2 h        | 1 h          | Parallax, glassmorphism, neumorphism, dark mode demos             |
-| S13 | [Brief plantilla portfolio (proyecto semestre 1)]({{ '/lessons/es/portfolio-template-brief/challenge/' | relative_url }}) | 4 h        | 1,5 h        | Integrador semestral: portfolio en tres niveles           |
+| S13 | [Neoplastix / Mondrian (integrador semestre 1)]({{ '/lessons/en/assignments/neoplastix/' | relative_url }}) | 4 h        | 1,5 h        | Integrador semestral: asientos Neoplastix + brief en vivo           |
 {: .track-session-table }
 
 ### Semestre 2 — React moderno (14 sesiones + proyecto + final)
@@ -152,7 +152,7 @@ Al completar este track, el estudiantado podrá:
 - **Aplicar patrones de arquitectura escalables** — Desde estado local hasta Context/Redux y renderizado en servidor
 - **Integrar sistemas reales** — APIs públicas, autenticación segura, internacionalización y despliegue CI/CD
 - **Practicar desarrollo agéntico asistido por IA** — Metodología docs-first con contratos arquitectónicos, límites MCP (p. ej. Astro Docs MCP en FE II, shadcn MCP en React), reglas/skills de agente y validación crítica
-- **Publicar aplicaciones profesionales** — Desde plantillas portfolio hasta dashboards con datos y optimización de rendimiento
+- **Publicar aplicaciones profesionales** — Desde el producto Neoplastix y el análisis SOW hasta dashboards con datos y optimización de rendimiento
 
 ---
 
@@ -160,14 +160,8 @@ Al completar este track, el estudiantado podrá:
 
 ### Entregables semestre 1
 
-- **Proyecto plantilla portfolio** — Implementación progresiva en tres niveles:
-  - Nivel 1 (Vanilla): HTML, CSS, JS vía CDN
-  - Nivel 2 (Bootstrap+GSAP): Bootstrap 5 + animaciones GSAP vía CDN
-  - Nivel 3 (Tailwind+Vite): Node/Vite, Tailwind, SPA con routing vanilla
 - **[Análisis de sitios destacados (SOW)]({{ '/lessons/es/analisis-web/practica/' | relative_url }})** — Análisis crítico de al menos cuatro sitios premiados (página `/sow/`, metodología ATELIER, pitch ~10 min)
-- **[Hackathon 404: «404s to Mars»]({{ '/lessons/en/404/hackathon/' | relative_url }})** — Sprint en equipo: página 404 temática Marte, desplegada en GitHub Pages (2 h en clase + ventana de refinamiento)
-- **Repositorio GitHub** — Historial limpio, mensajes de commit significativos, README con enlace en vivo
-- **Evidencia por sesión** — Commits, reflexiones ATELIER y demostración de conceptos
+- **[Neoplastix / Mondrian]({{ '/lessons/en/assignments/neoplastix/' | relative_url }})** — Integrador del semestre 1: asientos del cohort en [neoplastix.crea-comm.net](https://neoplastix.crea-comm.net/); briefs y aceptación en el producto y en el repo `mondrian-project`
 
 ### Entregables semestre 2
 
@@ -189,7 +183,7 @@ Al completar este track, el estudiantado podrá:
 | Componente                                    | %   | Descripción                                                           |
 | -------------------------------------------- | --- | --------------------------------------------------------------------- |
 | Pruebas                                      | 30 % | Exámenes escritos de teoría y práctica             |
-| Trabajos, entregables y proyectos | 60 % | Plantilla portfolio (sem. 1) + capstone React individual (sem. 2) |
+| Trabajos, entregables y proyectos | 60 % | SOW + Neoplastix (sem. 1) + capstone React individual (sem. 2) |
 | Portafolio de resolución de problemas       | 10 % | Resolución de problemas, ejercicios y reflexiones                    |
 {: .track-evaluation-table}
 
@@ -239,8 +233,8 @@ La asistencia IA sigue la **[Guía práctica de IA]({{ '/methodology/es/ai-pract
 - **[Declaración IA y rúbrica de defensa oral]({{ '/evaluation/shared/ai-declaration-oral-defence-rubric/' | relative_url }})** — Rúbrica compartida para declaraciones de uso de IA y defensas orales
 - **[Secuencia docente React]({{ '/lessons/es/react/' | relative_url }})** — Currículo detallado del semestre 2 con grafo de dependencias
 - **[Secuencia docente Astro]({{ '/lessons/en/astro/' | relative_url }})** — Continuación FE II: islands, SSR, Astro Docs MCP (avance para estudiantes del track anual)
-- **[Brief plantilla portfolio]({{ '/lessons/en/portfolio-template-brief/plan/' | relative_url }})** — Especificaciones del proyecto del semestre 1
-- **[Tarea Neoplastix]({{ '/lessons/en/assignments/neoplastix/' | relative_url }})** — Integrador Mondrian / Neoplastix (briefs en el producto en vivo)
+- **[Tarea Neoplastix]({{ '/lessons/en/assignments/neoplastix/' | relative_url }})** — Integrador del semestre 1 (briefs en el producto en vivo)
+- **[Práctica SOW]({{ '/lessons/es/analisis-web/practica/' | relative_url }})** — Análisis de sitios destacados (semestre 1)
 - **[Proyecto capstone React individual]({{ '/lessons/en/react/geophysical-aggregator-project/' | relative_url }})** — Brief del proyecto individual del semestre 2
 - **[Track Front-End II]({{ '/tracks/feii/' | relative_url }})** — continuación del curso en 3.º curso
 - **[Guía práctica de IA]({{ '/methodology/es/ai-practical-guide/' | relative_url }})** — Cuándo planificar, cómo declarar, qué debes defender
