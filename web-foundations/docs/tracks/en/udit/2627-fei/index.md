@@ -221,6 +221,15 @@ AI assistance is integrated following the **[AI Practical Guide]({{ '/methodolog
 
 ---
 
+## 🎯 Studio project assignment (FE I)
+
+| Assignment | Live product | Role |
+| --- | --- | --- |
+| [Neoplastix / Mondrian]({{ '/lessons/en/assignments/neoplastix/' | relative_url }}) | [neoplastix.crea-comm.net](https://neoplastix.crea-comm.net/) | Semester-1 integrator path; seat briefs live on the product |
+{: .track-satellite-table}
+
+All studio assignments: [Assignments hub]({{ '/lessons/en/assignments/' | relative_url }}).
+
 ## 🔗 Related Resources
 
 - **[Concept review deck]({{ '/tracks/en/fei/concepts-review/' | relative_url }})** — twelve concepts: concept → key code → critical query (exam prep)
@@ -230,6 +239,7 @@ AI assistance is integrated following the **[AI Practical Guide]({{ '/methodolog
 - **[React Teaching Sequence]({{ '/lessons/en/react/' | relative_url }})** — Detailed semester 2 curriculum with dependency graph
 - **[Astro Teaching Sequence]({{ '/lessons/en/astro/' | relative_url }})** — FE II continuation: islands, SSR, Astro Docs MCP (preview for annual-track students)
 - **[Portfolio Template Brief]({{ '/lessons/en/portfolio-template-brief/plan/' | relative_url }})** — Semester 1 project specifications
+- **[Neoplastix assignment]({{ '/lessons/en/assignments/neoplastix/' | relative_url }})** — Mondrian / Neoplastix integrator (seat briefs on the live product)
 - **[Individual React Capstone Project]({{ '/lessons/en/react/geophysical-aggregator-project/' | relative_url }})** — Semester 2 individual project brief
 - **[Front-End II track]({{ '/tracks/en/feii/' | relative_url }})** — where this course continues in year 3
 - **[AI Practical Guide]({{ '/methodology/en/ai-practical-guide/' | relative_url }})** — when to plan, how to disclose, what you must defend

@@ -10,6 +10,18 @@ status: in progress
 
 Bienvenido a los cursos de WEB ATELIER. Aquí encontrarás rutas de aprendizaje temáticas que agrupan lecciones canónicas en experiencias completas y estructuradas.
 
+## 🎯 Proyectos actuales del atelier
+
+**FE I** → Neoplastix; **FE II** → portadas, TTOD y Tidal Orrery. Cada tarea en Web Atelier enlaza al brief autoritativo en el producto / repo.
+
+| Proyecto | Curso | Tarea | Demo |
+| -------- | ----- | ----- | ---- |
+{% for project in site.data.studio_projects.projects -%}
+| **{{ project.title.es }}** — {{ project.subtitle.es }} | {{ project.course }} | [Tarea →]({{ project.assignment_path | relative_url }}) | [Abrir →]({{ project.live_url }}) |
+{% endfor %}
+
+Índice: [Studio project assignments]({{ '/lessons/en/assignments/' | relative_url }}).
+
 ## 📚 Cursos Disponibles
 
 ### Prep. de examen

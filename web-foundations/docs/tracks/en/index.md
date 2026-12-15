@@ -11,6 +11,18 @@ status: in progress
 
 Thematic learning paths that group canonical lessons into complete, structured experiences. Each track sequences lessons from the [canonical lesson library]({{ '/lessons/en/' | relative_url }}) — it never duplicates their content.
 
+## 🎯 Current studio projects
+
+Live cohort products. **FE I** owns Neoplastix; **FE II** owns album covers, TTOD, and Tidal Orrery. Assignment pages index each product and link out to the authoritative brief.
+
+| Project | Course | Assignment | Live |
+| ------- | ------ | ---------- | ---- |
+{% for project in site.data.studio_projects.projects -%}
+| **{{ project.title.en }}** — {{ project.subtitle.en }} | {{ project.course }} | [Assignment →]({{ project.assignment_path | relative_url }}) | [Open →]({{ project.live_url }}) |
+{% endfor %}
+
+Hub: [Studio project assignments]({{ '/lessons/en/assignments/' | relative_url }}).
+
 ## 🎓 UDIT Degree Courses 2026–27
 
 Taught in the **Grado en Desarrollo Full-Stack** and the **Grado en Ciencia de Datos e IA**.

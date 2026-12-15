@@ -1,0 +1,113 @@
+# Live cohort / studio projects exhibited from this atelier.
+# Used by the homepage "Basado en Proyectos" block, tracks hubs, and /lessons/en/assignments/.
+# Deployed URLs are GitHub Pages (or a Pages custom domain) — verified 2026-12-15.
+#
+# Track ownership:
+#   FE I  → Neoplastix / Mondrian
+#   FE II → album covers, TTOD, Rust/Wasm music visualizer
+
+projects:
+  - id: neoplastix
+    title:
+      en: 'Neoplastix'
+      es: 'Neoplastix'
+    subtitle:
+      en: 'Mondrian Project — FE I integrator'
+      es: 'Proyecto Mondrian — integrador FE I'
+    description:
+      en: 'Cohort-built neoplastic composition studio: measure, liquid-fill, vary, and take a personal version away.'
+      es: 'Estudio neoplástico construido en cohort: medir, llenar, variar y llevarse una versión personal.'
+    live_url: 'https://neoplastix.crea-comm.net/'
+    repo_url: 'https://github.com/ruvebal/mondrian-project'
+    course: 'FE I'
+    track: fei
+    track_path: '/tracks/en/fei/'
+    assignment_path: '/lessons/en/assignments/neoplastix/'
+    external_briefs:
+      - label: 'Seat briefs (live)'
+        url: 'https://neoplastix.crea-comm.net/assignments/'
+      - label: 'Public pitch'
+        url: 'https://neoplastix.crea-comm.net/overview/#ov-pitch'
+      - label: 'Project overview'
+        url: 'https://neoplastix.crea-comm.net/overview/'
+      - label: 'Student assignment list (repo)'
+        url: 'https://github.com/ruvebal/mondrian-project/blob/main/docs/DEV_PLAN/MONDRIAN/STUDENT-ASSIGNMENT-LIST.md'
+      - label: 'Team / seat acceptance (repo)'
+        url: 'https://github.com/ruvebal/mondrian-project/blob/main/docs/DEV_PLAN/MONDRIAN/TEAM-ASSIGNMENTS.md'
+
+  - id: feii-album-covers
+    title:
+      en: 'FE II Album Covers'
+      es: 'Portadas FE II'
+    subtitle:
+      en: 'Units 8–9 class aggregator'
+      es: 'Agregador de clase · Unidades 8–9'
+    description:
+      en: 'One gallery, one route per team: web 3D (or DOM) versions of favourite album covers.'
+      es: 'Una galería, una ruta por equipo: versiones web 3D (o DOM) de portadas favoritas.'
+    live_url: 'https://ruvebal.github.io/feii-album-covers/'
+    repo_url: 'https://github.com/ruvebal/feii-album-covers'
+    course: 'FE II'
+    track: feii
+    track_path: '/tracks/en/feii/'
+    assignment_path: '/lessons/en/assignments/feii-album-covers/'
+    graded_brief_path: '/lessons/en/feii/units-8-9-assignment/'
+    external_briefs:
+      - label: 'Live gallery'
+        url: 'https://ruvebal.github.io/feii-album-covers/'
+      - label: 'CONTRIBUTING (repo)'
+        url: 'https://github.com/ruvebal/feii-album-covers/blob/main/CONTRIBUTING.md'
+      - label: 'AI-assisted 3D covenant'
+        url: '/lessons/en/feii/ai-assisted-3d-covenant/'
+
+  - id: rust-wasm-music-visualizer
+    title:
+      en: 'Tidal Orrery'
+      es: 'Tidal Orrery'
+    subtitle:
+      en: 'Rust/Wasm Music Visualizer'
+      es: 'Visualizador musical Rust/Wasm'
+    description:
+      en: 'Studio pilot: local audio → Rust/Wasm features → Three.js kinetic sculpture.'
+      es: 'Piloto de estudio: audio local → features Rust/Wasm → escultura cinética Three.js.'
+    live_url: 'https://ruvebal.github.io/rust-wasm-music-visualizer/'
+    repo_url: 'https://github.com/ruvebal/rust-wasm-music-visualizer'
+    course: 'FE II'
+    track: feii
+    track_path: '/tracks/en/udit/rust-wasm-music-visualizer/'
+    assignment_path: '/lessons/en/assignments/rust-wasm-music-visualizer/'
+    external_briefs:
+      - label: 'Live demo'
+        url: 'https://ruvebal.github.io/rust-wasm-music-visualizer/'
+      - label: 'Studio track'
+        url: '/tracks/en/udit/rust-wasm-music-visualizer/'
+      - label: 'Lesson sequence'
+        url: '/lessons/en/rust-wasm-music-visualizer/'
+      - label: 'Experiment repo'
+        url: 'https://github.com/ruvebal/rust-wasm-music-visualizer'
+
+  - id: ttod
+    title:
+      en: 'TTOD'
+      es: 'TTOD'
+    subtitle:
+      en: 'The Tao of the Development'
+      es: 'The Tao of the Development'
+    description:
+      en: 'Pedagogical wisdom database and Astro reference product for FE II architecture units.'
+      es: 'Base de sabiduría pedagógica y producto Astro de referencia para unidades de arquitectura FE II.'
+    live_url: 'https://ruvebal.github.io/ttod/'
+    repo_url: 'https://github.com/ruvebal/ttod'
+    course: 'FE II'
+    track: feii
+    track_path: '/tracks/en/feii/'
+    assignment_path: '/lessons/en/assignments/ttod/'
+    external_briefs:
+      - label: 'Teaching model (live)'
+        url: 'https://ruvebal.github.io/ttod/teaching/'
+      - label: 'Student audiences'
+        url: 'https://ruvebal.github.io/ttod/audiences/students/'
+      - label: 'Contributing ritual'
+        url: 'https://github.com/ruvebal/ttod/blob/main/docs/public/guides/contributing.md'
+      - label: 'Public docs home'
+        url: 'https://ruvebal.github.io/ttod/'

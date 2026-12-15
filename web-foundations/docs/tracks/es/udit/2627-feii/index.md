@@ -211,6 +211,17 @@ La asistencia IA sigue la **[Guía práctica de IA]({{ '/methodology/es/ai-pract
 
 ---
 
+## 🎯 Tareas de proyectos de estudio (FE II)
+
+| Tarea | Producto en vivo | Rol |
+| --- | --- | --- |
+| [TTOD]({{ '/lessons/en/assignments/ttod/' | relative_url }}) | [ttod Pages](https://ruvebal.github.io/ttod/) | Unidades 1–7 / Entrega 1 |
+| [Portadas]({{ '/lessons/en/assignments/feii-album-covers/' | relative_url }}) | [feii-album-covers](https://ruvebal.github.io/feii-album-covers/) | Unidades 8–9; brief calificado → [U8–9]({{ '/lessons/en/feii/units-8-9-assignment/' | relative_url }}) |
+| [Tidal Orrery (Rust/Wasm)]({{ '/lessons/en/assignments/rust-wasm-music-visualizer/' | relative_url }}) | [visualizer Pages](https://ruvebal.github.io/rust-wasm-music-visualizer/) | Piloto de estudio; [track]({{ '/tracks/en/udit/rust-wasm-music-visualizer/' | relative_url }}) |
+{: .track-satellite-table}
+
+Índice: [Assignments hub]({{ '/lessons/en/assignments/' | relative_url }}).
+
 ## 🔗 Recursos relacionados
 
 - **[Presentación de repaso de conceptos]({{ '/tracks/feii/concepts-review/' | relative_url }})** — once conceptos + frontera FE I→FE II: concepto → código clave → pregunta crítica (prep. examen)
@@ -218,6 +229,7 @@ La asistencia IA sigue la **[Guía práctica de IA]({{ '/methodology/es/ai-pract
 - **[Cómo aprobar Front-End II]({{ '/tracks/feii/how-to-pass-this-track/' | relative_url }})** — calificación, entregables, calendario, recuperación
 - **[Declaración IA y rúbrica de defensa oral]({{ '/evaluation/shared/ai-declaration-oral-defence-rubric/' | relative_url }})** — Rúbrica compartida para declaraciones de uso de IA y defensas orales
 - **[Track Front-End I]({{ '/tracks/fei/' | relative_url }})** — curso prerrequisito; FE II abre donde FE I cierra
+- **[Tareas de proyectos del atelier]({{ '/lessons/en/assignments/' | relative_url }})** — TTOD, portadas, Rust/Wasm
 - **[Guía práctica de IA]({{ '/methodology/es/ai-practical-guide/' | relative_url }})** — Cuándo planificar, cómo declarar, qué debes defender
 - **[Fundamentos de arquitectura]({{ '/methodology/es/ai-assisted-development-foundations/' | relative_url }})** — RPC, RAG, MVC como disciplina
 - **[Guía docente oficial](https://udit.es)** — Documentación del curso en UDIT

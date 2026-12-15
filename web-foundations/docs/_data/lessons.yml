@@ -1558,3 +1558,60 @@
    en: draft
   category: rust
   tags: [rust, wasm, leptos, trunk, ownership, ui]
+
+# ── Studio project assignments (indexed; briefs live elsewhere) ──
+- slug: studio-project-assignments
+  title:
+   en: 'Studio Project Assignments'
+  path:
+   en: /lessons/en/assignments/
+  file:
+   en: lessons/en/assignments/index.md
+  status:
+   en: complete
+  category: assignments
+  tags: [assignments, fei, feii, studio, projects]
+- slug: assignment-neoplastix
+  title:
+   en: 'Assignment — Neoplastix (Mondrian Project)'
+  path:
+   en: /lessons/en/assignments/neoplastix/
+  file:
+   en: lessons/en/assignments/neoplastix/index.md
+  status:
+   en: complete
+  category: fei
+  tags: [fei, assignment, neoplastix, mondrian, studio]
+- slug: assignment-feii-album-covers
+  title:
+   en: 'Assignment — FE II Album Covers'
+  path:
+   en: /lessons/en/assignments/feii-album-covers/
+  file:
+   en: lessons/en/assignments/feii-album-covers/index.md
+  status:
+   en: complete
+  category: feii
+  tags: [feii, assignment, album-cover, r3f, studio]
+- slug: assignment-ttod
+  title:
+   en: 'Assignment — TTOD (The Tao of the Development)'
+  path:
+   en: /lessons/en/assignments/ttod/
+  file:
+   en: lessons/en/assignments/ttod/index.md
+  status:
+   en: complete
+  category: feii
+  tags: [feii, assignment, ttod, astro, studio]
+- slug: assignment-rust-wasm-music-visualizer
+  title:
+   en: 'Assignment — Tidal Orrery (Rust/Wasm Music Visualizer)'
+  path:
+   en: /lessons/en/assignments/rust-wasm-music-visualizer/
+  file:
+   en: lessons/en/assignments/rust-wasm-music-visualizer/index.md
+  status:
+   en: complete
+  category: feii
+  tags: [feii, assignment, rust, wasm, music, studio]

@@ -212,6 +212,17 @@ AI assistance is integrated following the **[AI Practical Guide]({{ '/methodolog
 
 ---
 
+## 🎯 Studio project assignments (FE II)
+
+| Assignment | Live product | Role |
+| --- | --- | --- |
+| [TTOD]({{ '/lessons/en/assignments/ttod/' | relative_url }}) | [ttod Pages](https://ruvebal.github.io/ttod/) | Units 1–7 / Entrega 1 architecture spine |
+| [Album covers]({{ '/lessons/en/assignments/feii-album-covers/' | relative_url }}) | [feii-album-covers](https://ruvebal.github.io/feii-album-covers/) | Units 8–9 Entrega 2; graded brief → [U8–9 assignment]({{ '/lessons/en/feii/units-8-9-assignment/' | relative_url }}) |
+| [Tidal Orrery (Rust/Wasm)]({{ '/lessons/en/assignments/rust-wasm-music-visualizer/' | relative_url }}) | [visualizer Pages](https://ruvebal.github.io/rust-wasm-music-visualizer/) | Studio pilot; [studio track]({{ '/tracks/en/udit/rust-wasm-music-visualizer/' | relative_url }}) |
+{: .track-satellite-table}
+
+All studio assignments: [Assignments hub]({{ '/lessons/en/assignments/' | relative_url }}).
+
 ## 🔗 Related Resources
 
 - **[Concept review deck]({{ '/tracks/en/feii/concepts-review/' | relative_url }})** — eleven concepts + FE I→FE II boundary: concept → key code → critical query (exam prep)
@@ -219,6 +230,7 @@ AI assistance is integrated following the **[AI Practical Guide]({{ '/methodolog
 - **[How to Pass Front-End II]({{ '/tracks/en/feii/how-to-pass-this-track/' | relative_url }})** — grading, deliverables, calendar, resubmission
 - **[AI Declaration & Oral Defence Rubric]({{ '/evaluation/shared/ai-declaration-oral-defence-rubric/' | relative_url }})** — Shared rubric for AI use declarations and oral defences
 - **[Front-End I track]({{ '/tracks/en/fei/' | relative_url }})** — the prerequisite course; FE II opens where it closes
+- **[Studio project assignments]({{ '/lessons/en/assignments/' | relative_url }})** — TTOD, album covers, Rust/Wasm indexes
 - **[AI Practical Guide]({{ '/methodology/en/ai-practical-guide/' | relative_url }})** — when to plan, how to disclose, what you must defend
 - **[Architecture Foundations]({{ '/lessons/en/ai-assisted-development/foundations/' | relative_url }})** — RPC, RAG, MVC as discipline
 - **[Official Syllabus](https://udit.es)** — UDIT course documentation (Spanish)

@@ -1,9 +1,10 @@
 ---
-layout: default
+layout: track
 title: 'Learning Tracks / Cursos de Aprendizaje — WEB ATELIER (UDIT)'
 description: 'Thematic learning paths that group canonical lessons into specialized courses. Available in multiple languages.'
 lang: en
 permalink: /tracks/
+status: in progress
 ---
 
 # Learning Tracks / Cursos de Aprendizaje
@@ -14,15 +15,27 @@ This hub centralizes **thematic learning paths** that group canonical lessons in
 
 | Locale | Resource                                                             | Format        | Notes                                    |
 | ------ | -------------------------------------------------------------------- | ------------- | ---------------------------------------- |
-| **ES** | [Cursos de Aprendizaje]({{ site.url }}{{ site.baseurl }}/tracks/es/) | HTML/Markdown | Rutas de aprendizaje en español          |
-| **EN** | [Learning Tracks]({{ site.url }}{{ site.baseurl }}/tracks/en/)       | HTML/Markdown | UDIT degree courses (Front-End I and II) |
+| **ES** | [Cursos de Aprendizaje]({{ '/tracks/es/' | relative_url }}) | HTML/Markdown | Rutas de aprendizaje en español          |
+| **EN** | [Learning Tracks]({{ '/tracks/en/' | relative_url }})       | HTML/Markdown | UDIT degree courses (Front-End I and II) |
+
+## 🎯 Current studio projects
+
+Live cohort products (GitHub Pages / custom domain). Assignment indexes live in Web Atelier and link out to each product’s own brief.
+
+| Project | Course | Assignment | Live | Repo |
+| ------- | ------ | ---------- | ---- | ---- |
+{% for project in site.data.studio_projects.projects -%}
+| **{{ project.title.en }}** — {{ project.subtitle.en }} | {{ project.course }} | [Assignment →]({{ project.assignment_path | relative_url }}) | [Open →]({{ project.live_url }}) | [GitHub]({{ project.repo_url }}) |
+{% endfor %}
+
+Hub: [Studio project assignments]({{ '/lessons/en/assignments/' | relative_url }}).
 
 ## 🎓 UDIT Degree Courses 2026–27
 
 | Course | Year | Load | Track | Sequence |
 | ------ | ---- | ---- | ----- | -------- |
-| **Desarrollo Web: Front-End I** | 2nd, annual | 6 ECTS · 150 h (30 h lab) | [/tracks/fei/]({{ site.url }}{{ site.baseurl }}/tracks/fei/) | [React sequence]({{ site.url }}{{ site.baseurl }}/lessons/en/react/) |
-| **Desarrollo Web: Front-End II** | 3rd, 1 semester | 6 ECTS · 150 h (30 h lab) | [/tracks/feii/]({{ site.url }}{{ site.baseurl }}/tracks/feii/) | [12-unit sequence]({{ site.url }}{{ site.baseurl }}/lessons/en/feii/) |
+| **Desarrollo Web: Front-End I** | 2nd, annual | 6 ECTS · 150 h (30 h lab) | [/tracks/fei/]({{ '/tracks/fei/' | relative_url }}) | [React sequence]({{ '/lessons/en/react/' | relative_url }}) |
+| **Desarrollo Web: Front-End II** | 3rd, 1 semester | 6 ECTS · 150 h (30 h lab) | [/tracks/feii/]({{ '/tracks/feii/' | relative_url }}) | [12-unit sequence]({{ '/lessons/en/feii/' | relative_url }}) |
 
 Both are taught in the **Grado en Desarrollo Full-Stack** and the **Grado en Ciencia de Datos e IA**.
 
@@ -48,8 +61,8 @@ Hub: [Exámenes de entrenamiento]({{ '/exam/' | relative_url }}). Graded papers 
 ## Alignment with Methodology
 
 - **ATELIER Framework:** All tracks follow the Exploration → Conceptualization → Production → Exhibition → Reflection cycle
-- **Canonical Lessons:** Tracks reference and sequence lessons from the [canonical lessons repository]({{ site.url }}{{ site.baseurl }}/lessons/)
-- **Methodology Integration:** Each track aligns with the pedagogical framework described in the [methodology section]({{ site.url }}{{ site.baseurl }}/methodology/)
+- **Canonical Lessons:** Tracks reference and sequence lessons from the [canonical lessons repository]({{ '/lessons/' | relative_url }})
+- **Methodology Integration:** Each track aligns with the pedagogical framework described in the [methodology section]({{ '/methodology/' | relative_url }})
 
 ---
 

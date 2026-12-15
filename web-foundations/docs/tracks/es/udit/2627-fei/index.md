@@ -222,6 +222,15 @@ La asistencia IA sigue la **[Guía práctica de IA]({{ '/methodology/es/ai-pract
 
 ---
 
+## 🎯 Tarea de proyecto de estudio (FE I)
+
+| Tarea | Producto en vivo | Rol |
+| --- | --- | --- |
+| [Neoplastix / Mondrian]({{ '/lessons/en/assignments/neoplastix/' | relative_url }}) | [neoplastix.crea-comm.net](https://neoplastix.crea-comm.net/) | Integrador del semestre 1; briefs de asiento en el producto |
+{: .track-satellite-table}
+
+Índice de tareas del atelier: [Assignments hub]({{ '/lessons/en/assignments/' | relative_url }}).
+
 ## 🔗 Recursos relacionados
 
 - **[Presentación de repaso de conceptos]({{ '/tracks/fei/concepts-review/' | relative_url }})** — doce conceptos: concepto → código clave → pregunta crítica (prep. examen)
@@ -231,6 +240,7 @@ La asistencia IA sigue la **[Guía práctica de IA]({{ '/methodology/es/ai-pract
 - **[Secuencia docente React]({{ '/lessons/es/react/' | relative_url }})** — Currículo detallado del semestre 2 con grafo de dependencias
 - **[Secuencia docente Astro]({{ '/lessons/en/astro/' | relative_url }})** — Continuación FE II: islands, SSR, Astro Docs MCP (avance para estudiantes del track anual)
 - **[Brief plantilla portfolio]({{ '/lessons/en/portfolio-template-brief/plan/' | relative_url }})** — Especificaciones del proyecto del semestre 1
+- **[Tarea Neoplastix]({{ '/lessons/en/assignments/neoplastix/' | relative_url }})** — Integrador Mondrian / Neoplastix (briefs en el producto en vivo)
 - **[Proyecto capstone React individual]({{ '/lessons/en/react/geophysical-aggregator-project/' | relative_url }})** — Brief del proyecto individual del semestre 2
 - **[Track Front-End II]({{ '/tracks/feii/' | relative_url }})** — continuación del curso en 3.º curso
 - **[Guía práctica de IA]({{ '/methodology/es/ai-practical-guide/' | relative_url }})** — Cuándo planificar, cómo declarar, qué debes defender

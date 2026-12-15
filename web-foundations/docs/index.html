@@ -299,19 +299,68 @@ lang: es
 			Metodología / Methodology
 		</h2>
 
-		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-			<div
-				class="bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 rounded-lg shadow-md dark:shadow-neutral-900 p-6">
-				<h3 class="text-xl font-bold text-gray-900 dark:text-neutral-100 mb-3">
-					<span aria-hidden="true">🎯</span>
-					Basado en Proyectos
-				</h3>
-				<p class="text-gray-700 dark:text-neutral-300 leading-relaxed">
-					Cada estudiante desarrolla un proyecto web personal a lo largo del semestre, aplicando conceptos de forma práctica
-					e incremental.
-				</p>
-			</div>
+		<div
+			class="bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 rounded-lg shadow-md dark:shadow-neutral-900 p-6 md:p-8 mb-6"
+			aria-labelledby="projects-based-heading">
+			<h3 id="projects-based-heading" class="text-xl font-bold text-gray-900 dark:text-neutral-100 mb-3">
+				<span aria-hidden="true">🎯</span>
+				Basado en Proyectos
+			</h3>
+			<p class="text-gray-700 dark:text-neutral-300 leading-relaxed mb-6 max-w-3xl">
+				Cada estudiante desarrolla un proyecto web personal a lo largo del semestre, aplicando conceptos de forma práctica
+				e incremental. Proyectos vivos del atelier (desplegados en GitHub Pages):
+			</p>
+			<ul class="grid grid-cols-1 md:grid-cols-2 gap-4 list-none p-0 m-0">
+				{% for project in site.data.studio_projects.projects %}
+				<li
+					class="border border-slate-200 dark:border-neutral-800 rounded-lg p-4 hover:border-blue-300 dark:hover:border-blue-700 transition-colors">
+					<div class="flex items-start justify-between gap-3 mb-2">
+						<a
+							href="{{ project.live_url }}"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="text-lg font-semibold text-blue-700 dark:text-blue-400 hover:underline">
+							{{ project.title.es }}
+							<span class="sr-only">(abre en una pestaña nueva)</span>
+						</a>
+						<span
+							class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-slate-100 text-slate-700 dark:bg-neutral-800 dark:text-neutral-300 shrink-0">
+							{{ project.course }}
+						</span>
+					</div>
+					<p class="text-sm text-gray-500 dark:text-neutral-400 mb-2">{{ project.subtitle.es }}</p>
+					<p class="text-sm text-gray-700 dark:text-neutral-300 mb-3 leading-relaxed">{{ project.description.es }}</p>
+					<p class="text-xs text-gray-500 dark:text-neutral-500 break-all">
+						<a
+							href="{{ project.live_url }}"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="hover:underline">
+							{{ project.live_url }}
+						</a>
+						·
+						<a
+							href="{{ project.repo_url }}"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="hover:underline">
+							repo
+						</a>
+						{% if project.assignment_path %}
+						·
+						<a href="{{ project.assignment_path | relative_url }}" class="hover:underline">tarea</a>
+						{% endif %}
+						{% if project.track_path %}
+						·
+						<a href="{{ project.track_path | relative_url }}" class="hover:underline">track</a>
+						{% endif %}
+					</p>
+				</li>
+				{% endfor %}
+			</ul>
+		</div>
 
+		<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 			<div
 				class="bg-white dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 rounded-lg shadow-md dark:shadow-neutral-900 p-6">
 				<h3 class="text-xl font-bold text-gray-900 dark:text-neutral-100 mb-3">
