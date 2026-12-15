@@ -23,6 +23,7 @@ projects:
     track: fei
     track_path: '/tracks/en/fei/'
     assignment_path: '/lessons/en/assignments/neoplastix/'
+    assignment_path_es: '/lessons/es/assignments/neoplastix/'
     external_briefs:
       - label: 'Seat briefs (live)'
         url: 'https://neoplastix.crea-comm.net/assignments/'

@@ -17,10 +17,10 @@ Bienvenido a los cursos de WEB ATELIER. Aquí encontrarás rutas de aprendizaje 
 | Proyecto | Curso | Tarea | Demo |
 | -------- | ----- | ----- | ---- |
 {% for project in site.data.studio_projects.projects -%}
-| **{{ project.title.es }}** — {{ project.subtitle.es }} | {{ project.course }} | [Tarea →]({{ project.assignment_path | relative_url }}) | [Abrir →]({{ project.live_url }}) |
+| **{{ project.title.es }}** — {{ project.subtitle.es }} | {{ project.course }} | [Tarea →]({% if project.assignment_path_es %}{{ project.assignment_path_es | relative_url }}{% else %}{{ project.assignment_path | relative_url }}{% endif %}) | [Abrir →]({{ project.live_url }}) |
 {% endfor %}
 
-Índice: [Studio project assignments]({{ '/lessons/en/assignments/' | relative_url }}).
+Índice: [Tareas de proyectos del atelier]({{ '/lessons/es/assignments/' | relative_url }}).
 
 ## 📚 Cursos Disponibles
 

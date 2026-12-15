@@ -116,7 +116,7 @@ La carga oficial de 150 h es **10 h lección magistral + 30 h laboratorio + 14 h
 | S10 | [Linting y formateo: estándares profesionales]({{ '/lessons/es/linting-and-formatting/'              | relative_url }}) | 1,5 h      | 0,5 h        | Prettier, ESLint, Stylelint, HTMLHint configuration               |
 | S11 | [GSAP: animación tipográfica y SVG]({{ '/lessons/es/gsap/overview/'                                   | relative_url }}) · [Sesión maestra: técnicas SVG]({{ '/lessons/es/web-animations/svg-master-session/' | relative_url }}) | 3 h        | 1,5 h        | Comparación con el mismo movimiento y ronda de especialidades; análisis de Lottie/Rive |
 | S12 | [Tendencias de diseño web moderno]({{ '/lessons/es/modern-web-design-trends/'                                | relative_url }}) | 2 h        | 1 h          | Parallax, glassmorphism, neumorphism, dark mode demos             |
-| S13 | [Neoplastix / Mondrian (integrador semestre 1)]({{ '/lessons/en/assignments/neoplastix/' | relative_url }}) | 4 h        | 1,5 h        | Integrador semestral: asientos Neoplastix + brief en vivo           |
+| S13 | [Neoplastix / Mondrian (integrador semestre 1)]({{ '/lessons/es/assignments/neoplastix/' | relative_url }}) | 4 h        | 1,5 h        | Integrador semestral: asientos Neoplastix + brief en vivo           |
 {: .track-session-table }
 
 ### Semestre 2 — React moderno (14 sesiones + proyecto + final)
@@ -161,7 +161,7 @@ Al completar este track, el estudiantado podrá:
 ### Entregables semestre 1
 
 - **[Análisis de sitios destacados (SOW)]({{ '/lessons/es/analisis-web/practica/' | relative_url }})** — Análisis crítico de al menos cuatro sitios premiados (página `/sow/`, metodología ATELIER, pitch ~10 min)
-- **[Neoplastix / Mondrian]({{ '/lessons/en/assignments/neoplastix/' | relative_url }})** — Integrador del semestre 1: asientos del cohort en [neoplastix.crea-comm.net](https://neoplastix.crea-comm.net/); briefs y aceptación en el producto y en el repo `mondrian-project`
+- **[Neoplastix / Mondrian]({{ '/lessons/es/assignments/neoplastix/' | relative_url }})** — Integrador del semestre 1: asientos del cohort en [neoplastix.crea-comm.net](https://neoplastix.crea-comm.net/); briefs y aceptación en el producto y en el repo `mondrian-project`
 
 ### Entregables semestre 2
 
@@ -220,7 +220,7 @@ La asistencia IA sigue la **[Guía práctica de IA]({{ '/methodology/es/ai-pract
 
 | Tarea | Producto en vivo | Rol |
 | --- | --- | --- |
-| [Neoplastix / Mondrian]({{ '/lessons/en/assignments/neoplastix/' | relative_url }}) | [neoplastix.crea-comm.net](https://neoplastix.crea-comm.net/) | Integrador del semestre 1; briefs de asiento en el producto |
+| [Neoplastix / Mondrian]({{ '/lessons/es/assignments/neoplastix/' | relative_url }}) | [neoplastix.crea-comm.net](https://neoplastix.crea-comm.net/) | Integrador del semestre 1; briefs de asiento en el producto |
 {: .track-satellite-table}
 
 Índice de tareas del atelier: [Assignments hub]({{ '/lessons/en/assignments/' | relative_url }}).
@@ -233,7 +233,7 @@ La asistencia IA sigue la **[Guía práctica de IA]({{ '/methodology/es/ai-pract
 - **[Declaración IA y rúbrica de defensa oral]({{ '/evaluation/shared/ai-declaration-oral-defence-rubric/' | relative_url }})** — Rúbrica compartida para declaraciones de uso de IA y defensas orales
 - **[Secuencia docente React]({{ '/lessons/es/react/' | relative_url }})** — Currículo detallado del semestre 2 con grafo de dependencias
 - **[Secuencia docente Astro]({{ '/lessons/en/astro/' | relative_url }})** — Continuación FE II: islands, SSR, Astro Docs MCP (avance para estudiantes del track anual)
-- **[Tarea Neoplastix]({{ '/lessons/en/assignments/neoplastix/' | relative_url }})** — Integrador del semestre 1 (briefs en el producto en vivo)
+- **[Tarea Neoplastix]({{ '/lessons/es/assignments/neoplastix/' | relative_url }})** — Integrador del semestre 1 (briefs en el producto en vivo)
 - **[Práctica SOW]({{ '/lessons/es/analisis-web/practica/' | relative_url }})** — Análisis de sitios destacados (semestre 1)
 - **[Proyecto capstone React individual]({{ '/lessons/en/react/geophysical-aggregator-project/' | relative_url }})** — Brief del proyecto individual del semestre 2
 - **[Track Front-End II]({{ '/tracks/feii/' | relative_url }})** — continuación del curso en 3.º curso

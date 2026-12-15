@@ -30,7 +30,7 @@ This Web Atelier page is the **indexed assignment entry**. The operational brief
 
 ## What you are building
 
-A cohort-built neoplastic composition studio: measure works after Mondrian, liquid-fill a frame, apply bounded mathematical variations, and take a personal version away (URL / print / file). Front-End I semester-1 integrator path alongside the portfolio-template assignment.
+A cohort-built neoplastic composition studio: measure works after Mondrian, liquid-fill a frame, apply bounded mathematical variations, and take a personal version away (URL / print / file). Front-End I semester-1 integrator.
 
 ## Where to work (authoritative elsewhere)
 
@@ -48,4 +48,5 @@ A cohort-built neoplastic composition studio: measure works after Mondrian, liqu
 
 - Owned by **Front-End I** (not FE II).
 - Related atelier assignments hub: [Studio project assignments]({{ '/lessons/en/assignments/' | relative_url }}).
-- FE I also keeps the [portfolio template brief]({{ '/lessons/en/portfolio-template-brief/challenge/' | relative_url }}) as the parallel semester-1 path.
+- Semester 1 graded deliverables are **SOW** plus this **Neoplastix** integrator.
+- Spanish: [Tarea Neoplastix]({{ '/lessons/es/assignments/neoplastix/' | relative_url }}).

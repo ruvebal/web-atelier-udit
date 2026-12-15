@@ -346,7 +346,10 @@ lang: es
 							class="hover:underline">
 							repo
 						</a>
-						{% if project.assignment_path %}
+						{% if project.assignment_path_es %}
+						·
+						<a href="{{ project.assignment_path_es | relative_url }}" class="hover:underline">tarea</a>
+						{% elsif project.assignment_path %}
 						·
 						<a href="{{ project.assignment_path | relative_url }}" class="hover:underline">tarea</a>
 						{% endif %}

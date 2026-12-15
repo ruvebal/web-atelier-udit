@@ -1563,23 +1563,31 @@
 - slug: studio-project-assignments
   title:
    en: 'Studio Project Assignments'
+   es: 'Tareas de proyectos del atelier'
   path:
    en: /lessons/en/assignments/
+   es: /lessons/es/assignments/
   file:
    en: lessons/en/assignments/index.md
+   es: lessons/es/assignments/index.md
   status:
    en: complete
+   es: complete
   category: assignments
   tags: [assignments, fei, feii, studio, projects]
 - slug: assignment-neoplastix
   title:
    en: 'Assignment — Neoplastix (Mondrian Project)'
+   es: 'Tarea — Neoplastix (Proyecto Mondrian)'
   path:
    en: /lessons/en/assignments/neoplastix/
+   es: /lessons/es/assignments/neoplastix/
   file:
    en: lessons/en/assignments/neoplastix/index.md
+   es: lessons/es/assignments/neoplastix/index.md
   status:
    en: complete
+   es: complete
   category: fei
   tags: [fei, assignment, neoplastix, mondrian, studio]
 - slug: assignment-feii-album-covers
