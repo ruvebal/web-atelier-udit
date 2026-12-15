@@ -46,10 +46,10 @@ body.cr-deck {
 }
 
 /* Fixed px: Reveal already scales the 1280×720 canvas, so a vw size would scale twice.
- * 20px (was 24) keeps dense triad slides (table + thread + taught-in) inside the card. */
+ * 18px keeps dense triad slides (table + thread + taught-in) inside the card for FE I and FE II. */
 .cr-deck .reveal {
 	color: rgb(var(--foreground));
-	font-size: 20px;
+	font-size: 18px;
 }
 
 .cr-deck .reveal .slides {
@@ -62,22 +62,47 @@ body.cr-deck {
 	color: rgb(var(--foreground));
 	font-family: Georgia, serif;
 	font-weight: 600;
-	line-height: 1.18;
+	line-height: 1.16;
 }
 
 .cr-deck .reveal h1 {
-	margin: 0.15rem 0 0.35rem;
-	font-size: clamp(1.7rem, 5.4vw, 2.55rem);
+	margin: 0.1rem 0 0.28rem;
+	font-size: clamp(1.5rem, 4.8vw, 2.25rem);
 }
 
 .cr-deck .reveal h2 {
-	margin: 0 0 0.55rem;
-	font-size: clamp(1.15rem, 4vw, 1.7rem);
+	margin: 0 0 0.4rem;
+	font-size: clamp(1.05rem, 3.5vw, 1.5rem);
+}
+
+.cr-deck .reveal h3 {
+	margin: 0.55rem 0 0.25rem;
+	font-size: 0.95em;
 }
 
 .cr-deck .reveal p {
-	margin: 0 0 0.55rem;
-	line-height: 1.4;
+	margin: 0 0 0.4rem;
+	line-height: 1.35;
+}
+
+/* Lists: tight vertical rhythm (Reveal defaults leave too much air between items). */
+.cr-deck .reveal ul,
+.cr-deck .reveal ol {
+	margin: 0 0 0.4rem;
+	padding-left: 1.05em;
+	line-height: 1.35;
+}
+
+.cr-deck .reveal li {
+	margin: 0;
+}
+
+.cr-deck .reveal li + li {
+	margin-top: 0.12em;
+}
+
+.cr-deck .reveal li > p {
+	margin: 0 0 0.2rem;
 }
 
 .cr-deck .reveal .slides > section {
@@ -85,7 +110,7 @@ body.cr-deck {
 	width: 62%;
 	max-height: calc(100vh - 5.25rem);
 	margin-top: 1.5rem;
-	padding: 1.55rem 1.7rem 1.3rem;
+	padding: 1.35rem 1.5rem 1.15rem;
 	overflow-y: auto;
 	scrollbar-gutter: stable;
 	border: 1px solid rgb(var(--foreground) / 0.16);
@@ -123,16 +148,16 @@ body.cr-deck {
 .cr-deck .reveal table {
 	display: block;
 	width: 100%;
-	margin: 0.6rem 0 0.9rem;
+	margin: 0.4rem 0 0.55rem;
 	overflow-x: auto;
 	border-collapse: collapse;
-	font-size: 0.82em;
+	font-size: 0.8em;
 	-webkit-overflow-scrolling: touch;
 }
 
 .cr-deck .reveal table th,
 .cr-deck .reveal table td {
-	padding: 0.45rem 0.85rem;
+	padding: 0.32rem 0.65rem;
 	border: 1px solid rgb(var(--border));
 	text-align: left;
 	vertical-align: top;
@@ -178,7 +203,7 @@ body.cr-deck {
 }
 
 .cr-deck .reveal .cr-kicker {
-	margin: 0 0 0.55rem;
+	margin: 0 0 0.4rem;
 }
 
 .cr-kicker__num {
@@ -242,7 +267,7 @@ body.cr-deck--feii .cr-steps i {
 }
 
 .cr-deck .reveal .cr-code-label {
-	margin: 0.85rem 0 0.3rem;
+	margin: 0.55rem 0 0.2rem;
 }
 
 .cr-code-label strong {
@@ -252,15 +277,15 @@ body.cr-deck--feii .cr-steps i {
 .cr-deck .reveal pre {
 	box-sizing: border-box;
 	width: 100%;
-	margin: 0 0 0.4rem;
-	font-size: 0.6em;
-	line-height: 1.4;
+	margin: 0 0 0.3rem;
+	font-size: 0.58em;
+	line-height: 1.35;
 	text-align: left;
 }
 
 .cr-deck .reveal pre code {
 	display: block;
-	padding: 0.85em 1em;
+	padding: 0.65em 0.85em;
 	overflow-x: auto;
 	border: 1px solid rgb(var(--foreground) / 0.12);
 	border-left: 3px solid rgb(var(--cr-code));
@@ -274,23 +299,23 @@ body.cr-deck--feii .cr-steps i {
 }
 
 .cr-deck .reveal .cr-scenario {
-	margin: 0 0 1rem;
-	padding: 0.65rem 0.85rem;
+	margin: 0 0 0.65rem;
+	padding: 0.45rem 0.65rem;
 	border-radius: var(--radius);
 	background: rgb(var(--background) / 0.6);
 	color: rgb(var(--cr-secondary));
-	font-size: 0.82em;
+	font-size: 0.8em;
 }
 
 .cr-deck .reveal h2.cr-query {
-	padding-left: 0.9rem;
+	padding-left: 0.75rem;
 	border-left: 4px solid rgb(var(--cr-query));
-	font-size: clamp(1.1rem, 3.6vw, 1.55rem);
-	line-height: 1.28;
+	font-size: clamp(1rem, 3.2vw, 1.4rem);
+	line-height: 1.26;
 }
 
 .cr-deck .reveal .cr-movement {
-	margin: 0 0 1.1rem;
+	margin: 0 0 0.75rem;
 	color: rgb(var(--cr-concept));
 	font-size: 0.55em;
 	letter-spacing: 0.12em;
@@ -307,10 +332,10 @@ body.cr-deck--feii .cr-steps i {
 }
 
 .cr-deck .reveal blockquote.cr-epigraph p {
-	margin: 0 0 0.9rem;
+	margin: 0 0 0.65rem;
 	font-family: Georgia, serif;
-	font-size: 1.32em;
-	line-height: 1.36;
+	font-size: 1.2em;
+	line-height: 1.32;
 }
 
 .cr-deck .reveal blockquote.cr-epigraph footer {
@@ -319,20 +344,20 @@ body.cr-deck--feii .cr-steps i {
 }
 
 .cr-deck .reveal .cr-subtitle {
-	margin: 0 0 1rem;
+	margin: 0 0 0.65rem;
 	color: rgb(var(--cr-concept));
 	font-family: Georgia, serif;
-	font-size: 1.1em;
+	font-size: 1em;
 }
 
 .cr-deck .reveal .cr-byline,
 .cr-deck .reveal .cr-source {
 	color: rgb(var(--cr-secondary));
-	font-size: 0.62em;
+	font-size: 0.58em;
 }
 
 .cr-deck .reveal .cr-source {
-	margin-top: 1rem;
+	margin-top: 0.65rem;
 }
 
 .cr-deck .reveal .cr-source a {
@@ -341,68 +366,68 @@ body.cr-deck--feii .cr-steps i {
 }
 
 .cr-deck .reveal .cr-refs {
-	margin: 1rem 0 0;
-	padding-left: 1.1em;
+	margin: 0.55rem 0 0;
+	padding-left: 1.05em;
 	color: rgb(var(--cr-secondary));
-	font-size: 0.62em;
-	line-height: 1.45;
+	font-size: 0.58em;
+	line-height: 1.35;
 }
 
 /* Board thread: spoken arc + non-negotiable bullets while presenting. */
 .cr-deck .reveal .cr-thread {
-	margin: 0.65rem 0 0;
-	padding: 0.45rem 0.65rem;
+	margin: 0.45rem 0 0;
+	padding: 0.35rem 0.55rem;
 	border-left: 3px solid rgb(var(--cr-concept));
 	background: rgb(var(--card) / 0.72);
 	border-radius: 0 0.35rem 0.35rem 0;
 }
 
 .cr-deck .reveal .cr-thread__label {
-	margin: 0 0 0.35rem;
+	margin: 0 0 0.25rem;
 	color: rgb(var(--cr-concept));
-	font-size: 0.58em;
+	font-size: 0.55em;
 	font-weight: 700;
 	letter-spacing: 0.06em;
 	text-transform: uppercase;
 }
 
 .cr-deck .reveal .cr-thread p {
-	margin: 0 0 0.45rem;
+	margin: 0 0 0.3rem;
 	color: rgb(var(--cr-secondary));
-	font-size: 0.72em;
-	line-height: 1.4;
+	font-size: 0.68em;
+	line-height: 1.32;
 }
 
 .cr-deck .reveal .cr-thread__points {
 	margin: 0;
-	padding-left: 1.05em;
+	padding-left: 1em;
 	color: rgb(var(--foreground) / 0.92);
-	font-size: 0.68em;
-	line-height: 1.4;
+	font-size: 0.64em;
+	line-height: 1.32;
 }
 
 .cr-deck .reveal .cr-thread__points li + li {
-	margin-top: 0.22em;
+	margin-top: 0.1em;
 }
 
 .cr-deck .reveal .cr--code .cr-thread,
 .cr-deck .reveal .cr--query .cr-thread {
 	/* Keep code/query slides readable: slightly tighter cue under the main ask. */
-	margin-top: 0.7rem;
+	margin-top: 0.5rem;
 }
 
 .cr-deck .reveal .cr-refs li + li {
-	margin-top: 0.25em;
+	margin-top: 0.1em;
 }
 
 .cr-deck .reveal .cr-source--practice {
-	margin-top: 0.75rem;
+	margin-top: 0.5rem;
 }
 
 .cr-deck .reveal .cr-practice-labs h3 {
-	margin: 1rem 0 0.35rem;
+	margin: 0.65rem 0 0.25rem;
 	color: rgb(var(--cr-concept));
-	font-size: 0.78em;
+	font-size: 0.74em;
 	font-weight: 700;
 }
 
@@ -466,11 +491,11 @@ body.cr-deck--feii .cr-steps i {
 
 .cr-deck .reveal ol.cr-triad {
 	display: grid;
-	gap: 0.55rem;
-	margin: 0.4rem 0 1rem;
+	gap: 0.35rem;
+	margin: 0.3rem 0 0.65rem;
 	padding-left: 0;
 	list-style: none;
-	line-height: 1.45;
+	line-height: 1.35;
 }
 
 .cr-role {
@@ -500,7 +525,18 @@ body.cr-deck--feii .cr-steps i {
 
 .cr-deck .reveal .cr-howto,
 .cr-deck .reveal .cr-close {
-	font-size: 0.92em;
+	font-size: 0.9em;
+}
+
+.cr-deck .reveal .cr-howto ul,
+.cr-deck .reveal .cr-close ul,
+.cr-deck .reveal .cr-howto ol,
+.cr-deck .reveal .cr-close ol {
+	margin-bottom: 0.35rem;
+}
+
+.cr-deck .reveal .cr-lights li + li {
+	margin-top: 0.15em;
 }
 
 .reveal .pass-track-slide-copy ul.cr-lights {
@@ -537,9 +573,10 @@ body.cr-deck--feii .cr-steps i {
 }
 
 .cr-deck .reveal .cr-finale {
+	margin: 0.45rem 0 0.35rem;
 	color: rgb(var(--cr-concept));
 	font-family: Georgia, serif;
-	font-size: 1.05em;
+	font-size: 0.95em;
 }
 
 .track-back {
